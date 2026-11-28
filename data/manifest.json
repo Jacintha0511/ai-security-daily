@@ -1,15 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T10:19:17.629965+00:00",
+  "updated_at": "2026-11-28T22:44:57.649669+00:00",
   "timezone": "Asia/Shanghai",
   "latest": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "status": "partial",
-    "generated_at": "2026-11-28T10:19:10.226990+00:00",
+    "generated_at": "2026-11-28T22:44:50.139506+00:00",
     "count": 4,
-    "path": "data/reports/2026-11-28.json"
+    "path": "data/reports/2026-11-29.json"
   },
   "archive": [
+    {
+      "date": "2026-11-29",
+      "status": "partial",
+      "generated_at": "2026-11-28T22:44:50.139506+00:00",
+      "count": 4,
+      "path": "data/reports/2026-11-29.json"
+    },
     {
       "date": "2026-11-28",
       "status": "partial",
@@ -104,14 +111,14 @@
     }
   ],
   "latest_attempt": {
-    "date": "2026-11-28",
-    "generated_at": "2026-11-28T10:19:10.226990+00:00",
+    "date": "2026-11-29",
+    "generated_at": "2026-11-28T22:44:50.139506+00:00",
     "status": "partial",
     "sources": [
       {
         "name": "arXiv",
         "status": "ok",
-        "count": 24,
+        "count": 23,
         "detail": "包含新论文与版本更新；预印本不等于正式发表"
       },
       {
@@ -181,8 +188,8 @@
         "detail": "待接入可用 RSS，不代表今天没有报道"
       }
     ],
-    "candidate_count": 87,
-    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/46134589408"
+    "candidate_count": 86,
+    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/46198167068"
   },
   "schedule": "云端 01:15 采集、01:45/08:15/10:15 检查；本机 Codex 02:00 解析、03:45 补跑；周日 09:15 周报（北京时间）",
   "privacy": "公开动态站；私人 idea、阅读笔记和实验数据仅保留本地",
