@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-11-29",
-  "generated_at": "2026-11-28T22:44:50.139506+00:00",
+  "generated_at": "2026-11-28T22:56:20.484177+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
@@ -91,7 +91,7 @@
         "updated_at": "2026-11-24T16:57:12Z",
         "version": "v1",
         "first_seen": "2026-11-25T08:23:00.985476+00:00",
-        "last_seen": "2026-11-28T22:44:50.139506+00:00",
+        "last_seen": "2026-11-28T22:56:20.484177+00:00",
         "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
@@ -109,7 +109,7 @@
         "updated_at": "2026-11-24T15:23:55Z",
         "version": "v1",
         "first_seen": "2026-11-25T08:23:00.985476+00:00",
-        "last_seen": "2026-11-28T22:44:50.139506+00:00",
+        "last_seen": "2026-11-28T22:56:20.484177+00:00",
         "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：ai safety",
@@ -127,7 +127,7 @@
         "updated_at": "2026-11-24T14:25:39Z",
         "version": "v1",
         "first_seen": "2026-11-25T08:23:00.985476+00:00",
-        "last_seen": "2026-11-28T22:44:50.139506+00:00",
+        "last_seen": "2026-11-28T22:56:20.484177+00:00",
         "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
@@ -169,7 +169,7 @@
           "security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-11-28T22:44:50.139506+00:00",
+        "last_seen": "2026-11-28T22:56:20.484177+00:00",
         "change": "observed_again",
         "score": 16,
         "reason": "研究主题匹配：prompt injection、memory poisoning、llm security、ai safety；214 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
@@ -177,7 +177,7 @@
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
           "delta": 0,
-          "days": 1.5,
+          "days": 1.51,
           "status": "irregular_window"
         },
         "week_growth": {
@@ -199,7 +199,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-11-28T13:38:43Z",
-      "stars": 28063,
+      "stars": 28065,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -214,16 +214,16 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 192,
-        "days": 1.5,
+        "delta": 194,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 959,
-        "days": 7.54,
+        "delta": 961,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -247,11 +247,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 5,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -286,11 +286,11 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -315,11 +315,11 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -352,11 +352,11 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-20T23:03:54.584308+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -421,11 +421,11 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -453,11 +453,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -485,11 +485,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -505,7 +505,7 @@
       "source": "GitHub",
       "summary": "Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2026-11-28T22:44:26Z",
+      "updated_at": "2026-11-28T22:53:40Z",
       "stars": 1129,
       "topics": [
         "agent-security",
@@ -530,11 +530,11 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -576,16 +576,16 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 13,
-        "days": 7.66,
+        "days": 7.67,
         "status": "irregular_window"
       }
     },
@@ -608,11 +608,11 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -632,11 +632,11 @@
       "stars": 429,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -653,15 +653,15 @@
       "source": "GitHub",
       "summary": "Edited Document QA System — RAG with guardrails, evals and prompt-injection defences",
       "published_at": "2026-11-27T00:15:26Z",
-      "updated_at": "2026-11-28T22:24:00Z",
+      "updated_at": "2026-11-28T22:49:23Z",
       "stars": 1,
       "topics": [],
       "first_seen": "2026-11-27T01:00:00.227490+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.9,
+        "days": 1.91,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -702,11 +702,11 @@
         "web3-wallet"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -726,11 +726,11 @@
       "stars": 804,
       "topics": [],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -769,11 +769,11 @@
         "rag"
       ],
       "first_seen": "2026-11-25T08:23:00.985476+00:00",
-      "last_seen": "2026-11-28T22:44:50.139506+00:00",
+      "last_seen": "2026-11-28T22:56:20.484177+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.5,
+        "days": 1.51,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -888,12 +888,12 @@
   ],
   "candidate_count": 86,
   "published_count": 4,
-  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/46198167068",
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/46199106427",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-11-28T09:03:08.717611+00:00",
-  "updated_at": "2026-11-28T22:44:57.649669+00:00"
+  "updated_at": "2026-11-28T22:56:27.693517+00:00"
 }
