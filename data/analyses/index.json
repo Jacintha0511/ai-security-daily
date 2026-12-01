@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T09:10:23.451363+00:00",
+  "updated_at": "2026-12-01T07:33:34.574405+00:00",
   "items": {
     "item_163311fe87f0a7ae:75cded2e42309d0907e0": {
       "item_id": "item_163311fe87f0a7ae",
@@ -304,6 +304,54 @@
       "updated_at": "2026-11-28T09:10:23.436116+00:00",
       "path": "data/analyses/item_b29a54fc58c5eb3c-dce96c016ea86712c2a4.json",
       "message": "建议作为轻量过滤基线候选阅读：先看静态与自适应攻击的差距，别把“相关”当成“可信”。"
+    },
+    "item_50cc0395f5577882:b6e7d69ab5523577cb8d": {
+      "item_id": "item_50cc0395f5577882",
+      "kind": "repo",
+      "title": "OWASP/www-project-agent-memory-guard",
+      "version": "2f5b67d51223b8bcac1e871826a94a5d1377035b",
+      "requested_version": "2026-12-01T01:19:39Z",
+      "fingerprint": "b6e7d69ab5523577cb8d",
+      "status": "partial",
+      "updated_at": "2026-12-01T07:29:44.047411+00:00",
+      "path": "data/analyses/item_50cc0395f5577882-b6e7d69ab5523577cb8d.json",
+      "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
+    },
+    "item_860e986b3a8d3734:2037cf5da6d81409c561": {
+      "item_id": "item_860e986b3a8d3734",
+      "kind": "paper",
+      "title": "Explicit authorization scope improves LLM-based permission checking in coding agents",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "2037cf5da6d81409c561",
+      "status": "partial",
+      "updated_at": "2026-12-01T07:33:34.477700+00:00",
+      "path": "data/analyses/item_860e986b3a8d3734-2037cf5da6d81409c561.json",
+      "message": "建议精读评测设计：先确认权限规则有没有告诉检查器，再判断它有没有遵守；不要把“零越权提议”当成“检查器零漏检”。"
+    },
+    "item_f06254bbe65e4919:ce1df826a49f7c4598b7": {
+      "item_id": "item_f06254bbe65e4919",
+      "kind": "paper",
+      "title": "Aligning Tool Descriptions and Implementations to Detect Prompt Injections in LLM Agents",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "ce1df826a49f7c4598b7",
+      "status": "partial",
+      "updated_at": "2026-12-01T07:33:34.518593+00:00",
+      "path": "data/analyses/item_f06254bbe65e4919-ce1df826a49f7c4598b7.json",
+      "message": "建议作为静态审计思路选读，暂缓直接采信精确漏检数字：描述与代码对齐有用，但表格和错误计数有待核对。"
+    },
+    "item_2f94ebd83ce29446:14f7aa97012c20048396": {
+      "item_id": "item_2f94ebd83ce29446",
+      "kind": "paper",
+      "title": "StepJack: Benchmarking Computer-Use Agent Safety Against Multi-Step Indirect Prompt Injection",
+      "version": "v2",
+      "requested_version": "v2",
+      "fingerprint": "14f7aa97012c20048396",
+      "status": "partial",
+      "updated_at": "2026-12-01T07:33:34.561237+00:00",
+      "path": "data/analyses/item_2f94ebd83ce29446-14f7aa97012c20048396.json",
+      "message": "建议精读评测边界：多步不总比单步危险；先区分真正拒绝、没走到注入位置和不会操作界面。"
     }
   }
 }
