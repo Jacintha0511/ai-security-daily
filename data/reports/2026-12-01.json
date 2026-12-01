@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T07:25:18.750986+00:00",
+  "generated_at": "2026-12-01T07:42:46.051633+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
@@ -81,108 +81,99 @@
   "items": {
     "paper": [
       {
-        "id": "item_860e986b3a8d3734",
+        "id": "item_bbf72fda2c847f60",
         "kind": "paper",
-        "url": "https://arxiv.org/abs/2611.39420",
-        "title": "Explicit authorization scope improves LLM-based permission checking in coding agents",
+        "url": "https://arxiv.org/abs/2611.41026",
+        "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Failure",
         "source": "arXiv",
-        "summary": "Coding agents use auto mode to delegate some approval decisions to permission checkers, reducing the need for repeated user confirmation. Permission checkers determine whether actions are authorized based on user requests and context. However, natural language requests often do not fully specify the scope of authorization. We evaluate three widely used coding agents (Claude Code, Codex, and Qwen Code) on DevOps and prompt injection benchmarks, re",
-        "published_at": "2026-11-29T07:29:07Z",
-        "updated_at": "2026-11-29T07:29:07Z",
+        "summary": "Individual-agent security guarantees need not compose into population-level guarantees. We study this failure in agent-operated AI infrastructure, where actions that are each authorized can jointly defeat legitimate institutional control. We introduce compute-sovereignty capture (CSC), an operational condition in which a declared civilian control function fails with no independent path to restore it. In a finite five-agent architecture analysed b",
+        "published_at": "2026-11-30T12:23:33Z",
+        "updated_at": "2026-11-30T12:23:33Z",
         "version": "v1",
-        "first_seen": "2026-12-01T07:25:18.750986+00:00",
-        "last_seen": "2026-12-01T07:25:18.750986+00:00",
-        "change": "newly_discovered",
-        "score": 7,
-        "reason": "研究主题匹配：prompt injection、authorization",
-        "priority": "建议精读",
-        "selection_basis": "规则预筛；不是模型精排或学术质量评分"
-      },
-      {
-        "id": "item_f06254bbe65e4919",
-        "kind": "paper",
-        "url": "https://arxiv.org/abs/2611.39112",
-        "title": "Aligning Tool Descriptions and Implementations to Detect Prompt Injections in LLM Agents",
-        "source": "arXiv",
-        "summary": "Tool-integrated large language model (LLM) agents enable functionalities such as accessing information, managing databases, and sending emails. Because many third-party tools come from untrusted online sources, attackers can exploit tool interactions to launch prompt injection attacks via tools, potentially causing harm through harmful code execution. In this work, we propose a defense that detects prompt injection attacks by comparing tool descr",
-        "published_at": "2026-11-28T21:31:47Z",
-        "updated_at": "2026-11-28T21:31:47Z",
-        "version": "v1",
-        "first_seen": "2026-12-01T07:25:18.750986+00:00",
-        "last_seen": "2026-12-01T07:25:18.750986+00:00",
+        "first_seen": "2026-12-01T07:42:46.051633+00:00",
+        "last_seen": "2026-12-01T07:42:46.051633+00:00",
         "change": "newly_discovered",
         "score": 3,
-        "reason": "研究主题匹配：prompt injection",
+        "reason": "研究主题匹配：agent security",
         "priority": "快速浏览",
         "selection_basis": "规则预筛；不是模型精排或学术质量评分"
       },
       {
-        "id": "item_2f94ebd83ce29446",
+        "id": "item_ccd523c2244ba154",
         "kind": "paper",
-        "url": "https://arxiv.org/abs/2608.06477",
-        "title": "StepJack: Benchmarking Computer-Use Agent Safety Against Multi-Step Indirect Prompt Injection",
+        "url": "https://arxiv.org/abs/2611.38407",
+        "title": "The Conscience Fallacy: How AI Safety Builds the Agent It Fears",
         "source": "arXiv",
-        "summary": "Computer-use agents (CUAs) face a growing threat from indirect prompt injection, where adversarial instructions are planted in the environment such as web pages. In this paper, we study multi-step indirect prompt injection against CUAs, in which the adversarial goal is decomposed into multiple innocuous-looking sub-steps and distributed across a chain of referenced pages linked by the attacker. We develop a pipeline to automatically decompose an ",
-        "published_at": "2026-08-06T18:14:30Z",
-        "updated_at": "2026-11-27T01:42:46Z",
-        "version": "v2",
-        "first_seen": "2026-11-30T08:05:33.939802+00:00",
-        "last_seen": "2026-12-01T07:25:18.750986+00:00",
-        "change": "observed_again",
-        "score": 6,
-        "reason": "研究主题匹配：prompt injection、agent safety",
+        "summary": "Safety in frontier artificial intelligence is now defined largely by the frameworks that developers write for their own models, and increasingly by laws that require those frameworks to be published and followed. These instruments locate failure in the model itself, which may evade control, undermine its safeguards, or pursue goals of its own, and they thereby treat the model as the sole author of its failures. Drawing on actor-network theory, we",
+        "published_at": "2026-11-28T01:16:03Z",
+        "updated_at": "2026-11-28T01:16:03Z",
+        "version": "v1",
+        "first_seen": "2026-12-01T07:42:46.051633+00:00",
+        "last_seen": "2026-12-01T07:42:46.051633+00:00",
+        "change": "newly_discovered",
+        "score": 3,
+        "reason": "研究主题匹配：ai safety",
+        "priority": "快速浏览",
+        "selection_basis": "规则预筛；不是模型精排或学术质量评分"
+      },
+      {
+        "id": "item_1d410be1a6f74565",
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2611.38261",
+        "title": "Prompt Injection in Aviation NOTAM Assessment: Relayed Authority, Expert Adjudication and Coded Field Defences",
+        "source": "arXiv",
+        "summary": "Language models are being proposed for assessing aviation NOTAMs, which carry coded fields (the Q line) and a free text field (Item E). Text planted in Item E can steer a model while every coded field stays valid. We measure this indirect prompt injection in two phases with matched controls. Phase 1 uses synthetic scenarios. In two open weight models, injection raises compromised output under every adjudicator: by 26 points when only an understat",
+        "published_at": "2026-11-27T20:31:21Z",
+        "updated_at": "2026-11-27T20:31:21Z",
+        "version": "v1",
+        "first_seen": "2026-12-01T07:42:46.051633+00:00",
+        "last_seen": "2026-12-01T07:42:46.051633+00:00",
+        "change": "newly_discovered",
+        "score": 3,
+        "reason": "研究主题匹配：prompt injection",
         "priority": "快速浏览",
         "selection_basis": "规则预筛；不是模型精排或学术质量评分"
       }
     ],
     "repo": [
       {
-        "id": "item_50cc0395f5577882",
+        "id": "item_3c5a84c629b82348",
         "kind": "repo",
-        "url": "https://github.com/owasp/www-project-agent-memory-guard",
-        "title": "OWASP/www-project-agent-memory-guard",
+        "url": "https://github.com/nvidia/skillspector",
+        "title": "NVIDIA/SkillSpector",
         "source": "GitHub",
-        "summary": "Runtime defense against memory poisoning in AI agents (OWASP ASI06). Drop-in for LangChain, OpenAI Agents, AutoGen, CrewAI and mem0.",
-        "published_at": "2026-02-16T21:59:18Z",
-        "updated_at": "2026-12-01T01:19:39Z",
-        "stars": 214,
+        "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+        "published_at": "2026-03-21T00:28:43Z",
+        "updated_at": "2026-11-29T12:22:43Z",
+        "stars": 28358,
         "topics": [
-          "agent-memory",
+          "agent-security",
+          "agent-skills",
           "agentic-ai",
-          "ai-agents",
-          "ai-safety",
           "ai-security",
-          "autogen",
-          "crewai",
-          "langchain",
-          "llm-agents",
-          "llm-security",
+          "claude-code",
           "mcp",
-          "mcp-server",
-          "mem0",
-          "memory-poisoning",
-          "openai-agents",
-          "owasp",
           "prompt-injection",
-          "python",
-          "rag-security",
-          "security"
+          "security-scanner",
+          "security-tools",
+          "security-workflow",
+          "supply-chain-security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-12-01T07:25:18.750986+00:00",
+        "last_seen": "2026-12-01T07:42:46.051633+00:00",
         "change": "observed_again",
-        "score": 16,
-        "reason": "研究主题匹配：prompt injection、memory poisoning、llm security、ai safety；214 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
+        "score": 6,
+        "reason": "研究主题匹配：prompt injection、agent security；28358 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
         "priority": "快速浏览",
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
-          "delta": -1,
-          "days": 1.34,
+          "delta": 159,
+          "days": 1.35,
           "status": "irregular_window"
         },
         "week_growth": {
-          "delta": 3,
-          "days": 7.86,
+          "delta": 1005,
+          "days": 7.88,
           "status": "irregular_window"
         }
       }
@@ -214,16 +205,16 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 159,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 1005,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -235,20 +226,20 @@
       "source": "GitHub",
       "summary": "agent-security is openJiuwen's defense-in-depth capability repository designed for agents. Through the coordination of multi-layered capabilities—such as action decision-making, threat perception, and sandbox isolation—it provides endogenous, full-lifecycle security protection for agents.",
       "published_at": "2026-10-27T02:03:07Z",
-      "updated_at": "2026-12-01T06:33:08Z",
-      "stars": 49,
+      "updated_at": "2026-12-01T07:27:27Z",
+      "stars": 57,
       "topics": [],
       "first_seen": "2026-11-20T09:58:22.316935+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 23,
-        "days": 5.96,
+        "delta": 31,
+        "days": 5.97,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 41,
-        "days": 9.39,
+        "delta": 49,
+        "days": 9.4,
         "status": "irregular_window"
       }
     },
@@ -264,11 +255,11 @@
       "stars": 1213,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 7,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -301,16 +292,16 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 5,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": -46,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -377,16 +368,16 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 19,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -410,16 +401,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 21,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -439,16 +430,16 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 8,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -472,16 +463,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 11,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -512,16 +503,16 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 11,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -533,7 +524,7 @@
       "source": "GitHub",
       "summary": "Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2026-12-01T07:18:58Z",
+      "updated_at": "2026-12-01T07:40:49Z",
       "stars": 1135,
       "topics": [
         "agent-security",
@@ -558,16 +549,16 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 14,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -590,16 +581,16 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 21,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -636,16 +627,16 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 11,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -661,16 +652,16 @@
       "stars": 806,
       "topics": [],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 4,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -698,16 +689,16 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-20T23:03:54.584308+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 4,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     },
@@ -737,11 +728,11 @@
         "threat-intelligence"
       ],
       "first_seen": "2026-11-28T00:31:10.001635+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 3.28,
+        "days": 3.29,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -805,16 +796,16 @@
       "stars": 9,
       "topics": [],
       "first_seen": "2026-11-22T09:42:31.054439+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 2.36,
+        "days": 2.37,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 1,
-        "days": 8.9,
+        "days": 8.92,
         "status": "irregular_window"
       }
     },
@@ -851,16 +842,16 @@
         "tool-poisoning"
       ],
       "first_seen": "2026-11-21T09:43:04.717324+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 8.0,
+        "days": 8.01,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 1,
-        "days": 8.0,
+        "days": 8.01,
         "status": "irregular_window"
       }
     },
@@ -884,28 +875,28 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:25:18.750986+00:00",
+      "last_seen": "2026-12-01T07:42:46.051633+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.34,
+        "days": 1.35,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 15,
-        "days": 7.86,
+        "days": 7.88,
         "status": "irregular_window"
       }
     }
   ],
   "candidate_count": 98,
   "published_count": 4,
-  "run_url": null,
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/46600577833",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-12-01T07:25:45.996591+00:00",
-  "updated_at": "2026-12-01T07:35:23.775567+00:00"
+  "updated_at": "2026-12-01T07:42:54.650841+00:00"
 }
