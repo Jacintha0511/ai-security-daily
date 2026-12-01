@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T07:42:46.051633+00:00",
+  "generated_at": "2026-12-01T07:54:56.118347+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
@@ -91,8 +91,8 @@
         "updated_at": "2026-11-30T12:23:33Z",
         "version": "v1",
         "first_seen": "2026-12-01T07:42:46.051633+00:00",
-        "last_seen": "2026-12-01T07:42:46.051633+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-01T07:54:56.118347+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：agent security",
         "priority": "快速浏览",
@@ -109,8 +109,8 @@
         "updated_at": "2026-11-28T01:16:03Z",
         "version": "v1",
         "first_seen": "2026-12-01T07:42:46.051633+00:00",
-        "last_seen": "2026-12-01T07:42:46.051633+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-01T07:54:56.118347+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：ai safety",
         "priority": "快速浏览",
@@ -127,8 +127,8 @@
         "updated_at": "2026-11-27T20:31:21Z",
         "version": "v1",
         "first_seen": "2026-12-01T07:42:46.051633+00:00",
-        "last_seen": "2026-12-01T07:42:46.051633+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-01T07:54:56.118347+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
         "priority": "快速浏览",
@@ -145,7 +145,7 @@
         "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
         "published_at": "2026-03-21T00:28:43Z",
         "updated_at": "2026-11-29T12:22:43Z",
-        "stars": 28358,
+        "stars": 28360,
         "topics": [
           "agent-security",
           "agent-skills",
@@ -160,19 +160,19 @@
           "supply-chain-security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-12-01T07:42:46.051633+00:00",
+        "last_seen": "2026-12-01T07:54:56.118347+00:00",
         "change": "observed_again",
         "score": 6,
-        "reason": "研究主题匹配：prompt injection、agent security；28358 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
+        "reason": "研究主题匹配：prompt injection、agent security；28360 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
         "priority": "快速浏览",
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
-          "delta": 159,
-          "days": 1.35,
+          "delta": 161,
+          "days": 1.36,
           "status": "irregular_window"
         },
         "week_growth": {
-          "delta": 1005,
+          "delta": 1007,
           "days": 7.88,
           "status": "irregular_window"
         }
@@ -190,7 +190,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-11-29T12:22:43Z",
-      "stars": 28358,
+      "stars": 28360,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -205,15 +205,15 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 159,
-        "days": 1.35,
+        "delta": 161,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 1005,
+        "delta": 1007,
         "days": 7.88,
         "status": "irregular_window"
       }
@@ -227,19 +227,19 @@
       "summary": "agent-security is openJiuwen's defense-in-depth capability repository designed for agents. Through the coordination of multi-layered capabilities—such as action decision-making, threat perception, and sandbox isolation—it provides endogenous, full-lifecycle security protection for agents.",
       "published_at": "2026-10-27T02:03:07Z",
       "updated_at": "2026-12-01T07:27:27Z",
-      "stars": 57,
+      "stars": 59,
       "topics": [],
       "first_seen": "2026-11-20T09:58:22.316935+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 31,
-        "days": 5.97,
+        "delta": 33,
+        "days": 5.98,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 49,
-        "days": 9.4,
+        "delta": 51,
+        "days": 9.41,
         "status": "irregular_window"
       }
     },
@@ -255,11 +255,11 @@
       "stars": 1213,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 7,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -292,11 +292,11 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 5,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -368,11 +368,11 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -401,11 +401,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -430,11 +430,11 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -463,11 +463,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -503,11 +503,11 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -524,7 +524,7 @@
       "source": "GitHub",
       "summary": "Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2026-12-01T07:40:49Z",
+      "updated_at": "2026-12-01T07:54:38Z",
       "stars": 1135,
       "topics": [
         "agent-security",
@@ -549,11 +549,11 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -581,11 +581,11 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -627,11 +627,11 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -652,11 +652,11 @@
       "stars": 806,
       "topics": [],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -689,11 +689,11 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-20T23:03:54.584308+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -710,7 +710,7 @@
       "source": "GitHub",
       "summary": "Deception-layer honeypot that captures & reverse-controls AI pentest agents — embedded decoys, prompt-injection counter-offense, MCP honeypot, conversational C2.",
       "published_at": "2026-09-02T08:09:30Z",
-      "updated_at": "2026-12-01T07:16:47Z",
+      "updated_at": "2026-12-01T07:46:52Z",
       "stars": 192,
       "topics": [
         "ai-agent",
@@ -728,11 +728,11 @@
         "threat-intelligence"
       ],
       "first_seen": "2026-11-28T00:31:10.001635+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 3.29,
+        "days": 3.3,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -875,11 +875,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-01T07:42:46.051633+00:00",
+      "last_seen": "2026-12-01T07:54:56.118347+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.35,
+        "days": 1.36,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -891,12 +891,12 @@
   ],
   "candidate_count": 98,
   "published_count": 4,
-  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/46600577833",
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/46602281005",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-12-01T07:25:45.996591+00:00",
-  "updated_at": "2026-12-01T07:42:54.650841+00:00"
+  "updated_at": "2026-12-01T07:55:04.406355+00:00"
 }
