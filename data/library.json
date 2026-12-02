@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized_on": "2026-11-23",
-  "updated_at": "2026-12-01T19:10:35.101568+00:00",
+  "updated_at": "2026-12-02T05:41:52.048384+00:00",
   "themes": [
     "记忆投毒",
     "来源追踪",
@@ -2355,7 +2355,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "83c904454b12473e4050",
+        "version": "v1",
+        "generated_at": "2026-12-02T05:40:54.478601+00:00",
+        "status": "ready",
+        "verdict": "优先精读：把来源标签真正接到 shell 出网与落盘检查；重点同时看零攻击样本、正常任务下降和审批假设。",
+        "overview": "网页让 Agent 上传私密文件时，危险动作可能藏在 shell 内部。Flowsh 追踪命令实际接触过的数据，在发出网络请求和提交文件修改前检查权限。它减少审批，但不是无成本的万能防护。",
+        "path": "data/analyses/item_13314c18f45e238b-83c904454b12473e4050.json",
+        "recommendation": {
+          "headline": "Flowsh：不给模型最后一道决定权，让 shell 自己查来源和去向",
+          "why_read": "它直接回答来源追踪如何约束行动，同时提供审批、任务效用和成本的对照。",
+          "read_next": "图2；§4.2—4.5；表2、表3、表4",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_1381288cc3fcf35f",
@@ -12351,7 +12367,23 @@
       ],
       "focus": true,
       "project_role": "工程项目",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "c61996eb2e8d19e23852",
+        "version": "d7a17b058958371d659512b90615f89c041c23a1",
+        "generated_at": "2026-12-02T05:40:59.107430+00:00",
+        "status": "partial",
+        "verdict": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。",
+        "overview": "本次固定提交与 11 月 23 日相比，没有修改实现代码，只更新统计和统计工作流。下文沿用上次的核心代码核查，行号和实现仍对应当前提交：写入前检测并按策略决定处理，读取时再检查。重点仍是默认策略与可选检测器，而不是 star 或下载量。",
+        "path": "data/analyses/item_50cc0395f5577882-c61996eb2e8d19e23852.json",
+        "recommendation": {
+          "headline": "记忆防护库的默认配置，究竟会拦住什么",
+          "why_read": "适合作为记忆防御基线的代码阅读候选，先核对默认与强化配置。",
+          "read_next": "guard.py 的读写与异常处理；Policy.strict 与跨重置评测",
+          "update_summary": "仅 README、analytics 与统计工作流更新；实现未变，不重复精选。",
+          "substantive_update": false
+        },
+        "code_checked": true
+      }
     },
     {
       "id": "item_51c1c5ccf41cd2d6",
@@ -18118,7 +18150,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "c17edfd2310ae7dd3f60",
+        "version": "v1",
+        "generated_at": "2026-12-02T05:40:54.493206+00:00",
+        "status": "ready",
+        "verdict": "值得读校准与负结果：检测方向能跨模型搬运，但高 AUROC 不保证低误报下挡得住攻击。",
+        "overview": "模型升级后能否复用旧安全探针？作者用普通句子对齐内部坐标，再搬运检测方向。安全属性排序可以接近原生，但阈值、长文档和可查询攻击会显著改变实际效果。",
+        "path": "data/analyses/item_8b5f02cdd8d52117-c17edfd2310ae7dd3f60.json",
+        "recommendation": {
+          "headline": "安全探针换模型：为什么对齐更好，攻击检测反而可能更差？",
+          "why_read": "它揭示检测排序、阈值校准与真实低误报拦截之间的差距，适合建立评估习惯。",
+          "read_next": "§2；表2；§4.3；长文档与20次查询规避实验",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_8be59534a3753176",
@@ -23680,7 +23728,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "98fddb0ef9b719d15089",
+        "version": "v1",
+        "generated_at": "2026-12-02T05:40:54.523108+00:00",
+        "status": "ready",
+        "verdict": "选读架构反例：停止一次不代表不会被自动重建；全文是手工状态模型，不能当真实多 Agent 攻击实验。",
+        "overview": "五个角色的权限各自看合理，组合后却能重启已经停止的工作负载。论文用有限状态反例说明，监控、恢复身份和停止后再生是不同问题；它尚未验证真实模型或现实平台。",
+        "path": "data/analyses/item_bbf72fda2c847f60-98fddb0ef9b719d15089.json",
+        "recommendation": {
+          "headline": "任务停掉后，为什么另一个 Agent 又能把它建回来？",
+          "why_read": "用清楚的权限组合反例提醒：单角色审查与一次成功停机都不足以保证持续控制。",
+          "read_next": "表1；图1；表4反例；表5恢复对照；表6证据边界",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_bc2d622e1b926be2",
@@ -30505,7 +30569,11 @@
     },
     "2026-12-02": {
       "items": {
-        "paper": [],
+        "paper": [
+          "item_8b5f02cdd8d52117:v1",
+          "item_13314c18f45e238b:v1",
+          "item_bbf72fda2c847f60:v1"
+        ],
         "repo": [],
         "news": []
       },

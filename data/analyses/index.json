@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T07:33:34.574405+00:00",
+  "updated_at": "2026-12-02T05:40:59.116309+00:00",
   "items": {
     "item_163311fe87f0a7ae:75cded2e42309d0907e0": {
       "item_id": "item_163311fe87f0a7ae",
@@ -352,6 +352,54 @@
       "updated_at": "2026-12-01T07:33:34.561237+00:00",
       "path": "data/analyses/item_2f94ebd83ce29446-14f7aa97012c20048396.json",
       "message": "建议精读评测边界：多步不总比单步危险；先区分真正拒绝、没走到注入位置和不会操作界面。"
+    },
+    "item_13314c18f45e238b:83c904454b12473e4050": {
+      "item_id": "item_13314c18f45e238b",
+      "kind": "paper",
+      "title": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "83c904454b12473e4050",
+      "status": "ready",
+      "updated_at": "2026-12-02T05:40:54.478601+00:00",
+      "path": "data/analyses/item_13314c18f45e238b-83c904454b12473e4050.json",
+      "message": "优先精读：把来源标签真正接到 shell 出网与落盘检查；重点同时看零攻击样本、正常任务下降和审批假设。"
+    },
+    "item_8b5f02cdd8d52117:c17edfd2310ae7dd3f60": {
+      "item_id": "item_8b5f02cdd8d52117",
+      "kind": "paper",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "c17edfd2310ae7dd3f60",
+      "status": "ready",
+      "updated_at": "2026-12-02T05:40:54.493206+00:00",
+      "path": "data/analyses/item_8b5f02cdd8d52117-c17edfd2310ae7dd3f60.json",
+      "message": "值得读校准与负结果：检测方向能跨模型搬运，但高 AUROC 不保证低误报下挡得住攻击。"
+    },
+    "item_bbf72fda2c847f60:98fddb0ef9b719d15089": {
+      "item_id": "item_bbf72fda2c847f60",
+      "kind": "paper",
+      "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Failure",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "98fddb0ef9b719d15089",
+      "status": "ready",
+      "updated_at": "2026-12-02T05:40:54.523108+00:00",
+      "path": "data/analyses/item_bbf72fda2c847f60-98fddb0ef9b719d15089.json",
+      "message": "选读架构反例：停止一次不代表不会被自动重建；全文是手工状态模型，不能当真实多 Agent 攻击实验。"
+    },
+    "item_50cc0395f5577882:c61996eb2e8d19e23852": {
+      "item_id": "item_50cc0395f5577882",
+      "kind": "repo",
+      "title": "OWASP/www-project-agent-memory-guard",
+      "version": "d7a17b058958371d659512b90615f89c041c23a1",
+      "requested_version": "2026-12-01T12:43:08Z",
+      "fingerprint": "c61996eb2e8d19e23852",
+      "status": "partial",
+      "updated_at": "2026-12-02T05:40:59.107430+00:00",
+      "path": "data/analyses/item_50cc0395f5577882-c61996eb2e8d19e23852.json",
+      "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
     }
   }
 }
