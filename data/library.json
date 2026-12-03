@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized_on": "2026-11-23",
-  "updated_at": "2026-12-03T00:22:18.489880+00:00",
+  "updated_at": "2026-12-03T00:50:51.847974+00:00",
   "themes": [
     "记忆投毒",
     "来源追踪",
@@ -5460,7 +5460,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "4f6296d3edf97a7e7084",
+        "version": "v1",
+        "generated_at": "2026-12-03T00:50:28.229012+00:00",
+        "status": "ready",
+        "verdict": "选读测量自检：不要把空回复、服务商过滤和关键词告警当成真实安全行为。",
+        "overview": "用黑盒探测比较安全章程与实际反应；有用的是会话隔离、判定器审计与缺失处理。现场零结果受短交互、过滤和版本约束，“信念”也仅是行为定义。",
+        "path": "data/analyses/item_24d4fd67d83c5c07-4f6296d3edf97a7e7084.json",
+        "recommendation": {
+          "headline": "Agent说自己安全，测不到违规就能相信吗？",
+          "why_read": "用判定器、过滤和空回复的真实诊断，解释安全评估为什么必须保留缺失与原始上下文。",
+          "read_next": "§III；§V-E；§VI-A；表I；§X",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_24e4bc5cb4a44509",
@@ -13961,7 +13977,23 @@
       ],
       "focus": true,
       "project_role": "工程项目",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "55a03f0eb6fb2caf6dfa",
+        "version": "f5b085d94f177fbe22bec8fa2a0da08ba49c97de",
+        "generated_at": "2026-12-03T00:46:47.150807+00:00",
+        "status": "partial",
+        "verdict": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。",
+        "overview": "本次固定提交与 11 月 23 日相比，没有修改实现代码，只更新统计和统计工作流。下文沿用上次的核心代码核查，行号和实现仍对应当前提交：写入前检测并按策略决定处理，读取时再检查。重点仍是默认策略与可选检测器，而不是 star 或下载量。",
+        "path": "data/analyses/item_50cc0395f5577882-55a03f0eb6fb2caf6dfa.json",
+        "recommendation": {
+          "headline": "记忆防护库的默认配置，究竟会拦住什么",
+          "why_read": "适合作为记忆防御基线的代码阅读候选，先核对默认与强化配置。",
+          "read_next": "guard.py 的读写与异常处理；Policy.strict 与跨重置评测",
+          "update_summary": "仅 README、analytics 与统计工作流更新；实现未变，不重复精选。",
+          "substantive_update": false
+        },
+        "code_checked": true
+      }
     },
     {
       "id": "item_51c1c5ccf41cd2d6",
@@ -24005,7 +24037,23 @@
       ],
       "focus": true,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "332edf60152fe4b9f41a",
+        "version": "v1",
+        "generated_at": "2026-12-03T00:50:28.185108+00:00",
+        "status": "ready",
+        "verdict": "优先读表8、表13和审计局限：既检查防御评估，也检查这篇审计自己的证据质量。",
+        "overview": "同样叫“攻击成功率”，攻击权限、适应性和判定方法不同，就不能直接比较。本文统计198篇防御评估的报告实践；它揭示缺口，但非盲标注验证也限制结论强度。",
+        "path": "data/analyses/item_ad0c686080d0f272-332edf60152fe4b9f41a.json",
+        "recommendation": {
+          "headline": "安全论文里的“攻击成功率低”，到底有多少证据撑得住？",
+          "why_read": "建立评估检查清单，同时学习识别模型辅助文献审计的非盲验证问题。",
+          "read_next": "§4.1—4.2；表8；表13；§7",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_ad0e4e5eed0e4897",
@@ -27096,7 +27144,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "97c1e6f2fb228c45aa0c",
+        "version": "v1",
+        "generated_at": "2026-12-03T00:50:28.274490+00:00",
+        "status": "ready",
+        "verdict": "负结果优先：防御只需亚毫秒，但误拦约七成正常输入，不能因此推荐直接部署。",
+        "overview": "AETHON把规则与小分类器放在模型调用前。旧实验跨域后排序接近随机、正常误拦很高；本稿主要重分析相同数据，说明阈值、统计口径和下游安全不能混为一谈。",
+        "path": "data/analyses/item_c26a6ad75c96c7eb-97c1e6f2fb228c45aa0c.json",
+        "recommendation": {
+          "headline": "拦住了很多攻击，也拦住七成正常请求：这个防御还能用吗？",
+          "why_read": "用一个轻量检测器负结果，学会同时读误报、跨域性能和宏／池化统计。",
+          "read_next": "图1；表1—3；图2；§7；附录A",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_c30b88015ccacd40",
@@ -33859,7 +33923,11 @@
     },
     "2026-12-03": {
       "items": {
-        "paper": [],
+        "paper": [
+          "item_ad0c686080d0f272:v1",
+          "item_24d4fd67d83c5c07:v1",
+          "item_c26a6ad75c96c7eb:v1"
+        ],
         "repo": [],
         "news": []
       },

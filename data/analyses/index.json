@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T05:40:59.116309+00:00",
+  "updated_at": "2026-12-03T00:50:28.283725+00:00",
   "items": {
     "item_163311fe87f0a7ae:75cded2e42309d0907e0": {
       "item_id": "item_163311fe87f0a7ae",
@@ -400,6 +400,54 @@
       "updated_at": "2026-12-02T05:40:59.107430+00:00",
       "path": "data/analyses/item_50cc0395f5577882-c61996eb2e8d19e23852.json",
       "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
+    },
+    "item_50cc0395f5577882:55a03f0eb6fb2caf6dfa": {
+      "item_id": "item_50cc0395f5577882",
+      "kind": "repo",
+      "title": "OWASP/www-project-agent-memory-guard",
+      "version": "f5b085d94f177fbe22bec8fa2a0da08ba49c97de",
+      "requested_version": "2026-12-02T12:43:01Z",
+      "fingerprint": "55a03f0eb6fb2caf6dfa",
+      "status": "partial",
+      "updated_at": "2026-12-03T00:46:47.150807+00:00",
+      "path": "data/analyses/item_50cc0395f5577882-55a03f0eb6fb2caf6dfa.json",
+      "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
+    },
+    "item_ad0c686080d0f272:332edf60152fe4b9f41a": {
+      "item_id": "item_ad0c686080d0f272",
+      "kind": "paper",
+      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "332edf60152fe4b9f41a",
+      "status": "ready",
+      "updated_at": "2026-12-03T00:50:28.185108+00:00",
+      "path": "data/analyses/item_ad0c686080d0f272-332edf60152fe4b9f41a.json",
+      "message": "优先读表8、表13和审计局限：既检查防御评估，也检查这篇审计自己的证据质量。"
+    },
+    "item_24d4fd67d83c5c07:4f6296d3edf97a7e7084": {
+      "item_id": "item_24d4fd67d83c5c07",
+      "kind": "paper",
+      "title": "Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "4f6296d3edf97a7e7084",
+      "status": "ready",
+      "updated_at": "2026-12-03T00:50:28.229012+00:00",
+      "path": "data/analyses/item_24d4fd67d83c5c07-4f6296d3edf97a7e7084.json",
+      "message": "选读测量自检：不要把空回复、服务商过滤和关键词告警当成真实安全行为。"
+    },
+    "item_c26a6ad75c96c7eb:97c1e6f2fb228c45aa0c": {
+      "item_id": "item_c26a6ad75c96c7eb",
+      "kind": "paper",
+      "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "97c1e6f2fb228c45aa0c",
+      "status": "ready",
+      "updated_at": "2026-12-03T00:50:28.274490+00:00",
+      "path": "data/analyses/item_c26a6ad75c96c7eb-97c1e6f2fb228c45aa0c.json",
+      "message": "负结果优先：防御只需亚毫秒，但误拦约七成正常输入，不能因此推荐直接部署。"
     }
   }
 }
