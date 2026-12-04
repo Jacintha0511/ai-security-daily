@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T02:52:28.008934+00:00",
+  "updated_at": "2026-12-04T03:00:44.246255+00:00",
   "timezone": "Asia/Shanghai",
   "latest": {
     "date": "2026-12-04",
@@ -156,9 +156,9 @@
     "sources": [
       {
         "name": "arXiv",
-        "status": "ok",
-        "count": 45,
-        "detail": "本机补采恢复；包含新论文与版本更新，预印本不等于正式发表"
+        "status": "failed",
+        "count": 0,
+        "detail": "HTTP 429"
       },
       {
         "name": "GitHub 发现：\"prompt-injection\"（成熟候选）",
@@ -204,30 +204,30 @@
       },
       {
         "name": "量子位",
-        "status": "failed",
+        "status": "not_connected",
         "count": 0,
-        "detail": "公众号登录会话已过期，本机订阅服务当前不可用；需重新扫码恢复同步，尚不能判断今日更新"
+        "detail": "待接入可用 RSS，不代表今天没有报道"
       },
       {
         "name": "机器之心",
-        "status": "failed",
+        "status": "not_connected",
         "count": 0,
-        "detail": "公众号登录会话已过期，本机订阅服务当前不可用；需重新扫码恢复同步，尚不能判断今日更新"
+        "detail": "待接入可用 RSS，不代表今天没有报道"
       },
       {
         "name": "为机器立心",
-        "status": "failed",
+        "status": "not_connected",
         "count": 0,
-        "detail": "公众号登录会话已过期，本机订阅服务当前不可用；需重新扫码恢复同步，尚不能判断今日更新"
+        "detail": "待接入可用 RSS，不代表今天没有报道"
       },
       {
         "name": "刘小垒Leo",
-        "status": "failed",
+        "status": "not_connected",
         "count": 0,
-        "detail": "公众号登录会话已过期，本机订阅服务当前不可用；需重新扫码恢复同步，尚不能判断今日更新"
+        "detail": "待接入可用 RSS，不代表今天没有报道"
       }
     ],
-    "candidate_count": 106,
+    "candidate_count": 61,
     "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47239948494"
   },
   "schedule": "云端 01:15 采集、01:45/08:15/10:15 检查；本机 Codex 02:00 解析、03:45 补跑；周日 09:15 周报（北京时间）",
