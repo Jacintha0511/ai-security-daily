@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized_on": "2026-11-23",
-  "updated_at": "2026-12-04T01:00:27.745361+00:00",
+  "updated_at": "2026-12-04T02:59:47.548464+00:00",
   "themes": [
     "记忆投毒",
     "来源追踪",
@@ -9851,7 +9851,23 @@
       ],
       "focus": true,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "ed59bd12950737a30928",
+        "version": "v1",
+        "generated_at": "2026-12-04T02:59:18.816672+00:00",
+        "status": "ready",
+        "verdict": "精读监控观察面与分母：报告展示指定对抗测试中的缺口，不是监控普遍失效的证明。",
+        "overview": "模型可能少写推理、控制推理形式，并在指定侧任务中躲过动作监控。读结果前必须知道监控看什么、是否反馈、环境是否模拟，以及拒绝是否被排除。",
+        "path": "data/analyses/item_3cb50b6b657100fd-ed59bd12950737a30928.json",
+        "recommendation": {
+          "headline": "动作看起来都正常，监控为什么仍会漏掉隐藏目标？",
+          "why_read": "理解动作、推理和环境观察面的差别，并识别模拟与删样本如何影响安全数字。",
+          "read_next": "Introduction；§4.1；图13；§4.2；§1.2.3、§2.2",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_3d08e6cdf5b7a3f2",
@@ -14961,7 +14977,23 @@
       ],
       "focus": true,
       "project_role": "工程项目",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "b81d1754c2cfd1d065da",
+        "version": "35a341c8cf68b9337016b2975e77b10f3257baf9",
+        "generated_at": "2026-12-04T02:54:56.915981+00:00",
+        "status": "partial",
+        "verdict": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。",
+        "overview": "本次固定提交与 11 月 23 日相比，没有修改实现代码，只更新统计和统计工作流。下文沿用上次的核心代码核查，行号和实现仍对应当前提交：写入前检测并按策略决定处理，读取时再检查。重点仍是默认策略与可选检测器，而不是 star 或下载量。",
+        "path": "data/analyses/item_50cc0395f5577882-b81d1754c2cfd1d065da.json",
+        "recommendation": {
+          "headline": "记忆防护库的默认配置，究竟会拦住什么",
+          "why_read": "适合作为记忆防御基线的代码阅读候选，先核对默认与强化配置。",
+          "read_next": "guard.py 的读写与异常处理；Policy.strict 与跨重置评测",
+          "update_summary": "仅 README、analytics 与统计工作流更新；实现未变，不重复精选。",
+          "substantive_update": false
+        },
+        "code_checked": true
+      }
     },
     {
       "id": "item_51c1c5ccf41cd2d6",
@@ -31759,6 +31791,48 @@
       "analysis": null
     },
     {
+      "id": "item_d8b822e96c3ad652",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.04649",
+      "title": "Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines",
+      "source": "arXiv",
+      "summary": "Indirect prompt injections pose a security risk due to their ability to enter an agent's context and propagate between agents, resulting in unauthorized tool calls. We argue that presence, propagation, and execution constitute distinct attack phases. Existing attack-success metrics fail to distinguish among these phases and may therefore be misleading. This work tests whether a probe that identifies the presence of an injection reliably predicts",
+      "published_at": "2026-12-02T21:30:17Z",
+      "updated_at": "2026-12-02T21:30:17Z",
+      "version": "v1",
+      "first_seen": "2026-12-04T02:52:28.008934+00:00",
+      "last_seen": "2026-12-04T02:52:28.008934+00:00",
+      "record_key": "item_d8b822e96c3ad652:v1",
+      "first_recommended": "2026-12-04",
+      "last_recommended": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "origin": "history",
+      "themes": [
+        "提示注入"
+      ],
+      "focus": false,
+      "project_role": "",
+      "analysis": {
+        "fingerprint": "ae35aa393758459c7f1a",
+        "version": "v1",
+        "generated_at": "2026-12-04T02:59:18.776750+00:00",
+        "status": "ready",
+        "verdict": "优先精读：检测到污染不等于能预测越权，尤其要看探针比条件和文本基线多知道多少。",
+        "overview": "恶意文档经Worker摘要传播，没读过原文的Executor仍留下可检测特征。但存在性高分不代表执行预测强；论文把传播、有效调用和探针增益分开检验。",
+        "path": "data/analyses/item_d8b822e96c3ad652-ae35aa393758459c7f1a.json",
+        "recommendation": {
+          "headline": "看得出摘要被污染，为什么仍猜不准Agent会不会越权？",
+          "why_read": "直接服务多Agent来源与权限研究，给出比“检测注入”更严格的执行预测目标。",
+          "read_next": "图1；§3；表1、表3、表4；§6",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
+    },
+    {
       "id": "item_d8e28d4146445493",
       "kind": "repo",
       "url": "https://github.com/zetinhere/u-markk-st-robot-romance-one-line-pickup-lines-for-ai-c23b8dfa",
@@ -31980,6 +32054,49 @@
       "focus": true,
       "project_role": "早期观察",
       "analysis": null
+    },
+    {
+      "id": "item_da5acc6b4d7d2994",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.04847",
+      "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+      "source": "arXiv",
+      "summary": "Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, retrieval pipelines, tool outputs, and persistent memory, and develop a structured ta",
+      "published_at": "2026-12-03T02:31:05Z",
+      "updated_at": "2026-12-03T02:31:05Z",
+      "version": "v1",
+      "first_seen": "2026-12-04T02:52:28.008934+00:00",
+      "last_seen": "2026-12-04T02:52:28.008934+00:00",
+      "record_key": "item_da5acc6b4d7d2994:v1",
+      "first_recommended": "2026-12-04",
+      "last_recommended": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "origin": "history",
+      "themes": [
+        "记忆投毒",
+        "提示注入"
+      ],
+      "focus": true,
+      "project_role": "",
+      "analysis": {
+        "fingerprint": "3c7a555872850532e3ad",
+        "version": "v1",
+        "generated_at": "2026-12-04T02:59:18.847399+00:00",
+        "status": "ready",
+        "verdict": "先核查再引用：主题贴近记忆与权限，但主文试验数、百分比分母和F1口径存在待解释之处。",
+        "overview": "论文主张用工具授权、记忆写入过滤和来源追踪应对系统级注入。架构例子易懂；若要用94%降至11%作科研证据，必须先核对试验清单与原始计数。",
+        "path": "data/analyses/item_da5acc6b4d7d2994-3c7a555872850532e3ad.json",
+        "recommendation": {
+          "headline": "记忆投毒94%降到11%？先把论文的分母算清楚",
+          "why_read": "作为来源与权限架构讨论，同时练习识别统计口径不能闭合的论文，暂不当数值基线。",
+          "read_next": "§V；表II—IV；§VII-C；原始试验清单待核查",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_dad526d4430fecfb",
@@ -36067,7 +36184,11 @@
     },
     "2026-12-04": {
       "items": {
-        "paper": [],
+        "paper": [
+          "item_da5acc6b4d7d2994:v1",
+          "item_3cb50b6b657100fd:v1",
+          "item_d8b822e96c3ad652:v1"
+        ],
         "repo": [],
         "news": []
       },

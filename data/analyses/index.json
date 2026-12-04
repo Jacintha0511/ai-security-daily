@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:50:28.283725+00:00",
+  "updated_at": "2026-12-04T02:59:18.859425+00:00",
   "items": {
     "item_163311fe87f0a7ae:75cded2e42309d0907e0": {
       "item_id": "item_163311fe87f0a7ae",
@@ -448,6 +448,54 @@
       "updated_at": "2026-12-03T00:50:28.274490+00:00",
       "path": "data/analyses/item_c26a6ad75c96c7eb-97c1e6f2fb228c45aa0c.json",
       "message": "负结果优先：防御只需亚毫秒，但误拦约七成正常输入，不能因此推荐直接部署。"
+    },
+    "item_50cc0395f5577882:b81d1754c2cfd1d065da": {
+      "item_id": "item_50cc0395f5577882",
+      "kind": "repo",
+      "title": "OWASP/www-project-agent-memory-guard",
+      "version": "35a341c8cf68b9337016b2975e77b10f3257baf9",
+      "requested_version": "2026-12-03T13:05:55Z",
+      "fingerprint": "b81d1754c2cfd1d065da",
+      "status": "partial",
+      "updated_at": "2026-12-04T02:54:56.915981+00:00",
+      "path": "data/analyses/item_50cc0395f5577882-b81d1754c2cfd1d065da.json",
+      "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
+    },
+    "item_d8b822e96c3ad652:ae35aa393758459c7f1a": {
+      "item_id": "item_d8b822e96c3ad652",
+      "kind": "paper",
+      "title": "Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "ae35aa393758459c7f1a",
+      "status": "ready",
+      "updated_at": "2026-12-04T02:59:18.776750+00:00",
+      "path": "data/analyses/item_d8b822e96c3ad652-ae35aa393758459c7f1a.json",
+      "message": "优先精读：检测到污染不等于能预测越权，尤其要看探针比条件和文本基线多知道多少。"
+    },
+    "item_3cb50b6b657100fd:ed59bd12950737a30928": {
+      "item_id": "item_3cb50b6b657100fd",
+      "kind": "paper",
+      "title": "Evidence and Trends in AI Monitorability",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "ed59bd12950737a30928",
+      "status": "ready",
+      "updated_at": "2026-12-04T02:59:18.816672+00:00",
+      "path": "data/analyses/item_3cb50b6b657100fd-ed59bd12950737a30928.json",
+      "message": "精读监控观察面与分母：报告展示指定对抗测试中的缺口，不是监控普遍失效的证明。"
+    },
+    "item_da5acc6b4d7d2994:3c7a555872850532e3ad": {
+      "item_id": "item_da5acc6b4d7d2994",
+      "kind": "paper",
+      "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "3c7a555872850532e3ad",
+      "status": "ready",
+      "updated_at": "2026-12-04T02:59:18.847399+00:00",
+      "path": "data/analyses/item_da5acc6b4d7d2994-3c7a555872850532e3ad.json",
+      "message": "先核查再引用：主题贴近记忆与权限，但主文试验数、百分比分母和F1口径存在待解释之处。"
     }
   }
 }

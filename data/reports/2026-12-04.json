@@ -7,9 +7,9 @@
   "sources": [
     {
       "name": "arXiv",
-      "status": "failed",
-      "count": 0,
-      "detail": "HTTP 429"
+      "status": "ok",
+      "count": 45,
+      "detail": "本机补采恢复；包含新论文与版本更新，预印本不等于正式发表"
     },
     {
       "name": "GitHub 发现：\"prompt-injection\"（成熟候选）",
@@ -79,7 +79,62 @@
     }
   ],
   "items": {
-    "paper": [],
+    "paper": [
+      {
+        "id": "item_da5acc6b4d7d2994",
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.04847",
+        "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+        "source": "arXiv",
+        "summary": "Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, retrieval pipelines, tool outputs, and persistent memory, and develop a structured ta",
+        "published_at": "2026-12-03T02:31:05Z",
+        "updated_at": "2026-12-03T02:31:05Z",
+        "version": "v1",
+        "first_seen": "2026-12-04T02:52:28.008934+00:00",
+        "last_seen": "2026-12-04T02:52:28.008934+00:00",
+        "change": "newly_discovered",
+        "score": 3,
+        "reason": "研究主题匹配：prompt injection",
+        "priority": "快速浏览",
+        "selection_basis": "规则预筛；不是模型精排或学术质量评分"
+      },
+      {
+        "id": "item_3cb50b6b657100fd",
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.03862",
+        "title": "Evidence and Trends in AI Monitorability",
+        "source": "arXiv",
+        "summary": "Developers cannot yet guarantee that AI systems will always behave as intended, and recent incidents show that they sometimes do not. The ability to track what agents are doing while in use, and to understand what happened after an incident, is ever more critical for AI safety. A core approach is to use one AI system to monitor another. In May 2026, we published Loss of Oversight: How AI Systems May Become Harder to Audit, Monitor, and Investigat",
+        "published_at": "2026-12-02T13:57:31Z",
+        "updated_at": "2026-12-02T13:57:31Z",
+        "version": "v1",
+        "first_seen": "2026-12-03T18:48:07.376002+00:00",
+        "last_seen": "2026-12-04T02:52:28.008934+00:00",
+        "change": "observed_again",
+        "score": 3,
+        "reason": "研究主题匹配：ai safety",
+        "priority": "快速浏览",
+        "selection_basis": "规则预筛；不是模型精排或学术质量评分"
+      },
+      {
+        "id": "item_d8b822e96c3ad652",
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.04649",
+        "title": "Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines",
+        "source": "arXiv",
+        "summary": "Indirect prompt injections pose a security risk due to their ability to enter an agent's context and propagate between agents, resulting in unauthorized tool calls. We argue that presence, propagation, and execution constitute distinct attack phases. Existing attack-success metrics fail to distinguish among these phases and may therefore be misleading. This work tests whether a probe that identifies the presence of an injection reliably predicts ",
+        "published_at": "2026-12-02T21:30:17Z",
+        "updated_at": "2026-12-02T21:30:17Z",
+        "version": "v1",
+        "first_seen": "2026-12-04T02:52:28.008934+00:00",
+        "last_seen": "2026-12-04T02:52:28.008934+00:00",
+        "change": "newly_discovered",
+        "score": 3,
+        "reason": "研究主题匹配：prompt injection",
+        "priority": "快速浏览",
+        "selection_basis": "规则预筛；不是模型精排或学术质量评分"
+      }
+    ],
     "repo": [
       {
         "id": "item_50cc0395f5577882",
@@ -847,14 +902,15 @@
       }
     }
   ],
-  "candidate_count": 61,
-  "published_count": 1,
+  "candidate_count": 106,
+  "published_count": 4,
   "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47239948494",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
-    "star 为快照净变化，取消 star 可产生负值。"
+    "star 为快照净变化，取消 star 可产生负值。",
+    "arXiv 失败后于 2026-12-04T02:52:28.008934+00:00 本机补采；原始生成时间 2026-12-04T01:00:17.913683+00:00，GitHub 仍使用原报告快照。"
   ],
-  "news_updated_at": "2026-12-03T00:43:06.099948+00:00",
-  "updated_at": "2026-12-04T01:00:27.479314+00:00"
+  "news_updated_at": "2026-12-04T02:51:26.570488+00:00",
+  "updated_at": "2026-12-04T02:52:28.008934+00:00"
 }
