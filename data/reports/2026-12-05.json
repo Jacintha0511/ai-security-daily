@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-05",
-  "generated_at": "2026-12-04T23:52:41.036751+00:00",
+  "generated_at": "2026-12-05T00:10:24.314496+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
@@ -50,8 +50,8 @@
     {
       "name": "GitHub 快照",
       "status": "partial",
-      "count": 62,
-      "detail": "本轮记录 62 个项目；跟踪池有限，失败或限流=3"
+      "count": 61,
+      "detail": "本轮记录 61 个项目；跟踪池有限，失败或限流=4"
     },
     {
       "name": "量子位",
@@ -91,8 +91,8 @@
         "updated_at": "2026-12-03T16:16:46Z",
         "version": "v2",
         "first_seen": "2026-12-04T23:52:41.036751+00:00",
-        "last_seen": "2026-12-04T23:52:41.036751+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-05T00:10:24.314496+00:00",
+        "change": "observed_again",
         "score": 7,
         "reason": "研究主题匹配：prompt injection、authorization",
         "priority": "建议精读",
@@ -109,8 +109,8 @@
         "updated_at": "2026-12-03T15:46:37Z",
         "version": "v1",
         "first_seen": "2026-12-04T23:52:41.036751+00:00",
-        "last_seen": "2026-12-04T23:52:41.036751+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-05T00:10:24.314496+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
         "priority": "快速浏览",
@@ -127,8 +127,8 @@
         "updated_at": "2026-12-03T12:09:39Z",
         "version": "v1",
         "first_seen": "2026-12-04T23:52:41.036751+00:00",
-        "last_seen": "2026-12-04T23:52:41.036751+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-05T00:10:24.314496+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
         "priority": "快速浏览",
@@ -169,7 +169,7 @@
           "security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-12-04T23:52:41.036751+00:00",
+        "last_seen": "2026-12-05T00:10:24.314496+00:00",
         "change": "observed_again",
         "score": 16,
         "reason": "研究主题匹配：prompt injection、memory poisoning、llm security、ai safety；214 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
@@ -177,12 +177,12 @@
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
           "delta": 0,
-          "days": 1.2,
+          "days": 1.21,
           "status": "irregular_window"
         },
         "week_growth": {
           "delta": 0,
-          "days": 7.54,
+          "days": 7.56,
           "status": "irregular_window"
         }
       }
@@ -224,7 +224,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-12-04T10:21:36Z",
-      "stars": 28792,
+      "stars": 28793,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -239,16 +239,16 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 112,
-        "days": 1.2,
+        "delta": 113,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 921,
-        "days": 7.54,
+        "delta": 922,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -272,16 +272,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 10,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 29,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -305,16 +305,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 5,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 19,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -330,11 +330,11 @@
       "stars": 1236,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -367,16 +367,16 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": -37,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -392,16 +392,16 @@
       "stars": 436,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 8,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -438,16 +438,16 @@
         "tool-calls"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 212,
-        "days": 8.54,
+        "days": 8.56,
         "status": "irregular_window"
       }
     },
@@ -459,20 +459,20 @@
       "source": "GitHub",
       "summary": "Coding agent with structural resistance to indirect prompt injection",
       "published_at": "2026-08-20T21:39:21Z",
-      "updated_at": "2026-12-04T23:50:23Z",
+      "updated_at": "2026-12-04T23:57:29Z",
       "stars": 25,
       "topics": [],
       "first_seen": "2026-11-19T23:33:17.566091+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.21,
+        "days": 1.22,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 6,
-        "days": 8.95,
+        "days": 8.96,
         "status": "irregular_window"
       }
     },
@@ -493,16 +493,16 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 16,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -539,16 +539,48 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 13,
-        "days": 7.54,
+        "days": 7.56,
+        "status": "irregular_window"
+      }
+    },
+    {
+      "id": "item_fb0a0ac8e79329c5",
+      "kind": "repo",
+      "url": "https://github.com/anmolksachan/ai-ml-free-resources-for-security-and-prompt-injection",
+      "title": "anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection",
+      "source": "GitHub",
+      "summary": "AI/ML Pentesting Roadmap for Beginners",
+      "published_at": "2024-09-02T06:48:58Z",
+      "updated_at": "2026-11-25T14:18:26Z",
+      "stars": 854,
+      "topics": [
+        "ai",
+        "llm",
+        "ml",
+        "pentest",
+        "resource",
+        "roadmap"
+      ],
+      "first_seen": "2026-11-23T10:41:51.964489+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again",
+      "day_growth": {
+        "delta": 1,
+        "days": 1.21,
+        "status": "irregular_window"
+      },
+      "week_growth": {
+        "delta": 10,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -564,16 +596,16 @@
       "stars": 194,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 3,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -593,16 +625,16 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 5,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -633,16 +665,16 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 9,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -654,25 +686,30 @@
       "source": "GitHub",
       "summary": "Open-source AI security agents for code review, LLM app and agent security, dependency audits, and vulnerability remediation. CLI, web console and CI integrations.",
       "published_at": "2026-08-19T07:54:37Z",
-      "updated_at": "2026-12-04T23:52:37Z",
+      "updated_at": "2026-12-05T00:07:55Z",
       "stars": 1720,
       "topics": [
+        "agent-security",
         "ai-agents",
+        "ai-security",
         "application-security",
         "binary-analysis",
         "code-review",
         "cybersecurity",
         "llm-agents",
+        "llm-security",
         "mcp",
         "penetration-testing",
+        "prompt-injection",
+        "sbom",
         "security-research",
         "security-tools",
         "vulnerability-detection",
         "vulnerability-scanner"
       ],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again",
       "day_growth": {
         "delta": null,
         "status": "insufficient_history"
@@ -715,48 +752,16 @@
         "web3-wallet"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 5,
-        "days": 7.54,
-        "status": "irregular_window"
-      }
-    },
-    {
-      "id": "item_fb0a0ac8e79329c5",
-      "kind": "repo",
-      "url": "https://github.com/anmolksachan/ai-ml-free-resources-for-security-and-prompt-injection",
-      "title": "anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection",
-      "source": "GitHub",
-      "summary": "AI/ML Pentesting Roadmap for Beginners",
-      "published_at": "2024-09-02T06:48:58Z",
-      "updated_at": "2026-11-25T14:18:26Z",
-      "stars": 853,
-      "topics": [
-        "ai",
-        "llm",
-        "ml",
-        "pentest",
-        "resource",
-        "roadmap"
-      ],
-      "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "observed_again",
-      "day_growth": {
-        "delta": 0,
-        "days": 1.2,
-        "status": "irregular_window"
-      },
-      "week_growth": {
-        "delta": 9,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -772,16 +777,16 @@
       "stars": 806,
       "topics": [],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.2,
+        "days": 1.21,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 2,
-        "days": 7.54,
+        "days": 7.56,
         "status": "irregular_window"
       }
     },
@@ -855,14 +860,14 @@
       }
     }
   ],
-  "candidate_count": 106,
+  "candidate_count": 105,
   "published_count": 4,
-  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47450146702",
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47452384574",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-12-04T02:51:26.570488+00:00",
-  "updated_at": "2026-12-04T23:52:50.825056+00:00"
+  "updated_at": "2026-12-05T00:10:32.844736+00:00"
 }

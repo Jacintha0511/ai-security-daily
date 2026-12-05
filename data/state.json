@@ -438,7 +438,7 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_9374c9e62286b22f": {
@@ -453,7 +453,7 @@
       "stars": 194,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_02f9d4061de2f443": {
@@ -472,7 +472,7 @@
         "retrieval-augmented-generation"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_e588b9bb1af43b91": {
@@ -487,7 +487,7 @@
       "stars": 436,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_7a9bce0886175358": {
@@ -502,7 +502,7 @@
       "stars": 334,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_42ab56732dbeea40": {
@@ -524,7 +524,7 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_0b6954e8696ab98b": {
@@ -539,7 +539,7 @@
       "stars": 107,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_1a595fff3abc2d70": {
@@ -554,7 +554,7 @@
       "stars": 83,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_530f47628f194052": {
@@ -629,7 +629,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-11-22T22:46:16.876928+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_80e5a7ea7ca32106": {
@@ -656,7 +656,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-12-04T10:21:36Z",
-      "stars": 28792,
+      "stars": 28793,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -671,7 +671,7 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_49e364e463bd4a1d": {
@@ -682,7 +682,7 @@
       "source": "GitHub",
       "summary": "Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2026-12-04T23:46:41Z",
+      "updated_at": "2026-12-05T00:05:51Z",
       "stars": 1138,
       "topics": [
         "agent-security",
@@ -707,7 +707,7 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_2a267ee5d6aa8424": {
@@ -767,7 +767,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_dad526d4430fecfb": {
@@ -948,7 +948,7 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_1c65ce023e00e6f3": {
@@ -1080,7 +1080,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_7a0d6d925e8f4cfb": {
@@ -1274,7 +1274,7 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_073df79fa057ac55": {
@@ -1310,7 +1310,7 @@
         "tool-calls"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_836712e3b4e88f0c": {
@@ -1430,7 +1430,7 @@
       "source": "GitHub",
       "summary": "Pre-action security checks for AI agents: code, packages, commands, prompt injection, domains, and passive site scans via MCP.",
       "published_at": "2026-11-15T21:58:52Z",
-      "updated_at": "2026-12-04T23:40:12Z",
+      "updated_at": "2026-12-05T00:09:21Z",
       "stars": 1,
       "topics": [
         "agent-security",
@@ -1450,7 +1450,7 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-19T00:36:35.819128+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_64e61f18a6e7bf0a": {
@@ -1687,7 +1687,7 @@
       "stars": 33,
       "topics": [],
       "first_seen": "2026-11-19T00:36:35.819128+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_660ab1ecec9a5e8d": {
@@ -1741,7 +1741,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-19T00:36:35.819128+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_b17928caf1b7edfa": {
@@ -1816,7 +1816,7 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_2e7ef6d3c7778b69": {
@@ -2736,11 +2736,11 @@
       "source": "GitHub",
       "summary": "Coding agent with structural resistance to indirect prompt injection",
       "published_at": "2026-08-20T21:39:21Z",
-      "updated_at": "2026-12-04T23:50:23Z",
+      "updated_at": "2026-12-04T23:57:29Z",
       "stars": 25,
       "topics": [],
       "first_seen": "2026-11-19T23:33:17.566091+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_37fe0e981c4b2a57": {
@@ -2774,7 +2774,7 @@
       "source": "GitHub",
       "summary": "Open-source agentic security automation platform.",
       "published_at": "2024-02-27T06:48:32Z",
-      "updated_at": "2026-12-04T23:52:32Z",
+      "updated_at": "2026-12-04T23:58:15Z",
       "stars": 3923,
       "topics": [
         "agents",
@@ -2789,7 +2789,7 @@
         "temporalio"
       ],
       "first_seen": "2026-11-19T23:33:17.566091+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_182c48cd878a4117": {
@@ -2879,7 +2879,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-19T23:33:17.566091+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_29c50a55ac0bb3af": {
@@ -2936,7 +2936,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-19T23:33:17.566091+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_8c58f4f784915568": {
@@ -3071,7 +3071,7 @@
       "updated_at": "2026-11-28T14:27:48Z",
       "version": "v2",
       "first_seen": "2026-11-20T07:05:24.514098+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_2c561faf7ee91231": {
@@ -5494,8 +5494,8 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-22T22:26:37.619232+00:00",
-      "last_seen": "2026-11-22T22:26:37.619232+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_4c5dd4fe83a39d04": {
       "id": "item_4c5dd4fe83a39d04",
@@ -5505,7 +5505,7 @@
       "source": "GitHub",
       "summary": "Capability-based security runtime for AI agents with default-deny tool mediation, policy enforcement, prompt-injection detection, and compliance-grade audit logging.",
       "published_at": "2026-05-13T01:14:33Z",
-      "updated_at": "2026-11-22T22:02:05Z",
+      "updated_at": "2026-12-04T15:15:01Z",
       "stars": 0,
       "topics": [
         "ai-agents",
@@ -5516,8 +5516,8 @@
         "prompt-injection"
       ],
       "first_seen": "2026-11-22T22:26:37.619232+00:00",
-      "last_seen": "2026-11-22T22:26:37.619232+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_9c277df81c5b26d7": {
       "id": "item_9c277df81c5b26d7",
@@ -5679,7 +5679,7 @@
       "stars": 1,
       "topics": [],
       "first_seen": "2026-11-22T22:26:37.619232+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_1a5eb0cbbb84b14b": {
@@ -5917,7 +5917,7 @@
       "updated_at": "2026-11-29T21:38:11Z",
       "version": "v2",
       "first_seen": "2026-11-23T07:27:33.037837+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_d46164873e900fce": {
@@ -6142,7 +6142,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-23T07:27:33.037837+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_c65277d4b7b5f15d": {
@@ -6161,7 +6161,7 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_f32ca72f8d290915": {
@@ -6184,7 +6184,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_f53305ccaf7b632e": {
@@ -6220,7 +6220,7 @@
         "web3-wallet"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_fb0a0ac8e79329c5": {
@@ -6232,7 +6232,7 @@
       "summary": "AI/ML Pentesting Roadmap for Beginners",
       "published_at": "2024-09-02T06:48:58Z",
       "updated_at": "2026-11-25T14:18:26Z",
-      "stars": 853,
+      "stars": 854,
       "topics": [
         "ai",
         "llm",
@@ -6242,7 +6242,7 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_4b7a21e84592567f": {
@@ -6257,7 +6257,7 @@
       "stars": 806,
       "topics": [],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_8f1b1991cf058f8d": {
@@ -6308,7 +6308,7 @@
         "vlm"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_a3f15e27990d2ea7": {
@@ -6338,7 +6338,7 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_8e4835affc4ebaae": {
@@ -6361,7 +6361,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_2db8a178a798fac5": {
@@ -6384,7 +6384,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_bc3474896610e73e": {
@@ -6416,7 +6416,7 @@
         "security-tools"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_4d44321be1daf5d5": {
@@ -6475,7 +6475,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_0a4f70db749445c7": {
@@ -6708,7 +6708,7 @@
         "sandbox"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_8dcd3f5f0d91692b": {
@@ -6947,7 +6947,7 @@
       "updated_at": "2026-11-30T07:54:56Z",
       "version": "v2",
       "first_seen": "2026-11-25T08:23:00.985476+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_6573a145a7ba93b9": {
@@ -7108,7 +7108,7 @@
         "seo"
       ],
       "first_seen": "2026-11-25T08:23:00.985476+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_f810dab0366e5a1a": {
@@ -8218,8 +8218,8 @@
       "updated_at": "2026-12-03T13:03:12Z",
       "version": "v2",
       "first_seen": "2026-11-26T08:07:59.047908+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "version_updated"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_955a12b2feff56ed": {
       "id": "item_955a12b2feff56ed",
@@ -8910,7 +8910,7 @@
       "stars": 1,
       "topics": [],
       "first_seen": "2026-11-27T01:00:00.227490+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_fa30bf751788d560": {
@@ -9144,7 +9144,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-27T01:00:00.227490+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_ed9e43dc5475b572": {
@@ -11077,7 +11077,7 @@
       "stars": 1236,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_c6bc136267b003ae": {
@@ -11978,7 +11978,7 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_1b7f9772b8479545": {
@@ -12256,7 +12256,7 @@
       "stars": 1,
       "topics": [],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_5f1f40d9f7852778": {
@@ -12270,7 +12270,7 @@
       "updated_at": "2026-11-30T17:21:26Z",
       "version": "v3",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_1ccf67924a170fe2": {
@@ -12284,7 +12284,7 @@
       "updated_at": "2026-11-30T16:26:28Z",
       "version": "v4",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_b8a89d9ec319d27e": {
@@ -12298,7 +12298,7 @@
       "updated_at": "2026-11-30T15:12:43Z",
       "version": "v2",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_bbf72fda2c847f60": {
@@ -12312,7 +12312,7 @@
       "updated_at": "2026-11-30T12:23:33Z",
       "version": "v1",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_7a489419d2e01380": {
@@ -12326,7 +12326,7 @@
       "updated_at": "2026-11-30T06:00:08Z",
       "version": "v2",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_9a73416009df8645": {
@@ -12340,7 +12340,7 @@
       "updated_at": "2026-11-29T22:04:12Z",
       "version": "v1",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_0273cb376c43d87c": {
@@ -12354,7 +12354,7 @@
       "updated_at": "2026-11-29T13:25:29Z",
       "version": "v3",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_6da2cfe7f8b13bed": {
@@ -12368,7 +12368,7 @@
       "updated_at": "2026-11-29T11:37:13Z",
       "version": "v3",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_860e986b3a8d3734": {
@@ -12382,7 +12382,7 @@
       "updated_at": "2026-11-29T07:29:07Z",
       "version": "v1",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_f06254bbe65e4919": {
@@ -12396,7 +12396,7 @@
       "updated_at": "2026-11-28T21:31:47Z",
       "version": "v1",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_ccd523c2244ba154": {
@@ -12410,7 +12410,7 @@
       "updated_at": "2026-11-28T01:16:03Z",
       "version": "v1",
       "first_seen": "2026-12-01T07:42:46.051633+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_1d410be1a6f74565": {
@@ -12664,7 +12664,7 @@
       "updated_at": "2026-12-01T17:51:10Z",
       "version": "v2",
       "first_seen": "2026-12-01T15:59:10.322899+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_13314c18f45e238b": {
@@ -12678,7 +12678,7 @@
       "updated_at": "2026-11-30T18:35:55Z",
       "version": "v1",
       "first_seen": "2026-12-01T15:59:10.322899+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_fe265665a8fec53c": {
@@ -12692,7 +12692,7 @@
       "updated_at": "2026-11-30T17:40:50Z",
       "version": "v1",
       "first_seen": "2026-12-01T15:59:10.322899+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_9be5ce7061b7093a": {
@@ -13120,7 +13120,7 @@
         "python"
       ],
       "first_seen": "2026-12-01T19:10:22.170324+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_96f174be660ecd9a": {
@@ -13418,7 +13418,7 @@
         "zero-knowledge-proofs"
       ],
       "first_seen": "2026-12-02T14:25:23.768728+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_8d7316c0cbf36cf8": {
@@ -13507,7 +13507,7 @@
       "updated_at": "2026-12-01T18:05:39Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_c26a6ad75c96c7eb": {
@@ -13521,7 +13521,7 @@
       "updated_at": "2026-12-01T17:52:02Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_aa2fd9c54ecc2557": {
@@ -13535,7 +13535,7 @@
       "updated_at": "2026-12-01T17:35:18Z",
       "version": "v2",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_955f5a81c5cb4065": {
@@ -13549,7 +13549,7 @@
       "updated_at": "2026-12-01T12:18:22Z",
       "version": "v3",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_40131374387487df": {
@@ -13563,7 +13563,7 @@
       "updated_at": "2026-12-01T09:54:56Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_ed3192ac390d2f45": {
@@ -13577,7 +13577,7 @@
       "updated_at": "2026-12-01T07:42:07Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_b3b1313bd69446a5": {
@@ -13591,7 +13591,7 @@
       "updated_at": "2026-12-01T07:09:22Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_3eb6037cc2eb8f4b": {
@@ -13605,7 +13605,7 @@
       "updated_at": "2026-12-01T03:50:16Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_844d2000b50ad7fd": {
@@ -13619,7 +13619,7 @@
       "updated_at": "2026-11-30T23:52:47Z",
       "version": "v2",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_76b0bd05c5731f07": {
@@ -13633,7 +13633,7 @@
       "updated_at": "2026-11-30T21:45:34Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_ad0c686080d0f272": {
@@ -13647,7 +13647,7 @@
       "updated_at": "2026-11-30T19:31:37Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_655a2ecd5d6dd3aa": {
@@ -13661,7 +13661,7 @@
       "updated_at": "2026-11-30T14:59:36Z",
       "version": "v2",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_bd75ddec3ac69d1e": {
@@ -13675,7 +13675,7 @@
       "updated_at": "2026-11-29T22:57:35Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_c5c1851cdae9a47f": {
@@ -13872,7 +13872,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_09e37878167bb459": {
@@ -13913,7 +13913,7 @@
       "source": "GitHub",
       "summary": "Security audit skill for LLM agents - prompt injection scanner, attack catalog & defense checklist",
       "published_at": "2026-07-19T23:05:21Z",
-      "updated_at": "2026-12-04T23:52:27Z",
+      "updated_at": "2026-12-05T00:03:17Z",
       "stars": 16,
       "topics": [
         "agent-skills",
@@ -13925,7 +13925,7 @@
         "red-team"
       ],
       "first_seen": "2026-12-03T00:22:09.288369+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_1f00f95f7998820f": {
@@ -14046,7 +14046,7 @@
       "updated_at": "2026-12-02T18:20:36Z",
       "version": "v4",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_3cb50b6b657100fd": {
@@ -14060,7 +14060,7 @@
       "updated_at": "2026-12-02T13:57:31Z",
       "version": "v1",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_85fb0d3750ce67ae": {
@@ -14074,8 +14074,8 @@
       "updated_at": "2026-12-03T09:21:37Z",
       "version": "v2",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "version_updated"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_75297dd0b34c1e00": {
       "id": "item_75297dd0b34c1e00",
@@ -14088,7 +14088,7 @@
       "updated_at": "2026-12-02T02:39:49Z",
       "version": "v1",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_08ce5c719a5c9046": {
@@ -14102,7 +14102,7 @@
       "updated_at": "2026-12-01T22:31:24Z",
       "version": "v2",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_0aa827a345012fb1": {
@@ -14254,7 +14254,7 @@
         "go"
       ],
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_0e4e63889ebcf056": {
@@ -14509,7 +14509,7 @@
       "updated_at": "2026-12-03T02:31:05Z",
       "version": "v1",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_d8b822e96c3ad652": {
@@ -14523,7 +14523,7 @@
       "updated_at": "2026-12-02T21:30:17Z",
       "version": "v1",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_f75b94675d938431": {
@@ -14537,7 +14537,7 @@
       "updated_at": "2026-12-02T20:01:50Z",
       "version": "v1",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_63eb1708354fb216": {
@@ -14551,7 +14551,7 @@
       "updated_at": "2026-12-02T19:29:40Z",
       "version": "v1",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_396ef690b603fb05": {
@@ -14565,7 +14565,7 @@
       "updated_at": "2026-12-01T19:17:16Z",
       "version": "v1",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
       "change": "observed_again"
     },
     "item_d8e098b7ff4e1870": {
@@ -14720,8 +14720,8 @@
       "updated_at": "2026-12-03T16:16:46Z",
       "version": "v2",
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_8f9fa172f738b788": {
       "id": "item_8f9fa172f738b788",
@@ -14734,8 +14734,8 @@
       "updated_at": "2026-12-03T15:46:37Z",
       "version": "v1",
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_c92381b1816264e9": {
       "id": "item_c92381b1816264e9",
@@ -14748,8 +14748,8 @@
       "updated_at": "2026-12-03T12:09:39Z",
       "version": "v1",
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_acaf71fbbf499873": {
       "id": "item_acaf71fbbf499873",
@@ -14762,8 +14762,8 @@
       "updated_at": "2026-12-03T06:43:43Z",
       "version": "v2",
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_e6094da190ed93f8": {
       "id": "item_e6094da190ed93f8",
@@ -14773,25 +14773,30 @@
       "source": "GitHub",
       "summary": "Open-source AI security agents for code review, LLM app and agent security, dependency audits, and vulnerability remediation. CLI, web console and CI integrations.",
       "published_at": "2026-08-19T07:54:37Z",
-      "updated_at": "2026-12-04T23:52:37Z",
+      "updated_at": "2026-12-05T00:07:55Z",
       "stars": 1720,
       "topics": [
+        "agent-security",
         "ai-agents",
+        "ai-security",
         "application-security",
         "binary-analysis",
         "code-review",
         "cybersecurity",
         "llm-agents",
+        "llm-security",
         "mcp",
         "penetration-testing",
+        "prompt-injection",
+        "sbom",
         "security-research",
         "security-tools",
         "vulnerability-detection",
         "vulnerability-scanner"
       ],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_515fa1aeabbfcc75": {
       "id": "item_515fa1aeabbfcc75",
@@ -14805,8 +14810,8 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_ed8051a80b960037": {
       "id": "item_ed8051a80b960037",
@@ -14820,8 +14825,8 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_395c7bcdd5973bb9": {
       "id": "item_395c7bcdd5973bb9",
@@ -14831,7 +14836,7 @@
       "source": "GitHub",
       "summary": "Prompt injection scanner for images: detect hidden visual prompt injections before LLMs and AI agents read them. Local or cloud, Python CLI and GitHub Action.",
       "published_at": "2026-03-15T07:40:53Z",
-      "updated_at": "2026-12-04T23:43:23Z",
+      "updated_at": "2026-12-05T00:02:31Z",
       "stars": 2,
       "topics": [
         "ai-agents",
@@ -14846,8 +14851,8 @@
         "visual-prompt-injection"
       ],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_139098d3959dd142": {
       "id": "item_139098d3959dd142",
@@ -14861,8 +14866,8 @@
       "stars": 1,
       "topics": [],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_d99070850752f85a": {
       "id": "item_d99070850752f85a",
@@ -14876,8 +14881,8 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_6626ee5aa103f8f8": {
       "id": "item_6626ee5aa103f8f8",
@@ -14891,8 +14896,8 @@
       "stars": 1,
       "topics": [],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_cf290b83999b3741": {
       "id": "item_cf290b83999b3741",
@@ -14906,8 +14911,8 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     },
     "item_92c7c5f5c650c15a": {
       "id": "item_92c7c5f5c650c15a",
@@ -14921,8 +14926,8 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-04T23:52:41.036751+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "change": "observed_again"
     }
   },
   "stars": {
@@ -15162,6 +15167,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1097
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1097
       }
     ],
     "item_9374c9e62286b22f": [
@@ -15399,6 +15408,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 194
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 194
       }
     ],
@@ -15638,6 +15651,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 260
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 260
       }
     ],
     "item_e588b9bb1af43b91": [
@@ -15875,6 +15892,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 436
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 436
       }
     ],
@@ -16114,6 +16135,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 334
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 334
       }
     ],
     "item_42ab56732dbeea40": [
@@ -16351,6 +16376,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 234
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 234
       }
     ],
@@ -16590,6 +16619,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 107
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 107
       }
     ],
     "item_1a595fff3abc2d70": [
@@ -16827,6 +16860,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 83
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 83
       }
     ],
@@ -17074,6 +17111,10 @@
       {
         "at": "2026-11-22T22:46:16.876928+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ],
     "item_80e5a7ea7ca32106": [
@@ -17310,6 +17351,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 28792
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 28793
       }
     ],
     "item_49e364e463bd4a1d": [
@@ -17520,6 +17565,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1138
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1138
       }
     ],
     "item_2a267ee5d6aa8424": [
@@ -17711,6 +17760,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -18386,6 +18439,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 214
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 214
       }
     ],
     "item_1c65ce023e00e6f3": [
@@ -18845,6 +18902,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -19436,6 +19497,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 2042
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 2042
       }
     ],
     "item_073df79fa057ac55": [
@@ -19517,6 +19582,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 887
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 887
       }
     ],
@@ -19745,6 +19814,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 1
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 1
       }
     ],
@@ -20206,6 +20279,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 33
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 33
       }
     ],
     "item_660ab1ecec9a5e8d": [
@@ -20484,6 +20561,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ],
     "item_b17928caf1b7edfa": [
@@ -20713,6 +20794,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 1038
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 1038
       }
     ],
@@ -21690,6 +21775,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 25
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 25
       }
     ],
     "item_37fe0e981c4b2a57": [
@@ -21874,6 +21963,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 3923
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 3923
       }
     ],
     "item_182c48cd878a4117": [
@@ -22026,6 +22119,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ],
     "item_29c50a55ac0bb3af": [
@@ -22155,6 +22252,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -24512,11 +24613,19 @@
       {
         "at": "2026-11-22T22:26:37.619232+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ],
     "item_4c5dd4fe83a39d04": [
       {
         "at": "2026-11-22T22:26:37.619232+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -24842,6 +24951,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1
       }
     ],
     "item_1a5eb0cbbb84b14b": [
@@ -25146,6 +25259,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ],
     "item_c65277d4b7b5f15d": [
@@ -25291,6 +25408,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 10872
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 10872
       }
     ],
@@ -25438,6 +25559,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 6899
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 6899
       }
     ],
     "item_f53305ccaf7b632e": [
@@ -25583,6 +25708,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 939
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 939
       }
     ],
@@ -25730,6 +25859,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 853
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 854
       }
     ],
     "item_4b7a21e84592567f": [
@@ -25875,6 +26008,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 806
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 806
       }
     ],
@@ -26028,6 +26165,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 3155
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 3155
       }
     ],
     "item_a3f15e27990d2ea7": [
@@ -26173,6 +26314,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 2062
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 2062
       }
     ],
@@ -26320,6 +26465,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1796
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1796
       }
     ],
     "item_2db8a178a798fac5": [
@@ -26466,6 +26615,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1480
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1480
       }
     ],
     "item_bc3474896610e73e": [
@@ -26611,6 +26764,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 689
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 689
       }
     ],
@@ -26848,6 +27005,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 498
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 498
       }
     ],
     "item_0a4f70db749445c7": [
@@ -26994,6 +27155,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ],
     "item_8dcd3f5f0d91692b": [
@@ -27121,6 +27286,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -28132,6 +28301,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1
       }
     ],
     "item_fa30bf751788d560": [
@@ -28259,6 +28432,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -29298,6 +29475,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1236
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1236
       }
     ],
     "item_c6bc136267b003ae": [
@@ -29802,6 +29983,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 603
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 603
       }
     ],
     "item_1b7f9772b8479545": [
@@ -29937,6 +30122,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 1
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 1
       }
     ],
@@ -30252,6 +30441,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1
       }
     ],
     "item_96f174be660ecd9a": [
@@ -30406,6 +30599,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 5
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 5
       }
     ],
     "item_8d7316c0cbf36cf8": [
@@ -30520,6 +30717,10 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ],
     "item_09e37878167bb459": [
@@ -30541,6 +30742,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 16
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 16
       }
     ],
@@ -30661,6 +30866,10 @@
       },
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -30786,11 +30995,19 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1720
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1720
       }
     ],
     "item_515fa1aeabbfcc75": [
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -30798,11 +31015,19 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ],
     "item_395c7bcdd5973bb9": [
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 2
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 2
       }
     ],
@@ -30810,11 +31035,19 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1
       }
     ],
     "item_d99070850752f85a": [
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -30822,11 +31055,19 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 1
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 1
       }
     ],
     "item_cf290b83999b3741": [
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 0
       }
     ],
@@ -30834,11 +31075,15 @@
       {
         "at": "2026-12-04T23:52:41.036751+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-05T00:10:24.314496+00:00",
+        "count": 0
       }
     ]
   },
   "cursors": {
-    "arxiv": "2026-12-04T23:52:41.036751+00:00"
+    "arxiv": "2026-12-05T00:10:24.314496+00:00"
   },
   "runs": [
     {
@@ -35205,12 +35450,93 @@
       ],
       "candidate_count": 106,
       "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47450146702"
+    },
+    {
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05T00:10:24.314496+00:00",
+      "status": "partial",
+      "sources": [
+        {
+          "name": "arXiv",
+          "status": "ok",
+          "count": 45,
+          "detail": "包含新论文与版本更新；预印本不等于正式发表"
+        },
+        {
+          "name": "GitHub 发现：\"prompt-injection\"（成熟候选）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"agent security\"（成熟候选）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"memory poisoning\"（成熟候选）",
+          "status": "ok",
+          "count": 1,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"prompt-injection\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"agent security\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"memory poisoning\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 快照",
+          "status": "partial",
+          "count": 61,
+          "detail": "本轮记录 61 个项目；跟踪池有限，失败或限流=4"
+        },
+        {
+          "name": "量子位",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "机器之心",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "为机器立心",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "刘小垒Leo",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        }
+      ],
+      "candidate_count": 105,
+      "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47452384574"
     }
   ],
-  "last_success": "2026-12-04T23:52:41.036751+00:00",
+  "last_success": "2026-12-05T00:10:24.314496+00:00",
   "latest_attempt": {
     "date": "2026-12-05",
-    "generated_at": "2026-12-04T23:52:41.036751+00:00",
+    "generated_at": "2026-12-05T00:10:24.314496+00:00",
     "status": "partial",
     "sources": [
       {
@@ -35258,8 +35584,8 @@
       {
         "name": "GitHub 快照",
         "status": "partial",
-        "count": 62,
-        "detail": "本轮记录 62 个项目；跟踪池有限，失败或限流=3"
+        "count": 61,
+        "detail": "本轮记录 61 个项目；跟踪池有限，失败或限流=4"
       },
       {
         "name": "量子位",
@@ -35286,7 +35612,7 @@
         "detail": "待接入可用 RSS，不代表今天没有报道"
       }
     ],
-    "candidate_count": 106,
-    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47450146702"
+    "candidate_count": 105,
+    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47452384574"
   }
 }

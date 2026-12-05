@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T23:52:50.825056+00:00",
+  "updated_at": "2026-12-05T00:10:32.844736+00:00",
   "timezone": "Asia/Shanghai",
   "latest": {
     "date": "2026-12-05",
     "status": "partial",
-    "generated_at": "2026-12-04T23:52:41.036751+00:00",
+    "generated_at": "2026-12-05T00:10:24.314496+00:00",
     "count": 4,
     "path": "data/reports/2026-12-05.json"
   },
@@ -13,7 +13,7 @@
     {
       "date": "2026-12-05",
       "status": "partial",
-      "generated_at": "2026-12-04T23:52:41.036751+00:00",
+      "generated_at": "2026-12-05T00:10:24.314496+00:00",
       "count": 4,
       "path": "data/reports/2026-12-05.json"
     },
@@ -158,7 +158,7 @@
   ],
   "latest_attempt": {
     "date": "2026-12-05",
-    "generated_at": "2026-12-04T23:52:41.036751+00:00",
+    "generated_at": "2026-12-05T00:10:24.314496+00:00",
     "status": "partial",
     "sources": [
       {
@@ -206,8 +206,8 @@
       {
         "name": "GitHub 快照",
         "status": "partial",
-        "count": 62,
-        "detail": "本轮记录 62 个项目；跟踪池有限，失败或限流=3"
+        "count": 61,
+        "detail": "本轮记录 61 个项目；跟踪池有限，失败或限流=4"
       },
       {
         "name": "量子位",
@@ -234,8 +234,8 @@
         "detail": "待接入可用 RSS，不代表今天没有报道"
       }
     ],
-    "candidate_count": 106,
-    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47450146702"
+    "candidate_count": 105,
+    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47452384574"
   },
   "schedule": "云端 01:15 采集、01:45/08:15/10:15 检查；本机 Codex 02:00 解析、03:45 补跑；周日 09:15 周报（北京时间）",
   "privacy": "公开动态站；私人 idea、阅读笔记和实验数据仅保留本地",
