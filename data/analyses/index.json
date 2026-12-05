@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T02:59:18.859425+00:00",
+  "updated_at": "2026-12-05T13:31:59.039708+00:00",
   "items": {
     "item_163311fe87f0a7ae:75cded2e42309d0907e0": {
       "item_id": "item_163311fe87f0a7ae",
@@ -496,6 +496,54 @@
       "updated_at": "2026-12-04T02:59:18.847399+00:00",
       "path": "data/analyses/item_da5acc6b4d7d2994-3c7a555872850532e3ad.json",
       "message": "先核查再引用：主题贴近记忆与权限，但主文试验数、百分比分母和F1口径存在待解释之处。"
+    },
+    "item_50cc0395f5577882:b6b496b51d3e481aadba": {
+      "item_id": "item_50cc0395f5577882",
+      "kind": "repo",
+      "title": "OWASP/www-project-agent-memory-guard",
+      "version": "0a00106332458e7e636c6b6a4e8134ff61081d89",
+      "requested_version": "2026-12-05T01:05:22Z",
+      "fingerprint": "b6b496b51d3e481aadba",
+      "status": "partial",
+      "updated_at": "2026-12-05T13:27:12.283568+00:00",
+      "path": "data/analyses/item_50cc0395f5577882-b6b496b51d3e481aadba.json",
+      "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
+    },
+    "item_15dcde44f7c441cd:ea04238e1f10f86d8680": {
+      "item_id": "item_15dcde44f7c441cd",
+      "kind": "paper",
+      "title": "AGENTCAP: Capability-Based Runtime Authorization for Secure LLM Agent Execution",
+      "version": "v2",
+      "requested_version": "v2",
+      "fingerprint": "ea04238e1f10f86d8680",
+      "status": "ready",
+      "updated_at": "2026-12-05T13:31:59.024955+00:00",
+      "path": "data/analyses/item_15dcde44f7c441cd-ea04238e1f10f86d8680.json",
+      "message": "优先读请求授权与参数来源：安全边界在工具前，零ASR不能替代策略完整性与自适应检查。"
+    },
+    "item_c92381b1816264e9:e14037fd92ab96214d1b": {
+      "item_id": "item_c92381b1816264e9",
+      "kind": "paper",
+      "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "e14037fd92ab96214d1b",
+      "status": "ready",
+      "updated_at": "2026-12-05T13:31:11.436233+00:00",
+      "path": "data/analyses/item_c92381b1816264e9-e14037fd92ab96214d1b.json",
+      "message": "优先读影响上界和句柄边界：B bit限制概率放大，不等于B%风险或完整行动安全。"
+    },
+    "item_8f9fa172f738b788:8290294296253c2a16af": {
+      "item_id": "item_8f9fa172f738b788",
+      "kind": "paper",
+      "title": "HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "8290294296253c2a16af",
+      "status": "ready",
+      "updated_at": "2026-12-05T13:31:11.471117+00:00",
+      "path": "data/analyses/item_8f9fa172f738b788-8290294296253c2a16af.json",
+      "message": "选读评审管线：双假设与弃判有用，但高分只覆盖部分样本，注入安全证据很窄。"
     }
   }
 }

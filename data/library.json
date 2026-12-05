@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized_on": "2026-11-23",
-  "updated_at": "2026-12-05T10:37:59.101941+00:00",
+  "updated_at": "2026-12-05T13:32:00.072646+00:00",
   "themes": [
     "记忆投毒",
     "来源追踪",
@@ -3493,7 +3493,23 @@
       ],
       "focus": true,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "ea04238e1f10f86d8680",
+        "version": "v2",
+        "generated_at": "2026-12-05T13:31:59.024955+00:00",
+        "status": "ready",
+        "verdict": "优先读请求授权与参数来源：安全边界在工具前，零ASR不能替代策略完整性与自适应检查。",
+        "overview": "模型可以提出动作，模型外规则才决定能否执行。AgentCap用限次短期凭证和衰减委托限制工具权限；核心风险仍是漏绑参数、来源误标和未测攻击。",
+        "path": "data/analyses/item_15dcde44f7c441cd-ea04238e1f10f86d8680.json",
+        "recommendation": {
+          "headline": "Agent想转账，不代表它有权转账：把授权放到工具前",
+          "why_read": "直接对应参数来源、行动权限与多Agent委托，且报告残余攻击和正常任务代价。",
+          "read_next": "§2；图1；§3.2、§3.4；图3；§6",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_1612b60f71cc3c2f",
@@ -16472,7 +16488,23 @@
       ],
       "focus": true,
       "project_role": "工程项目",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "b6b496b51d3e481aadba",
+        "version": "0a00106332458e7e636c6b6a4e8134ff61081d89",
+        "generated_at": "2026-12-05T13:27:12.283568+00:00",
+        "status": "partial",
+        "verdict": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。",
+        "overview": "本次固定提交与 11 月 23 日相比，没有修改实现代码，只更新统计和统计工作流。下文沿用上次的核心代码核查，行号和实现仍对应当前提交：写入前检测并按策略决定处理，读取时再检查。重点仍是默认策略与可选检测器，而不是 star 或下载量。",
+        "path": "data/analyses/item_50cc0395f5577882-b6b496b51d3e481aadba.json",
+        "recommendation": {
+          "headline": "记忆防护库的默认配置，究竟会拦住什么",
+          "why_read": "适合作为记忆防御基线的代码阅读候选，先核对默认与强化配置。",
+          "read_next": "guard.py 的读写与异常处理；Policy.strict 与跨重置评测",
+          "update_summary": "仅 README、analytics 与统计工作流更新；实现未变，不重复精选。",
+          "substantive_update": false
+        },
+        "code_checked": true
+      }
     },
     {
       "id": "item_50fd2ac310b63481",
@@ -24034,7 +24066,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "8290294296253c2a16af",
+        "version": "v1",
+        "generated_at": "2026-12-05T13:31:11.471117+00:00",
+        "status": "ready",
+        "verdict": "选读评审管线：双假设与弃判有用，但高分只覆盖部分样本，注入安全证据很窄。",
+        "overview": "先假设接收、再假设拒绝，生成两套评分，交给训练过的小分类器排序。它提供可检查的评审结构，不能取代查新、实验验证或预测新idea投稿成功。",
+        "path": "data/analyses/item_8f9fa172f738b788-8290294296253c2a16af.json",
+        "recommendation": {
+          "headline": "先假设接收，再假设拒绝：双向评分能让自动评审更靠谱吗？",
+          "why_read": "适合学习结构化评审和保留未决，也能看到分类标签与科研价值之间的差距。",
+          "read_next": "图1；§3.3；表1、表2、表3；§5.2",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_8fcd8d09bb9fc01e",
@@ -32312,7 +32360,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "e14037fd92ab96214d1b",
+        "version": "v1",
+        "generated_at": "2026-12-05T13:31:11.436233+00:00",
+        "status": "ready",
+        "verdict": "优先读影响上界和句柄边界：B bit限制概率放大，不等于B%风险或完整行动安全。",
+        "overview": "规划器先预测有限选项，再让外部Reader以受预算约束的概率改变回答。它给出会话影响界，但参数句柄、来源标注、低效用和昂贵证书仍要单独处理。",
+        "path": "data/analyses/item_c92381b1816264e9-e14037fd92ab96214d1b.json",
+        "recommendation": {
+          "headline": "让网页只能影响规划几bit：这个安全保证到底管到哪里？",
+          "why_read": "把可证明的信息流约束与工具参数授权分开，适合对照今日AgentCap学习系统边界。",
+          "read_next": "图4；定理IV.2；§IV-F；图8、图10、图13；§VI",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_c97da99b4bb4939f",
@@ -39764,7 +39828,11 @@
     },
     "2026-12-05": {
       "items": {
-        "paper": [],
+        "paper": [
+          "item_15dcde44f7c441cd:v2",
+          "item_8f9fa172f738b788:v1",
+          "item_c92381b1816264e9:v1"
+        ],
         "repo": [],
         "news": []
       },
