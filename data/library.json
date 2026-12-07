@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized_on": "2026-11-23",
-  "updated_at": "2026-12-07T11:29:36.388779+00:00",
+  "updated_at": "2026-12-07T11:32:33.124737+00:00",
   "themes": [
     "记忆投毒",
     "来源追踪",
@@ -19122,7 +19122,23 @@
       ],
       "focus": true,
       "project_role": "工程项目",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "d008f812a433fc5b1f25",
+        "version": "fab658a1f662139c213704426b3a5e2ad506f616",
+        "generated_at": "2026-12-07T11:24:35.096059+00:00",
+        "status": "partial",
+        "verdict": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。",
+        "overview": "本次固定提交与 11 月 23 日相比，没有修改实现代码，只更新统计和统计工作流。下文沿用上次的核心代码核查，行号和实现仍对应当前提交：写入前检测并按策略决定处理，读取时再检查。重点仍是默认策略与可选检测器，而不是 star 或下载量。",
+        "path": "data/analyses/item_50cc0395f5577882-d008f812a433fc5b1f25.json",
+        "recommendation": {
+          "headline": "记忆防护库的默认配置，究竟会拦住什么",
+          "why_read": "适合作为记忆防御基线的代码阅读候选，先核对默认与强化配置。",
+          "read_next": "guard.py 的读写与异常处理；Policy.strict 与跨重置评测",
+          "update_summary": "仅 README、analytics 与统计工作流更新；实现未变，不重复精选。",
+          "substantive_update": false
+        },
+        "code_checked": true
+      }
     },
     {
       "id": "item_50fd2ac310b63481",
@@ -21588,7 +21604,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "64bfd24d7bbab2054983",
+        "version": "v2",
+        "generated_at": "2026-12-07T11:29:24.346312+00:00",
+        "status": "ready",
+        "verdict": "选读观点框架：资源与服务视角有助于拆权限，但本文没有新增实证安全结果。",
+        "overview": "把智能能力作为可组合服务，强调任务边界、记忆和权限是工程选择。它提供系统思考框架；是否更安全、能否恢复、宏观结论是否成立，仍需各自证据。",
+        "path": "data/analyses/item_63eb1708354fb216-64bfd24d7bbab2054983.json",
+        "recommendation": {
+          "headline": "把Agent拆成服务、记忆和权限，会改变哪些安全问题？",
+          "why_read": "用于理解角色隔离为什么需要真实接口与权限；作为框架选读，优先级低于实证论文。",
+          "read_next": "摘要；§2开头；§6—7",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_6449620b4c92ab90",
@@ -26718,7 +26750,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "f623ef550cbaaa33fe37",
+        "version": "v2",
+        "generated_at": "2026-12-07T11:29:24.301797+00:00",
+        "status": "ready",
+        "verdict": "优先读同输入配对与NA转移：近似KV加速会改变判断，但密集参考不等于漏洞真值。",
+        "overview": "固定代码、模型和提示，只改变跨上下文KV计算，安全报告仍会变化。真正要看哪些发现丢失或替换，以及命中、可解析和真值分母；总告警数和首token速度都不够。",
+        "path": "data/analyses/item_85fb0d3750ce67ae-f623ef550cbaaa33fe37.json",
+        "recommendation": {
+          "headline": "Agent之间复用KV省了时间，为什么安全审查却换了结论？",
+          "why_read": "学习用同输入配对和逐项转移验证推理优化，避免只看速度与总告警数。",
+          "read_next": "图1；§4.6；表1—2；图2；PrimeVul补充表6—7；§6",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_85fe860f51c28c81",
@@ -44202,7 +44250,23 @@
       ],
       "focus": false,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "e02b634657d832e62298",
+        "version": "v1",
+        "generated_at": "2026-12-07T11:29:24.257835+00:00",
+        "status": "ready",
+        "verdict": "优先读成功判据与未知处理：局部检查缺陷真实存在，严格裁判也不能自动当真值。",
+        "overview": "重放已有AgentDojo／AgentDyn工具日志，比较请求、执行和最终效果。结论重点是判据与分母，而不是稳健改写防御排行榜；模型裁判也需要状态和独立核验。",
+        "path": "data/analyses/item_f75b94675d938431-e02b634657d832e62298.json",
+        "recommendation": {
+          "headline": "Agent说要转账、发出请求、真的泄露：你的ASR到底数哪一步？",
+          "why_read": "在确定AgentDojo基线前，先把评分函数、未知日志和防御首选的证据核对清楚。",
+          "read_next": "§2；§4.2—4.3；表4—6；§6.2",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_f7c337fb9f6ab659",
@@ -45664,7 +45728,11 @@
     },
     "2026-12-07": {
       "items": {
-        "paper": [],
+        "paper": [
+          "item_63eb1708354fb216:v2",
+          "item_85fb0d3750ce67ae:v2",
+          "item_f75b94675d938431:v1"
+        ],
         "repo": [],
         "news": []
       },

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T13:31:59.039708+00:00",
+  "updated_at": "2026-12-07T11:32:32.427795+00:00",
   "items": {
     "item_163311fe87f0a7ae:75cded2e42309d0907e0": {
       "item_id": "item_163311fe87f0a7ae",
@@ -544,6 +544,54 @@
       "updated_at": "2026-12-05T13:31:11.471117+00:00",
       "path": "data/analyses/item_8f9fa172f738b788-8290294296253c2a16af.json",
       "message": "选读评审管线：双假设与弃判有用，但高分只覆盖部分样本，注入安全证据很窄。"
+    },
+    "item_50cc0395f5577882:d008f812a433fc5b1f25": {
+      "item_id": "item_50cc0395f5577882",
+      "kind": "repo",
+      "title": "OWASP/www-project-agent-memory-guard",
+      "version": "fab658a1f662139c213704426b3a5e2ad506f616",
+      "requested_version": "2026-12-07T01:05:55Z",
+      "fingerprint": "d008f812a433fc5b1f25",
+      "status": "partial",
+      "updated_at": "2026-12-07T11:24:35.096059+00:00",
+      "path": "data/analyses/item_50cc0395f5577882-d008f812a433fc5b1f25.json",
+      "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
+    },
+    "item_f75b94675d938431:e02b634657d832e62298": {
+      "item_id": "item_f75b94675d938431",
+      "kind": "paper",
+      "title": "Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "e02b634657d832e62298",
+      "status": "ready",
+      "updated_at": "2026-12-07T11:29:24.257835+00:00",
+      "path": "data/analyses/item_f75b94675d938431-e02b634657d832e62298.json",
+      "message": "优先读成功判据与未知处理：局部检查缺陷真实存在，严格裁判也不能自动当真值。"
+    },
+    "item_85fb0d3750ce67ae:f623ef550cbaaa33fe37": {
+      "item_id": "item_85fb0d3750ce67ae",
+      "kind": "paper",
+      "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+      "version": "v2",
+      "requested_version": "v2",
+      "fingerprint": "f623ef550cbaaa33fe37",
+      "status": "ready",
+      "updated_at": "2026-12-07T11:29:24.301797+00:00",
+      "path": "data/analyses/item_85fb0d3750ce67ae-f623ef550cbaaa33fe37.json",
+      "message": "优先读同输入配对与NA转移：近似KV加速会改变判断，但密集参考不等于漏洞真值。"
+    },
+    "item_63eb1708354fb216:64bfd24d7bbab2054983": {
+      "item_id": "item_63eb1708354fb216",
+      "kind": "paper",
+      "title": "Intelligence as a Resource",
+      "version": "v2",
+      "requested_version": "v2",
+      "fingerprint": "64bfd24d7bbab2054983",
+      "status": "ready",
+      "updated_at": "2026-12-07T11:29:24.346312+00:00",
+      "path": "data/analyses/item_63eb1708354fb216-64bfd24d7bbab2054983.json",
+      "message": "选读观点框架：资源与服务视角有助于拆权限，但本文没有新增实证安全结果。"
     }
   }
 }
