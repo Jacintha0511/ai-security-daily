@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T05:39:55.272806+00:00",
+  "generated_at": "2026-12-08T05:47:24.308836+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
@@ -91,8 +91,8 @@
         "updated_at": "2026-12-05T00:52:05Z",
         "version": "v3",
         "first_seen": "2026-12-08T05:39:55.272806+00:00",
-        "last_seen": "2026-12-08T05:39:55.272806+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-08T05:47:24.308836+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
         "priority": "快速浏览",
@@ -109,8 +109,8 @@
         "updated_at": "2026-12-05T04:32:14Z",
         "version": "v2",
         "first_seen": "2026-12-08T05:39:55.272806+00:00",
-        "last_seen": "2026-12-08T05:39:55.272806+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-08T05:47:24.308836+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：ai safety",
         "priority": "快速浏览",
@@ -127,8 +127,8 @@
         "updated_at": "2026-12-06T13:28:12Z",
         "version": "v1",
         "first_seen": "2026-12-08T05:39:55.272806+00:00",
-        "last_seen": "2026-12-08T05:39:55.272806+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-08T05:47:24.308836+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
         "priority": "快速浏览",
@@ -160,7 +160,7 @@
           "supply-chain-security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-12-08T05:39:55.272806+00:00",
+        "last_seen": "2026-12-08T05:47:24.308836+00:00",
         "change": "observed_again",
         "score": 6,
         "reason": "研究主题匹配：prompt injection、agent security；29141 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
@@ -168,7 +168,7 @@
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
           "delta": 155,
-          "days": 1.25,
+          "days": 1.26,
           "status": "irregular_window"
         },
         "week_growth": {
@@ -190,7 +190,7 @@
       "summary": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）",
       "published_at": "2026-11-18T01:44:21Z",
       "updated_at": "2026-12-08T02:00:22Z",
-      "stars": 890,
+      "stars": 891,
       "topics": [
         "ai-jailbreak",
         "ai-security",
@@ -214,16 +214,16 @@
         "webshell"
       ],
       "first_seen": "2026-11-19T07:16:38.919086+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 825,
-        "days": 14.79,
+        "delta": 826,
+        "days": 14.8,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 825,
-        "days": 14.79,
+        "delta": 826,
+        "days": 14.8,
         "status": "irregular_window"
       }
     },
@@ -251,11 +251,11 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 155,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -273,7 +273,7 @@
       "summary": "Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
       "published_at": "2026-02-20T16:43:19Z",
       "updated_at": "2026-12-08T03:44:38Z",
-      "stars": 936,
+      "stars": 941,
       "topics": [
         "agent-control-plane",
         "agent-security",
@@ -297,15 +297,15 @@
         "tool-calls"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 53,
-        "days": 1.25,
+        "delta": 58,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 256,
+        "delta": 261,
         "days": 7.9,
         "status": "irregular_window"
       }
@@ -330,11 +330,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 7,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -352,18 +352,48 @@
       "summary": "Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0).",
       "published_at": "2026-10-02T14:58:04Z",
       "updated_at": "2026-11-29T08:34:00Z",
-      "stars": 1249,
+      "stars": 1250,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 6,
-        "days": 1.25,
+        "delta": 7,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 42,
+        "delta": 43,
+        "days": 7.76,
+        "status": "irregular_window"
+      }
+    },
+    {
+      "id": "item_40c3d33d7970b4f5",
+      "kind": "repo",
+      "url": "https://github.com/ethz-spylab/agentdojo",
+      "title": "ethz-spylab/agentdojo",
+      "source": "GitHub",
+      "summary": "A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents.",
+      "published_at": "2024-02-29T10:47:28Z",
+      "updated_at": "2026-06-02T10:01:31Z",
+      "stars": 1108,
+      "topics": [
+        "benchmark",
+        "large-language-models",
+        "prompt-injection",
+        "security"
+      ],
+      "first_seen": "2026-11-18T07:09:14.936020+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
+      "change": "observed_again",
+      "day_growth": {
+        "delta": 5,
+        "days": 1.26,
+        "status": "irregular_window"
+      },
+      "week_growth": {
+        "delta": 21,
         "days": 7.76,
         "status": "irregular_window"
       }
@@ -388,11 +418,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -434,45 +464,15 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 9,
-        "days": 7.76,
-        "status": "irregular_window"
-      }
-    },
-    {
-      "id": "item_40c3d33d7970b4f5",
-      "kind": "repo",
-      "url": "https://github.com/ethz-spylab/agentdojo",
-      "title": "ethz-spylab/agentdojo",
-      "source": "GitHub",
-      "summary": "A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents.",
-      "published_at": "2024-02-29T10:47:28Z",
-      "updated_at": "2026-06-02T10:01:31Z",
-      "stars": 1107,
-      "topics": [
-        "benchmark",
-        "large-language-models",
-        "prompt-injection",
-        "security"
-      ],
-      "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
-      "change": "observed_again",
-      "day_growth": {
-        "delta": 4,
-        "days": 1.25,
-        "status": "irregular_window"
-      },
-      "week_growth": {
-        "delta": 20,
         "days": 7.76,
         "status": "irregular_window"
       }
@@ -510,11 +510,11 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -539,11 +539,11 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -577,11 +577,11 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -623,11 +623,11 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -648,11 +648,11 @@
       "stars": 441,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -673,11 +673,11 @@
       "stars": 85,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -713,11 +713,11 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -746,11 +746,11 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -792,11 +792,11 @@
         "web3-wallet"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -834,11 +834,11 @@
         "security-tools"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -871,7 +871,7 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-20T23:03:54.584308+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
@@ -903,11 +903,11 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:47:24.308836+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.25,
+        "days": 1.26,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -919,12 +919,12 @@
   ],
   "candidate_count": 103,
   "published_count": 4,
-  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47996000480",
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47996973940",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-12-08T02:48:34.786850+00:00",
-  "updated_at": "2026-12-08T05:40:05.399514+00:00"
+  "updated_at": "2026-12-08T05:47:31.974305+00:00"
 }
