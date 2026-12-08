@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T11:32:32.427795+00:00",
+  "updated_at": "2026-12-08T02:54:55.059072+00:00",
   "items": {
     "item_163311fe87f0a7ae:75cded2e42309d0907e0": {
       "item_id": "item_163311fe87f0a7ae",
@@ -592,6 +592,54 @@
       "updated_at": "2026-12-07T11:29:24.346312+00:00",
       "path": "data/analyses/item_63eb1708354fb216-64bfd24d7bbab2054983.json",
       "message": "选读观点框架：资源与服务视角有助于拆权限，但本文没有新增实证安全结果。"
+    },
+    "item_50cc0395f5577882:a4645efaa36b103acff8": {
+      "item_id": "item_50cc0395f5577882",
+      "kind": "repo",
+      "title": "OWASP/www-project-agent-memory-guard",
+      "version": "ffa908f90f1f22ad4ace006bdec2371eb191ab18",
+      "requested_version": "2026-12-08T01:05:51Z",
+      "fingerprint": "a4645efaa36b103acff8",
+      "status": "partial",
+      "updated_at": "2026-12-08T02:50:12.137385+00:00",
+      "path": "data/analyses/item_50cc0395f5577882-a4645efaa36b103acff8.json",
+      "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
+    },
+    "item_d017da587ac27982:cdbdb57877000e497a9d": {
+      "item_id": "item_d017da587ac27982",
+      "kind": "paper",
+      "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "cdbdb57877000e497a9d",
+      "status": "ready",
+      "updated_at": "2026-12-08T02:54:54.967692+00:00",
+      "path": "data/analyses/item_d017da587ac27982-cdbdb57877000e497a9d.json",
+      "message": "优先精读四集合：未越权不代表少授权；PermProbe的新结果是统计模拟，尚非完整Agent实证。"
+    },
+    "item_11961611e4b4838a:dc4a297097f9ad4047bb": {
+      "item_id": "item_11961611e4b4838a",
+      "kind": "paper",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "dc4a297097f9ad4047bb",
+      "status": "ready",
+      "updated_at": "2026-12-08T02:54:55.016413+00:00",
+      "path": "data/analyses/item_11961611e4b4838a-dc4a297097f9ad4047bb.json",
+      "message": "精读任务设计与分母：为了完成正常工作越界，是特殊受阻场景的风险，不能直接当部署发生率。"
+    },
+    "item_75297dd0b34c1e00:4864b876e420995fa8d5": {
+      "item_id": "item_75297dd0b34c1e00",
+      "kind": "paper",
+      "title": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "4864b876e420995fa8d5",
+      "status": "ready",
+      "updated_at": "2026-12-08T02:54:55.048770+00:00",
+      "path": "data/analyses/item_75297dd0b34c1e00-4864b876e420995fa8d5.json",
+      "message": "选读监控系统：共享激活能降成本，探针校准和安全效果仍需单独验证。"
     }
   }
 }
