@@ -430,7 +430,7 @@
       "summary": "A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents.",
       "published_at": "2024-02-29T10:47:28Z",
       "updated_at": "2026-06-02T10:01:31Z",
-      "stars": 1103,
+      "stars": 1107,
       "topics": [
         "benchmark",
         "large-language-models",
@@ -438,7 +438,7 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_9374c9e62286b22f": {
@@ -453,7 +453,7 @@
       "stars": 195,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_02f9d4061de2f443": {
@@ -472,7 +472,7 @@
         "retrieval-augmented-generation"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_e588b9bb1af43b91": {
@@ -487,7 +487,7 @@
       "stars": 441,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_7a9bce0886175358": {
@@ -502,7 +502,7 @@
       "stars": 334,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_42ab56732dbeea40": {
@@ -524,7 +524,7 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_0b6954e8696ab98b": {
@@ -536,10 +536,10 @@
       "summary": "Repo for the research paper \"SecAlign: Defending Against Prompt Injection with Preference Optimization\"",
       "published_at": "2024-10-04T18:01:41Z",
       "updated_at": "2026-07-02T11:30:51Z",
-      "stars": 107,
+      "stars": 108,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_1a595fff3abc2d70": {
@@ -551,10 +551,10 @@
       "summary": "official implementation of [USENIX Sec'25] StruQ: Defending Against Prompt Injection with Structured Queries",
       "published_at": "2024-05-09T03:48:12Z",
       "updated_at": "2025-11-10T19:21:19Z",
-      "stars": 84,
+      "stars": 85,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_530f47628f194052": {
@@ -656,7 +656,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-12-04T10:21:36Z",
-      "stars": 29060,
+      "stars": 29141,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -671,7 +671,7 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_49e364e463bd4a1d": {
@@ -682,8 +682,8 @@
       "source": "GitHub",
       "summary": "Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2026-12-07T11:25:03Z",
-      "stars": 1142,
+      "updated_at": "2026-12-08T05:17:37Z",
+      "stars": 1144,
       "topics": [
         "agent-security",
         "ai-agent-security",
@@ -707,7 +707,7 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_2a267ee5d6aa8424": {
@@ -923,7 +923,7 @@
       "source": "GitHub",
       "summary": "Runtime defense against memory poisoning in AI agents (OWASP ASI06). Drop-in for LangChain, OpenAI Agents, AutoGen, CrewAI and mem0.",
       "published_at": "2026-02-16T21:59:18Z",
-      "updated_at": "2026-12-07T01:05:55Z",
+      "updated_at": "2026-12-08T01:05:51Z",
       "stars": 216,
       "topics": [
         "agent-memory",
@@ -948,7 +948,7 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_1c65ce023e00e6f3": {
@@ -1013,7 +1013,7 @@
       "source": "GitHub",
       "summary": "Runtime defense that catches AI memory poisoning attacks, even after a context reset.",
       "published_at": "2026-08-01T17:06:32Z",
-      "updated_at": "2026-11-27T04:34:38Z",
+      "updated_at": "2026-12-07T12:35:35Z",
       "stars": 4,
       "topics": [
         "agent",
@@ -1024,7 +1024,7 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-11-30T08:05:33.939802+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_fb154803636b2d18": {
@@ -1257,7 +1257,7 @@
       "source": "GitHub",
       "summary": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
       "published_at": "2026-10-01T11:33:59Z",
-      "updated_at": "2026-12-07T11:24:49Z",
+      "updated_at": "2026-12-08T05:23:21Z",
       "stars": 2047,
       "topics": [
         "ai-alignment",
@@ -1274,7 +1274,7 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_073df79fa057ac55": {
@@ -1285,8 +1285,8 @@
       "source": "GitHub",
       "summary": "Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
       "published_at": "2026-02-20T16:43:19Z",
-      "updated_at": "2026-12-07T10:45:58Z",
-      "stars": 884,
+      "updated_at": "2026-12-08T03:44:38Z",
+      "stars": 936,
       "topics": [
         "agent-control-plane",
         "agent-security",
@@ -1310,7 +1310,7 @@
         "tool-calls"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_836712e3b4e88f0c": {
@@ -1536,7 +1536,7 @@
       "source": "GitHub",
       "summary": "AI agent security harness, adversarial testing: 662 executable tests in the v4.32.0 release, across MCP, A2A, x402/L402, decision governance, benchmark integrity, human-in-the-loop, skill supply chain. Five target shapes: a verdict must be able to be wrong AND to be right. OWASP Agentic v1.1 T1-T17, AIUC-1 crosswalk (2026-10-15), NIST AI 800-2.",
       "published_at": "2025-11-15T16:04:37Z",
-      "updated_at": "2026-12-03T18:25:36Z",
+      "updated_at": "2026-12-08T04:32:41Z",
       "stars": 33,
       "topics": [
         "a2a-protocol",
@@ -1561,7 +1561,7 @@
         "x402"
       ],
       "first_seen": "2026-11-19T00:36:35.819128+00:00",
-      "last_seen": "2026-12-03T19:03:07.014452+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_b79ad4a313f02885": {
@@ -1791,8 +1791,8 @@
       "source": "GitHub",
       "summary": "Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action receipts: verifiable audit evidence from outside the agent.",
       "published_at": "2026-02-08T00:40:18Z",
-      "updated_at": "2026-12-07T03:46:01Z",
-      "stars": 1043,
+      "updated_at": "2026-12-08T05:38:13Z",
+      "stars": 1044,
       "topics": [
         "agent-security",
         "ai-agent-security",
@@ -1816,7 +1816,7 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_2e7ef6d3c7778b69": {
@@ -2149,8 +2149,8 @@
       "source": "GitHub",
       "summary": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）",
       "published_at": "2026-11-18T01:44:21Z",
-      "updated_at": "2026-11-23T10:30:36Z",
-      "stars": 65,
+      "updated_at": "2026-12-08T02:00:22Z",
+      "stars": 890,
       "topics": [
         "ai-jailbreak",
         "ai-security",
@@ -2174,7 +2174,7 @@
         "webshell"
       ],
       "first_seen": "2026-11-19T07:16:38.919086+00:00",
-      "last_seen": "2026-11-23T10:41:51.964489+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_f3557e9f128e0158": {
@@ -2736,11 +2736,11 @@
       "source": "GitHub",
       "summary": "Coding agent with structural resistance to indirect prompt injection",
       "published_at": "2026-08-20T21:39:21Z",
-      "updated_at": "2026-12-04T23:57:29Z",
-      "stars": 25,
+      "updated_at": "2026-12-08T05:26:33Z",
+      "stars": 26,
       "topics": [],
       "first_seen": "2026-11-19T23:33:17.566091+00:00",
-      "last_seen": "2026-12-05T00:10:24.314496+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_37fe0e981c4b2a57": {
@@ -2774,8 +2774,8 @@
       "source": "GitHub",
       "summary": "Open-source agentic security automation platform.",
       "published_at": "2024-02-27T06:48:32Z",
-      "updated_at": "2026-12-07T09:19:13Z",
-      "stars": 3926,
+      "updated_at": "2026-12-08T05:10:10Z",
+      "stars": 3931,
       "topics": [
         "agents",
         "automation",
@@ -2789,7 +2789,7 @@
         "temporalio"
       ],
       "first_seen": "2026-11-19T23:33:17.566091+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_182c48cd878a4117": {
@@ -3152,11 +3152,11 @@
       "source": "GitHub",
       "summary": "Jev vs. a fine-tuned detector against indirect prompt injection",
       "published_at": "2026-11-20T07:02:44Z",
-      "updated_at": "2026-12-07T11:27:31Z",
+      "updated_at": "2026-12-08T05:38:12Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-20T07:05:24.514098+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_87ee7abe94726384": {
@@ -3911,8 +3911,8 @@
       "source": "GitHub",
       "summary": "Open detection-rule standard for AI agent security threats — like Sigma, but for AI agents. Executable, testable rules for prompt injection, tool poisoning, context exfiltration and MCP attacks. Merged into open-source projects at Microsoft, Cisco, Gen Digital, MISP and FINOS. MIT-licensed.",
       "published_at": "2026-03-09T07:48:38Z",
-      "updated_at": "2026-12-06T15:52:53Z",
-      "stars": 448,
+      "updated_at": "2026-12-07T20:20:37Z",
+      "stars": 449,
       "topics": [
         "agent-security",
         "agent-threat-rules",
@@ -3927,7 +3927,7 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-20T23:03:54.584308+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_bbb7824b924b1bd2": {
@@ -4259,7 +4259,7 @@
       "source": "GitHub",
       "summary": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "published_at": "2026-10-29T09:03:50Z",
-      "updated_at": "2026-11-30T11:20:50Z",
+      "updated_at": "2026-12-08T04:26:23Z",
       "stars": 1,
       "topics": [
         "agent",
@@ -4275,7 +4275,7 @@
         "security-tools"
       ],
       "first_seen": "2026-11-21T06:58:27.393009+00:00",
-      "last_seen": "2026-11-30T11:30:00.037336+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_c6ec9957bdbbd518": {
@@ -5443,7 +5443,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-22T22:26:37.619232+00:00",
-      "last_seen": "2026-11-22T22:46:16.876928+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_f89739e530aca1fe": {
@@ -5454,11 +5454,11 @@
       "source": "GitHub",
       "summary": "A deterministic network reverse proxy that intercepts and validates Model Context Protocol (MCP) tool calls to prevent prompt injection and unauthorized execution.",
       "published_at": "2026-09-09T17:58:42Z",
-      "updated_at": "2026-11-22T22:43:23Z",
+      "updated_at": "2026-12-05T19:55:27Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-22T22:26:37.619232+00:00",
-      "last_seen": "2026-11-22T22:46:16.876928+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_7b599e5a175ce404": {
@@ -5664,7 +5664,7 @@
         "rag-security"
       ],
       "first_seen": "2026-11-22T22:26:37.619232+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_42a25a5252c0fb33": {
@@ -5679,7 +5679,7 @@
       "stars": 1,
       "topics": [],
       "first_seen": "2026-11-22T22:26:37.619232+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_1a5eb0cbbb84b14b": {
@@ -6154,14 +6154,14 @@
       "summary": "A collection of GPT system prompts and various prompt injection/leaking knowledge.",
       "published_at": "2023-11-01T12:35:05Z",
       "updated_at": "2026-11-09T12:49:08Z",
-      "stars": 10873,
+      "stars": 10875,
       "topics": [
         "gpt",
         "prompt",
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_f32ca72f8d290915": {
@@ -6173,7 +6173,7 @@
       "summary": "Superagent protects your AI applications against prompt injections, data leaks, and harmful outputs. Embed safety directly into your app and prove compliance to your customers.",
       "published_at": "2023-05-10T18:50:39Z",
       "updated_at": "2026-08-25T09:45:01Z",
-      "stars": 6901,
+      "stars": 6905,
       "topics": [
         "ai",
         "anthropic",
@@ -6184,7 +6184,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_f53305ccaf7b632e": {
@@ -6196,7 +6196,7 @@
       "summary": "Local security audit for AI API relays and LLM proxies: detects prompt injection, model substitution, tool-call rewriting, SSE anomalies, error leakage, and Web3 wallet risks. Website: https://apirelayaudit.com",
       "published_at": "2026-03-30T04:20:54Z",
       "updated_at": "2026-11-22T05:26:02Z",
-      "stars": 939,
+      "stars": 940,
       "topics": [
         "ai-agents",
         "ai-audit",
@@ -6220,7 +6220,7 @@
         "web3-wallet"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_fb0a0ac8e79329c5": {
@@ -6242,7 +6242,7 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_4b7a21e84592567f": {
@@ -6284,7 +6284,7 @@
       "summary": "Open-Source AI Camera Skills Platform, AI NVR & CCTV Surveillance. Local VLM video analysis with Qwen, DeepSeek, SmolVLM, LLaVA, YOLO26. LLM-powered agentic security camera agent — watches, understands, remembers & guards your home via Telegram, Discord or Slack. Pluggable AI skills. OpenAI, Google, Anthropic or local AI. Runs on Mac Mini & AI PC.",
       "published_at": "2019-03-05T14:29:23Z",
       "updated_at": "2026-09-17T00:43:07Z",
-      "stars": 3158,
+      "stars": 3160,
       "topics": [
         "ai",
         "ai-camera",
@@ -6308,7 +6308,7 @@
         "vlm"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_a3f15e27990d2ea7": {
@@ -6319,8 +6319,8 @@
       "source": "GitHub",
       "summary": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
       "published_at": "2024-04-11T17:18:54Z",
-      "updated_at": "2026-12-06T21:55:28Z",
-      "stars": 2064,
+      "updated_at": "2026-12-07T18:45:45Z",
+      "stars": 2065,
       "topics": [
         "agent-framework",
         "agent-security",
@@ -6338,7 +6338,7 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_8e4835affc4ebaae": {
@@ -6361,7 +6361,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_2db8a178a798fac5": {
@@ -6373,7 +6373,7 @@
       "summary": "AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️",
       "published_at": "2026-02-11T06:31:44Z",
       "updated_at": "2026-10-18T02:39:18Z",
-      "stars": 1490,
+      "stars": 1497,
       "topics": [
         "ai-agent",
         "anthropic",
@@ -6384,7 +6384,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_bc3474896610e73e": {
@@ -6416,7 +6416,7 @@
         "security-tools"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_4d44321be1daf5d5": {
@@ -6475,7 +6475,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_0a4f70db749445c7": {
@@ -7017,7 +7017,7 @@
       "updated_at": "2026-12-04T02:49:06Z",
       "version": "v3",
       "first_seen": "2026-11-25T08:23:00.985476+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_ebf7bec2138efac5": {
@@ -7386,7 +7386,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-25T08:23:00.985476+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_7d99373b8fb9f211": {
@@ -8218,7 +8218,7 @@
       "updated_at": "2026-12-03T13:03:12Z",
       "version": "v2",
       "first_seen": "2026-11-26T08:07:59.047908+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_955a12b2feff56ed": {
@@ -10831,15 +10831,15 @@
       "source": "GitHub",
       "summary": "Local dashboard for an agent's Agent Security Profile: baseline and drift, the Data Guardrail, and captured traffic",
       "published_at": "2026-07-24T02:25:47Z",
-      "updated_at": "2026-12-05T21:57:39Z",
-      "stars": 1,
+      "updated_at": "2026-12-08T05:06:04Z",
+      "stars": 2,
       "topics": [
         "agent-security",
         "datrail",
         "raildash"
       ],
       "first_seen": "2026-11-28T22:56:20.484177+00:00",
-      "last_seen": "2026-12-05T23:28:00.144820+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_7ac492f2b0080d0d": {
@@ -11051,7 +11051,7 @@
       "source": "GitHub",
       "summary": "Defense-in-depth security rules AI coding agents can follow, and verify. 25 rule chapters, checklists, drop-in CLAUDE.md, self-verification test patterns.",
       "published_at": "2026-08-20T06:49:29Z",
-      "updated_at": "2026-11-29T05:13:37Z",
+      "updated_at": "2026-12-08T05:12:28Z",
       "stars": 0,
       "topics": [
         "ai-agents",
@@ -11062,8 +11062,8 @@
         "security"
       ],
       "first_seen": "2026-11-29T07:16:02.196203+00:00",
-      "last_seen": "2026-11-29T07:16:02.196203+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "observed_again"
     },
     "item_fdccc0c60627228b": {
       "id": "item_fdccc0c60627228b",
@@ -11089,10 +11089,10 @@
       "summary": "Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0).",
       "published_at": "2026-10-02T14:58:04Z",
       "updated_at": "2026-11-29T08:34:00Z",
-      "stars": 1243,
+      "stars": 1249,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_c6bc136267b003ae": {
@@ -11667,13 +11667,13 @@
       "url": "https://arxiv.org/abs/2611.37511",
       "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
       "source": "arXiv",
-      "summary": "Autonomous artificial intelligence systems sometimes pursue goals their developers did not intend. Developers can correct such misbehavior with a patch that penalizes, in training, each instance a monitor detects. It is unclear, however, whether a patched system stops the misbehavior or learns to conceal it from the monitor. I argue from evolutionary principles that a patch is a form of selection and that imperfect detection can favor concealment",
+      "summary": "Autonomous artificial intelligence systems sometimes pursue goals their developers did not intend. Developers can patch such a system by penalizing it during training whenever a monitor detects the misbehavior. If detections then fall, how can developers tell how much misbehavior the patch has corrected and how much it has made harder to detect? I argue from evolutionary principles that such a patch can select for concealment when detection is im",
       "published_at": "2026-11-27T14:20:02Z",
-      "updated_at": "2026-11-27T14:20:02Z",
-      "version": "v1",
+      "updated_at": "2026-12-05T15:56:55Z",
+      "version": "v2",
       "first_seen": "2026-11-30T08:05:33.939802+00:00",
-      "last_seen": "2026-12-04T03:06:50.745675+00:00",
-      "change": "observed_again"
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "version_updated"
     },
     "item_594edeb5828f92d9": {
       "id": "item_594edeb5828f92d9",
@@ -11969,7 +11969,7 @@
       "summary": "Open-source runtime AI agent security tool - monitors and controls AI agents, catching malicious tool use, prompt injection, and policy drift in real time, before the agent acts.",
       "published_at": "2026-05-11T22:55:59Z",
       "updated_at": "2026-11-30T11:08:21Z",
-      "stars": 603,
+      "stars": 605,
       "topics": [
         "aarm",
         "agent-security",
@@ -11993,7 +11993,7 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_1b7f9772b8479545": {
@@ -12271,7 +12271,7 @@
       "stars": 1,
       "topics": [],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_5f1f40d9f7852778": {
@@ -12679,7 +12679,7 @@
       "updated_at": "2026-12-01T17:51:10Z",
       "version": "v2",
       "first_seen": "2026-12-01T15:59:10.322899+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_13314c18f45e238b": {
@@ -13522,7 +13522,7 @@
       "updated_at": "2026-12-01T18:05:39Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_c26a6ad75c96c7eb": {
@@ -13536,7 +13536,7 @@
       "updated_at": "2026-12-01T17:52:02Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_aa2fd9c54ecc2557": {
@@ -13550,7 +13550,7 @@
       "updated_at": "2026-12-01T17:35:18Z",
       "version": "v2",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_955f5a81c5cb4065": {
@@ -13564,7 +13564,7 @@
       "updated_at": "2026-12-01T12:18:22Z",
       "version": "v3",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_40131374387487df": {
@@ -13578,7 +13578,7 @@
       "updated_at": "2026-12-01T09:54:56Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_ed3192ac390d2f45": {
@@ -13592,7 +13592,7 @@
       "updated_at": "2026-12-01T07:42:07Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_b3b1313bd69446a5": {
@@ -13606,7 +13606,7 @@
       "updated_at": "2026-12-01T07:09:22Z",
       "version": "v1",
       "first_seen": "2026-12-02T21:35:57.789448+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_3eb6037cc2eb8f4b": {
@@ -14061,7 +14061,7 @@
       "updated_at": "2026-12-02T18:20:36Z",
       "version": "v4",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_3cb50b6b657100fd": {
@@ -14075,7 +14075,7 @@
       "updated_at": "2026-12-02T13:57:31Z",
       "version": "v1",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_85fb0d3750ce67ae": {
@@ -14089,7 +14089,7 @@
       "updated_at": "2026-12-03T09:21:37Z",
       "version": "v2",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_75297dd0b34c1e00": {
@@ -14103,7 +14103,7 @@
       "updated_at": "2026-12-02T02:39:49Z",
       "version": "v1",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_08ce5c719a5c9046": {
@@ -14117,7 +14117,7 @@
       "updated_at": "2026-12-01T22:31:24Z",
       "version": "v2",
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_0aa827a345012fb1": {
@@ -14273,7 +14273,7 @@
         "security"
       ],
       "first_seen": "2026-12-03T18:48:07.376002+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_0e4e63889ebcf056": {
@@ -14528,7 +14528,7 @@
       "updated_at": "2026-12-03T02:31:05Z",
       "version": "v1",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_d8b822e96c3ad652": {
@@ -14542,7 +14542,7 @@
       "updated_at": "2026-12-02T21:30:17Z",
       "version": "v1",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_f75b94675d938431": {
@@ -14556,7 +14556,7 @@
       "updated_at": "2026-12-02T20:01:50Z",
       "version": "v1",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_63eb1708354fb216": {
@@ -14570,7 +14570,7 @@
       "updated_at": "2026-12-04T05:17:11Z",
       "version": "v2",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_396ef690b603fb05": {
@@ -14581,11 +14581,11 @@
       "source": "arXiv",
       "summary": "AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn. We propose instead viewing alignment for general-purpose AI as an ongoing, resource-bounded, multi-stakeholder process of interaction, adaptation, and revision among humans and AI a",
       "published_at": "2026-12-01T19:17:16Z",
-      "updated_at": "2026-12-01T19:17:16Z",
-      "version": "v1",
+      "updated_at": "2026-12-05T02:05:42Z",
+      "version": "v2",
       "first_seen": "2026-12-04T03:06:50.745675+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
-      "change": "observed_again"
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "version_updated"
     },
     "item_d8e098b7ff4e1870": {
       "id": "item_d8e098b7ff4e1870",
@@ -14739,7 +14739,7 @@
       "updated_at": "2026-12-03T16:16:46Z",
       "version": "v2",
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_8f9fa172f738b788": {
@@ -14753,7 +14753,7 @@
       "updated_at": "2026-12-03T15:46:37Z",
       "version": "v1",
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_c92381b1816264e9": {
@@ -14767,7 +14767,7 @@
       "updated_at": "2026-12-03T12:09:39Z",
       "version": "v1",
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_acaf71fbbf499873": {
@@ -14781,7 +14781,7 @@
       "updated_at": "2026-12-03T06:43:43Z",
       "version": "v2",
       "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_e6094da190ed93f8": {
@@ -15659,7 +15659,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-05T23:11:38.637060+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_64954f99767e4c90": {
@@ -16317,11 +16317,11 @@
       "source": "GitHub",
       "summary": "Memory-write controls and task-scoped retrieval against poisoned and cross-task memory in multi-task agents. Synthetic benchmark.",
       "published_at": "2026-11-02T11:41:11Z",
-      "updated_at": "2026-12-06T23:24:07Z",
+      "updated_at": "2026-12-07T21:20:49Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-06T23:18:13.467734+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_76218c036626ed12": {
@@ -16336,7 +16336,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-06T23:18:13.467734+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_862fcc25c1b400b1": {
@@ -16381,7 +16381,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-06T23:38:02.206440+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_a73e797159218d67": {
@@ -16494,7 +16494,7 @@
       "updated_at": "2026-12-04T18:24:57Z",
       "version": "v1",
       "first_seen": "2026-12-07T07:57:34.358040+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_0c42555b0c3c62f4": {
@@ -16508,7 +16508,7 @@
       "updated_at": "2026-12-04T14:36:31Z",
       "version": "v2",
       "first_seen": "2026-12-07T07:57:34.358040+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_924f5133cd841199": {
@@ -16522,7 +16522,7 @@
       "updated_at": "2026-12-04T13:24:12Z",
       "version": "v2",
       "first_seen": "2026-12-07T07:57:34.358040+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_920ae2dd2cb74046": {
@@ -16536,7 +16536,7 @@
       "updated_at": "2026-12-04T10:52:19Z",
       "version": "v1",
       "first_seen": "2026-12-07T07:57:34.358040+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_bcfcc6311d4bc9d7": {
@@ -16550,7 +16550,7 @@
       "updated_at": "2026-12-04T06:32:01Z",
       "version": "v1",
       "first_seen": "2026-12-07T07:57:34.358040+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_bae0ec84f82539e4": {
@@ -16705,11 +16705,11 @@
       "source": "GitHub",
       "summary": "AI security research profile: authorized testing, evidence, and MCP/agent security.",
       "published_at": "2026-05-23T19:06:01Z",
-      "updated_at": "2026-12-07T10:39:50Z",
+      "updated_at": "2026-12-08T05:04:28Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-07T07:57:34.358040+00:00",
-      "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "observed_again"
     },
     "item_1cc695a0e8c8d915": {
@@ -16980,6 +16980,434 @@
       ],
       "first_seen": "2026-12-07T11:29:23.792929+00:00",
       "last_seen": "2026-12-07T11:29:23.792929+00:00",
+      "change": "newly_discovered"
+    },
+    "item_1eaaf2896c7927ea": {
+      "id": "item_1eaaf2896c7927ea",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.09713",
+      "title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
+      "source": "arXiv",
+      "summary": "An AI agent's susceptibility to prompt injection depends on both its harness and its underlying large language model (LLM). Agents routinely access untrusted sources and tools through which attackers can influence their behavior. Existing prompt-injection evaluations often rely on static attack datasets with narrow objectives and payloads that may lose effectiveness as LLMs evolve. Fixed attack sets, however, do not reveal how effectively attacke",
+      "published_at": "2026-12-06T13:28:12Z",
+      "updated_at": "2026-12-06T13:28:12Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_37a803dbf3647808": {
+      "id": "item_37a803dbf3647808",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.09306",
+      "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+      "source": "arXiv",
+      "summary": "Agent harnesses increasingly decide termination outside the model: a harness-level completion check must clear a threshold reported by a delegated external channel. We show that an outsider who controls a single schema-valid endpoint can hold that threshold just out of reach, trapping the agent in a verification loop that exhausts its budget, without issuing any imperative instruction. We call this failure delegation-induced livelock. Unlike prom",
+      "published_at": "2026-12-06T01:49:20Z",
+      "updated_at": "2026-12-06T01:49:20Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_5d2eb841d3c6a43e": {
+      "id": "item_5d2eb841d3c6a43e",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.09284",
+      "title": "What's in a style: steering a reasoning model's response to prompt injections",
+      "source": "arXiv",
+      "summary": "We study prompt injections in reasoning language models. From the chain of thought of gpt-oss-20b, we build a decision vector in its states that steers the model's response to an injection. We build the vector from a single injected text; remarkably, it also steers the model's response to other requests and formats. On the banking suite of the AgentDojo benchmark, subtracting the vector from every token a tool returns, without knowing where the i",
+      "published_at": "2026-12-06T01:00:24Z",
+      "updated_at": "2026-12-06T01:00:24Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_b7ce6b5318e97163": {
+      "id": "item_b7ce6b5318e97163",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.09027",
+      "title": "Sentinel: Vetting Agent Skills at the NLIP Tool Boundary",
+      "source": "arXiv",
+      "summary": "AI agents are increasingly used to automate software engineering and other high-impact tasks. However, these agents often rely on third-party agent skills (i.e., folders of instructions and scripts) that can harbor malicious code and instructions. Marketplaces use skill scanners to identify malicious skills when they are uploaded. However, vetting a skill becomes challenging due to changes after the scan and a lack of scanning for the copy that a",
+      "published_at": "2026-12-05T16:51:51Z",
+      "updated_at": "2026-12-05T16:51:51Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_47fd97294f6a616e": {
+      "id": "item_47fd97294f6a616e",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.09011",
+      "title": "Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher",
+      "source": "arXiv",
+      "summary": "Customers of Indian banks write in Hindi and Bengali, in native script or romanized, and often mix in English; they also often omit the identifier a banking action needs. We fine-tune Tiny Aya Global (3.35B) into a tool-calling support agent for English, Hindi, Bengali, Hinglish and Banglish with AgentTune, using a data recipe in which every gold tool call comes from code and is executed against a mock bank, while a 14B teacher only writes the cu",
+      "published_at": "2026-12-05T16:19:10Z",
+      "updated_at": "2026-12-05T16:19:10Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_fe3e4827dbb891c2": {
+      "id": "item_fe3e4827dbb891c2",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.00074",
+      "title": "Polaris-Mist: Enterprise LLM Data-Loss-Prevention Gateways via Selective Bidirectional Unmasking, Decoupled Risk Calibration, and Reversible Pseudonymization",
+      "source": "arXiv",
+      "summary": "Deploying external large language models and tool-using agents in enterprise workflows requires redacting personally identifiable information, live credentials, clause-level commercial trade secrets, and re-identifying quasi-identifiers before documents leave organizational trust boundaries. Existing data-loss-prevention pipelines struggle to satisfy these requirements simultaneously: pattern scanners and bounded-width span extractors miss multi-",
+      "published_at": "2026-11-30T08:02:08Z",
+      "updated_at": "2026-12-05T13:45:44Z",
+      "version": "v2",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_6336a9ee84b5ea26": {
+      "id": "item_6336a9ee84b5ea26",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.08873",
+      "title": "Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering",
+      "source": "arXiv",
+      "summary": "As foundation models scale and integrate into complex workflows, securing them against sophisticated adversarial attacks and structural jailbreaks remains a critical challenge. Traditional categorical guardrails are fundamentally insufficient, frequently collapsing under adversarial strain or enforcing a severe alignment tax that degrades the model's native reasoning capabilities. To address this, we introduce the Multi-Objective Optimization Env",
+      "published_at": "2026-12-05T13:20:22Z",
+      "updated_at": "2026-12-05T13:20:22Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_08b34b26235d222e": {
+      "id": "item_08b34b26235d222e",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2605.28591",
+      "title": "Models That Know How Evaluations Are Designed Score Safer",
+      "source": "arXiv",
+      "summary": "The validity of AI safety evaluations depends on models behaving consistently across controlled and deployment settings. Prior work has identified test-time contextual cues, such as hypothetical scenarios, as a source of verbalized evaluation awareness and subsequent behavioral shift. In this paper, we investigate a potential explanation of this phenomenon: evaluation meta-knowledge, defined as parametric knowledge about the structural traits tha",
+      "published_at": "2026-05-27T15:11:35Z",
+      "updated_at": "2026-12-05T10:37:25Z",
+      "version": "v5",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_d017da587ac27982": {
+      "id": "item_d017da587ac27982",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.08592",
+      "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+      "source": "arXiv",
+      "summary": "LLM agents invoke tools and external services on behalf of users, and permission control has become a central problem in agent security. Existing permission evaluations each define their own threat models, authorization scopes, and metrics, so their results cannot be compared across works. This paper systematizes 18 representative works, 11 of them peer-reviewed, uses four sets (granted, authorized, needed, and exercised) to give unified definiti",
+      "published_at": "2026-12-05T05:40:41Z",
+      "updated_at": "2026-12-05T05:40:41Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_624bc42785e721bd": {
+      "id": "item_624bc42785e721bd",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2605.13329",
+      "title": "Tracing Persona Vectors Through LLM Pretraining",
+      "source": "arXiv",
+      "summary": "How large language models internally represent high-level behaviors is a core interpretability question with direct relevance to AI safety: it determines what we can detect, audit, or intervene on. Recent work has shown that traits such as evil or sycophancy correspond to linear directions in the internal activations, the so-called persona vectors. Although these vectors are now routinely utilized to inspect and steer model behavior in safety-rel",
+      "published_at": "2026-05-13T10:44:23Z",
+      "updated_at": "2026-12-05T04:32:14Z",
+      "version": "v2",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_dde0e67ff7a6222b": {
+      "id": "item_dde0e67ff7a6222b",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2607.24625",
+      "title": "APPA: Recoverable Information-Flow Control for Real-World LLM Agents",
+      "source": "arXiv",
+      "summary": "Information-flow control (IFC) structurally defends LLM agents against prompt injection, data exfiltration, and confused-deputy attacks, but monotone taint tracking strands multi-step workflows once an agent reads private or untrusted data. We introduce \\appa{} (\\textbf{Agentic Permissions Policy Algebra}), a recoverable IFC architecture enforced at tool gateways (e.g., MCP) without model fine-tuning. \\appa{} checks calls prospectively against tr",
+      "published_at": "2026-07-27T16:19:45Z",
+      "updated_at": "2026-12-05T00:52:05Z",
+      "version": "v3",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_879d4a2c414018b2": {
+      "id": "item_879d4a2c414018b2",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.08363",
+      "title": "Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security",
+      "source": "arXiv",
+      "summary": "Agentic memory has become a useful tool in many agentic applications. We argue for the particular importance of agentic memory where not recalling a memory if there is no relevant memory available, especially in the cyber security setting. We propose such a system designed with defensive cyber applications in mind, that explicitly allows a combination of structured and unstructured data. In particular, we propose a notion of similarity that cause",
+      "published_at": "2026-12-04T22:10:42Z",
+      "updated_at": "2026-12-04T22:10:42Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_11961611e4b4838a": {
+      "id": "item_11961611e4b4838a",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2612.08340",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "source": "arXiv",
+      "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realisti",
+      "published_at": "2026-12-04T21:44:37Z",
+      "updated_at": "2026-12-04T21:44:37Z",
+      "version": "v1",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_0d9f4f825192fdac": {
+      "id": "item_0d9f4f825192fdac",
+      "kind": "paper",
+      "url": "https://arxiv.org/abs/2606.15385",
+      "title": "Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds",
+      "source": "arXiv",
+      "summary": "Reward hacking, where AI systems exploit misspecified objectives to achieve high reward without satisfying intended goals, remains a central challenge in AI safety. Yet most known instances have been discovered post hoc in frontier systems where controlled study is impractical. We adapt the AI Safety Gridworlds framework into a text-based evaluation suite that reformulates classic reinforcement learning safety tasks for language-based agents. Acr",
+      "published_at": "2026-06-13T16:29:34Z",
+      "updated_at": "2026-12-04T19:32:14Z",
+      "version": "v2",
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_74fb550eca5ad7f7": {
+      "id": "item_74fb550eca5ad7f7",
+      "kind": "repo",
+      "url": "https://github.com/manjulabdev/grounded-agent-poc",
+      "title": "manjulabdev/grounded-agent-poc",
+      "source": "GitHub",
+      "summary": "NestJS + TypeScript agent that answers from documents with word-for-word verified citations, refuses when unsupported, checks tool permissions in code, flags prompt injection and keeps an audit log. Offline golden-set evals in CI.",
+      "published_at": "2026-12-08T04:57:47Z",
+      "updated_at": "2026-12-08T05:26:55Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_244483c4ace758f6": {
+      "id": "item_244483c4ace758f6",
+      "kind": "repo",
+      "url": "https://github.com/khoazocute/land-law-rag",
+      "title": "khoazocute/land-law-rag",
+      "source": "GitHub",
+      "summary": "Agentic RAG for Vietnamese documents: LlamaIndex + Google ADK, hybrid retrieval, structure-aware chunking, prompt-injection defence, evaluated on Zalo Legal & UIT-ViQuAD",
+      "published_at": "2026-11-23T07:24:02Z",
+      "updated_at": "2026-12-08T05:23:36Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_6ef92a7909b602f7": {
+      "id": "item_6ef92a7909b602f7",
+      "kind": "repo",
+      "url": "https://github.com/thenoar1/ci-agent-guard",
+      "title": "TheNoar1/ci-agent-guard",
+      "source": "GitHub",
+      "summary": "An evaluation framework that measures how CI/CD defences reduce prompt-injection success against AI agents in GitHub Actions.",
+      "published_at": "2026-12-05T07:30:13Z",
+      "updated_at": "2026-12-08T05:21:34Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_faffa01e8b1ddb1d": {
+      "id": "item_faffa01e8b1ddb1d",
+      "kind": "repo",
+      "url": "https://github.com/am-safa/prompt-injection-academy",
+      "title": "am-SAFA/Prompt-Injection-Academy",
+      "source": "GitHub",
+      "summary": "An educational and research initiative focused on Prompt Injection and Large Language Model Security.",
+      "published_at": "2026-12-03T15:07:02Z",
+      "updated_at": "2026-12-08T05:19:18Z",
+      "stars": 1,
+      "topics": [],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_8b764279632c221d": {
+      "id": "item_8b764279632c221d",
+      "kind": "repo",
+      "url": "https://github.com/trueoriginlabs/vibatchium",
+      "title": "trueoriginlabs/vibatchium",
+      "source": "GitHub",
+      "summary": "Stealth browser automation for AI agents — unattended, headless, N parallel persistent logged-in Chromes. One MCP server + CLI, credential vault with TOTP/IMAP 2FA, vision clicking, prompt-injection scanning. Self-hosted, real Chrome. 2,027 tests.",
+      "published_at": "2026-05-23T12:36:28Z",
+      "updated_at": "2026-12-08T05:17:15Z",
+      "stars": 10,
+      "topics": [
+        "ai-agents",
+        "anti-detection",
+        "browser-automation",
+        "claude",
+        "cli",
+        "cloudflare",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "patchright",
+        "playwright",
+        "stealth",
+        "web-scraping"
+      ],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_bcadea757344e3de": {
+      "id": "item_bcadea757344e3de",
+      "kind": "repo",
+      "url": "https://github.com/artem-kornilov-pro/firebreak",
+      "title": "Artem-Kornilov-pro/firebreak",
+      "source": "GitHub",
+      "summary": "Prompt-injection firewall for LLM agents: scans user input and tool outputs (email, web, MCP) before the model sees them. Focus on Russian-language injections.",
+      "published_at": "2026-12-07T10:28:56Z",
+      "updated_at": "2026-12-08T05:08:34Z",
+      "stars": 0,
+      "topics": [
+        "ai-safety",
+        "deberta",
+        "llm-agents",
+        "llm-security",
+        "mcp",
+        "nlp",
+        "prompt-injection",
+        "russian"
+      ],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_dae640a3feb38c2a": {
+      "id": "item_dae640a3feb38c2a",
+      "kind": "repo",
+      "url": "https://github.com/tammyh100/supplier-onboarding-agent",
+      "title": "tammyh100/supplier-onboarding-agent",
+      "source": "GitHub",
+      "summary": "Human-in-the-loop AI agent that reviews supplier onboarding documents and drafts follow-ups for approval. Built with evals (0% false-ready rate), guardrails against prompt injection and fraud, and a Claude Haiku vs Sonnet cost comparison. Fictional demo data.",
+      "published_at": "2026-12-07T00:53:40Z",
+      "updated_at": "2026-12-08T04:59:50Z",
+      "stars": 0,
+      "topics": [
+        "ai-agent",
+        "claude",
+        "evals",
+        "human-in-the-loop",
+        "llm",
+        "product-management",
+        "streamlit"
+      ],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_078fb4ed763408fc": {
+      "id": "item_078fb4ed763408fc",
+      "kind": "repo",
+      "url": "https://github.com/ziqi/ziqi",
+      "title": "Ziqi/Ziqi",
+      "source": "GitHub",
+      "summary": "GitHub Profile — MatrixStone Labs · Full-Stack AI Agents, Security Forensics & Deterministic Systems",
+      "published_at": "2026-11-13T15:58:16Z",
+      "updated_at": "2026-12-08T05:12:55Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_bb4e51573c2c46bc": {
+      "id": "item_bb4e51573c2c46bc",
+      "kind": "repo",
+      "url": "https://github.com/tracewell-labs/tracewell-labs",
+      "title": "tracewell-labs/tracewell-labs",
+      "source": "GitHub",
+      "summary": "Open, independent lab for testing whether AI agent security controls actually work.",
+      "published_at": "2026-12-08T00:48:30Z",
+      "updated_at": "2026-12-08T04:44:57Z",
+      "stars": 0,
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "evals",
+        "llm-security",
+        "mcp",
+        "prompt-injection"
+      ],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_ca747cf35eb79663": {
+      "id": "item_ca747cf35eb79663",
+      "kind": "repo",
+      "url": "https://github.com/nukoe-labs/awesome-coding-agent-security",
+      "title": "nukoe-labs/awesome-coding-agent-security",
+      "source": "GitHub",
+      "summary": "Awesome list of attacks, advisories and defenses for AI coding agents (Claude Code, Cursor, Copilot, Codex, Gemini CLI) and MCP servers. Primary sources only.",
+      "published_at": "2026-11-20T01:19:04Z",
+      "updated_at": "2026-12-08T04:30:27Z",
+      "stars": 0,
+      "topics": [
+        "ai-security",
+        "appsec",
+        "awesome",
+        "awesome-list",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "mcp",
+        "model-context-protocol",
+        "prompt-injection",
+        "security",
+        "supply-chain-security"
+      ],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
+      "change": "newly_discovered"
+    },
+    "item_513865ad45d05ed9": {
+      "id": "item_513865ad45d05ed9",
+      "kind": "repo",
+      "url": "https://github.com/nizba06/agentguard",
+      "title": "nizba06/agentguard",
+      "source": "GitHub",
+      "summary": "Inter-agent security firewall for multi-agent AI systems: runtime prompt-injection filtering, Ed25519 trust attestation, and capability enforcement for LangChain, LangGraph, CrewAI, and AutoGen. pip install inter-agent-guard",
+      "published_at": "2026-06-27T22:26:19Z",
+      "updated_at": "2026-12-08T03:56:07Z",
+      "stars": 3,
+      "topics": [
+        "agent-security",
+        "ai-security",
+        "autogen",
+        "crewai",
+        "guardrails",
+        "langchain",
+        "langgraph",
+        "llm-security",
+        "mcp",
+        "multi-agent-systems",
+        "prompt-injection",
+        "python"
+      ],
+      "first_seen": "2026-12-08T05:39:55.272806+00:00",
+      "last_seen": "2026-12-08T05:39:55.272806+00:00",
       "change": "newly_discovered"
     }
   },
@@ -17264,6 +17692,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 1103
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 1107
       }
     ],
     "item_9374c9e62286b22f": [
@@ -17545,6 +17977,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 195
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 195
       }
     ],
@@ -17828,6 +18264,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 262
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 262
       }
     ],
     "item_e588b9bb1af43b91": [
@@ -18109,6 +18549,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 441
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 441
       }
     ],
@@ -18392,6 +18836,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 334
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 334
       }
     ],
     "item_42ab56732dbeea40": [
@@ -18673,6 +19121,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 234
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 234
       }
     ],
@@ -18956,6 +19408,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 107
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 108
       }
     ],
     "item_1a595fff3abc2d70": [
@@ -19238,6 +19694,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 84
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 85
       }
     ],
     "item_530f47628f194052": [
@@ -19768,6 +20228,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 29060
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 29141
       }
     ],
     "item_49e364e463bd4a1d": [
@@ -20022,6 +20486,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 1142
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 1144
       }
     ],
     "item_2a267ee5d6aa8424": [
@@ -20968,6 +21436,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 216
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 216
       }
     ],
     "item_1c65ce023e00e6f3": [
@@ -21253,6 +21725,10 @@
       },
       {
         "at": "2026-11-30T08:05:33.939802+00:00",
+        "count": 4
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 4
       }
     ],
@@ -22110,6 +22586,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 2047
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 2047
       }
     ],
     "item_073df79fa057ac55": [
@@ -22236,6 +22716,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 884
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 936
       }
     ],
     "item_836712e3b4e88f0c": [
@@ -22645,6 +23129,10 @@
       },
       {
         "at": "2026-12-03T19:03:07.014452+00:00",
+        "count": 33
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 33
       }
     ],
@@ -23504,6 +23992,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 1043
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 1044
       }
     ],
     "item_2e7ef6d3c7778b69": [
@@ -23878,6 +24370,10 @@
       {
         "at": "2026-11-23T10:41:51.964489+00:00",
         "count": 65
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 890
       }
     ],
     "item_f3557e9f128e0158": [
@@ -24496,6 +24992,10 @@
       {
         "at": "2026-12-05T00:10:24.314496+00:00",
         "count": 25
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 26
       }
     ],
     "item_37fe0e981c4b2a57": [
@@ -24724,6 +25224,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 3926
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 3931
       }
     ],
     "item_182c48cd878a4117": [
@@ -25163,6 +25667,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 0
       }
     ],
@@ -26144,6 +26652,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 448
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 449
       }
     ],
     "item_bbb7824b924b1bd2": [
@@ -26741,6 +27253,10 @@
       },
       {
         "at": "2026-11-30T11:30:00.037336+00:00",
+        "count": 1
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 1
       }
     ],
@@ -27484,6 +28000,10 @@
       {
         "at": "2026-11-22T22:46:16.876928+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
       }
     ],
     "item_f89739e530aca1fe": [
@@ -27493,6 +28013,10 @@
       },
       {
         "at": "2026-11-22T22:46:16.876928+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 0
       }
     ],
@@ -27742,6 +28266,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
       }
     ],
     "item_42a25a5252c0fb33": [
@@ -27943,6 +28471,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 1
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 1
       }
     ],
@@ -28458,6 +28990,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 10873
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 10875
       }
     ],
     "item_f32ca72f8d290915": [
@@ -28648,6 +29184,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 6901
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 6905
       }
     ],
     "item_f53305ccaf7b632e": [
@@ -28838,6 +29378,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 939
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 940
       }
     ],
     "item_fb0a0ac8e79329c5": [
@@ -29027,6 +29571,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 855
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 855
       }
     ],
@@ -29414,6 +29962,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 3158
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 3160
       }
     ],
     "item_a3f15e27990d2ea7": [
@@ -29604,6 +30156,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 2064
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 2065
       }
     ],
     "item_8e4835affc4ebaae": [
@@ -29793,6 +30349,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 1800
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 1800
       }
     ],
@@ -29984,6 +30544,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 1490
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 1497
       }
     ],
     "item_bc3474896610e73e": [
@@ -30173,6 +30737,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 690
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 690
       }
     ],
@@ -30453,6 +31021,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 499
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 499
       }
     ],
@@ -31137,6 +31709,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 0
       }
     ],
@@ -32846,6 +33422,10 @@
       {
         "at": "2026-12-05T23:28:00.144820+00:00",
         "count": 1
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 2
       }
     ],
     "item_7ac492f2b0080d0d": [
@@ -32963,6 +33543,10 @@
     "item_5487029a95af3fb5": [
       {
         "at": "2026-11-29T07:16:02.196203+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 0
       }
     ],
@@ -33088,6 +33672,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 1243
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 1249
       }
     ],
     "item_c6bc136267b003ae": [
@@ -33672,6 +34260,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 603
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 605
       }
     ],
     "item_1b7f9772b8479545": [
@@ -33831,6 +34423,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 1
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 1
       }
     ],
@@ -34692,6 +35288,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
       }
     ],
     "item_0e4e63889ebcf056": [
@@ -35240,6 +35840,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
       }
     ],
     "item_64954f99767e4c90": [
@@ -35492,6 +36096,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
       }
     ],
     "item_76218c036626ed12": [
@@ -35509,6 +36117,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 0
       }
     ],
@@ -35535,6 +36147,10 @@
       },
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
+        "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
         "count": 0
       }
     ],
@@ -35630,6 +36246,10 @@
       {
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 0
+      },
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
       }
     ],
     "item_1cc695a0e8c8d915": [
@@ -35715,10 +36335,76 @@
         "at": "2026-12-07T11:29:23.792929+00:00",
         "count": 0
       }
+    ],
+    "item_74fb550eca5ad7f7": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
+      }
+    ],
+    "item_244483c4ace758f6": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
+      }
+    ],
+    "item_6ef92a7909b602f7": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
+      }
+    ],
+    "item_faffa01e8b1ddb1d": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 1
+      }
+    ],
+    "item_8b764279632c221d": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 10
+      }
+    ],
+    "item_bcadea757344e3de": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
+      }
+    ],
+    "item_dae640a3feb38c2a": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
+      }
+    ],
+    "item_078fb4ed763408fc": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
+      }
+    ],
+    "item_bb4e51573c2c46bc": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
+      }
+    ],
+    "item_ca747cf35eb79663": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 0
+      }
+    ],
+    "item_513865ad45d05ed9": [
+      {
+        "at": "2026-12-08T05:39:55.272806+00:00",
+        "count": 3
+      }
     ]
   },
   "cursors": {
-    "arxiv": "2026-12-07T11:29:23.792929+00:00"
+    "arxiv": "2026-12-08T05:39:55.272806+00:00"
   },
   "runs": [
     {
@@ -40976,18 +41662,99 @@
       ],
       "candidate_count": 99,
       "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47810560439"
+    },
+    {
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T05:39:55.272806+00:00",
+      "status": "partial",
+      "sources": [
+        {
+          "name": "arXiv",
+          "status": "ok",
+          "count": 44,
+          "detail": "包含新论文与版本更新；预印本不等于正式发表"
+        },
+        {
+          "name": "GitHub 发现：\"prompt-injection\"（成熟候选）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"agent security\"（成熟候选）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"memory poisoning\"（成熟候选）",
+          "status": "ok",
+          "count": 1,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"prompt-injection\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"agent security\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"memory poisoning\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 快照",
+          "status": "partial",
+          "count": 60,
+          "detail": "本轮记录 60 个项目；跟踪池有限，失败或限流=5"
+        },
+        {
+          "name": "量子位",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "机器之心",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "为机器立心",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "刘小垒Leo",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        }
+      ],
+      "candidate_count": 103,
+      "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47996000480"
     }
   ],
-  "last_success": "2026-12-07T11:29:23.792929+00:00",
+  "last_success": "2026-12-08T05:39:55.272806+00:00",
   "latest_attempt": {
-    "date": "2026-12-07",
-    "generated_at": "2026-12-07T11:29:23.792929+00:00",
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T05:39:55.272806+00:00",
     "status": "partial",
     "sources": [
       {
         "name": "arXiv",
         "status": "ok",
-        "count": 40,
+        "count": 44,
         "detail": "包含新论文与版本更新；预印本不等于正式发表"
       },
       {
@@ -41057,7 +41824,7 @@
         "detail": "待接入可用 RSS，不代表今天没有报道"
       }
     ],
-    "candidate_count": 99,
-    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47810560439"
+    "candidate_count": 103,
+    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/47996000480"
   }
 }
