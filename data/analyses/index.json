@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T02:54:55.059072+00:00",
+  "updated_at": "2026-12-09T04:29:06.270394+00:00",
   "items": {
     "item_163311fe87f0a7ae:75cded2e42309d0907e0": {
       "item_id": "item_163311fe87f0a7ae",
@@ -640,6 +640,54 @@
       "updated_at": "2026-12-08T02:54:55.048770+00:00",
       "path": "data/analyses/item_75297dd0b34c1e00-4864b876e420995fa8d5.json",
       "message": "选读监控系统：共享激活能降成本，探针校准和安全效果仍需单独验证。"
+    },
+    "item_50cc0395f5577882:4463b7e1464cdcc72f41": {
+      "item_id": "item_50cc0395f5577882",
+      "kind": "repo",
+      "title": "OWASP/www-project-agent-memory-guard",
+      "version": "8431f8dc414900b0f909efd864c5653b27ea40a3",
+      "requested_version": "2026-12-09T01:05:27Z",
+      "fingerprint": "4463b7e1464cdcc72f41",
+      "status": "partial",
+      "updated_at": "2026-12-09T04:21:51.089795+00:00",
+      "path": "data/analyses/item_50cc0395f5577882-4463b7e1464cdcc72f41.json",
+      "message": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。"
+    },
+    "item_69ca76a4e08a1a7d:c9c0e489c3ee09f9990e": {
+      "item_id": "item_69ca76a4e08a1a7d",
+      "kind": "paper",
+      "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+      "version": "v1",
+      "requested_version": "v1",
+      "fingerprint": "c9c0e489c3ee09f9990e",
+      "status": "ready",
+      "updated_at": "2026-12-09T04:29:06.222360+00:00",
+      "path": "data/analyses/item_69ca76a4e08a1a7d-c9c0e489c3ee09f9990e.json",
+      "message": "优先读：执行前查权限有效，但只管角色允许的动作，管不了所有任务错误。"
+    },
+    "item_dde0e67ff7a6222b:b65dbd5d2fb3df14c8e9": {
+      "item_id": "item_dde0e67ff7a6222b",
+      "kind": "paper",
+      "title": "APPA: Recoverable Information-Flow Control for Real-World LLM Agents",
+      "version": "v3",
+      "requested_version": "v3",
+      "fingerprint": "b65dbd5d2fb3df14c8e9",
+      "status": "ready",
+      "updated_at": "2026-12-09T04:29:06.241951+00:00",
+      "path": "data/analyses/item_dde0e67ff7a6222b-b65dbd5d2fb3df14c8e9.json",
+      "message": "重点读：解决防泄露后的任务卡死，但零攻击结果包含零次持久记忆写入。"
+    },
+    "item_624bc42785e721bd:9685ef969665820885d1": {
+      "item_id": "item_624bc42785e721bd",
+      "kind": "paper",
+      "title": "Tracing Persona Vectors Through LLM Pretraining",
+      "version": "v2",
+      "requested_version": "v2",
+      "fingerprint": "9685ef969665820885d1",
+      "status": "ready",
+      "updated_at": "2026-12-09T04:29:06.262250+00:00",
+      "path": "data/analyses/item_624bc42785e721bd-9685ef969665820885d1.json",
+      "message": "补充阅读：早期内部方向能延续到后训练，但“找到方向”与“有效防御”之间仍有实验距离。"
     }
   }
 }

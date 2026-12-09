@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized_on": "2026-11-23",
-  "updated_at": "2026-12-09T02:54:28.739267+00:00",
+  "updated_at": "2026-12-09T04:29:35.018322+00:00",
   "themes": [
     "记忆投毒",
     "来源追踪",
@@ -21453,7 +21453,23 @@
       ],
       "focus": true,
       "project_role": "工程项目",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "4463b7e1464cdcc72f41",
+        "version": "8431f8dc414900b0f909efd864c5653b27ea40a3",
+        "generated_at": "2026-12-09T04:21:51.089795+00:00",
+        "status": "partial",
+        "verdict": "本次只有下载、访问统计、README 数字与统计工作流变化；复用已核查的实现导读，不作为新功能重复推荐。",
+        "overview": "本次固定提交与 11 月 23 日相比，没有修改实现代码，只更新统计和统计工作流。下文沿用上次的核心代码核查，行号和实现仍对应当前提交：写入前检测并按策略决定处理，读取时再检查。重点仍是默认策略与可选检测器，而不是 star 或下载量。",
+        "path": "data/analyses/item_50cc0395f5577882-4463b7e1464cdcc72f41.json",
+        "recommendation": {
+          "headline": "记忆防护库的默认配置，究竟会拦住什么",
+          "why_read": "适合作为记忆防御基线的代码阅读候选，先核对默认与强化配置。",
+          "read_next": "guard.py 的读写与异常处理；Policy.strict 与跨重置评测",
+          "update_summary": "仅 README、analytics 与统计工作流更新；实现未变，不重复精选。",
+          "substantive_update": false
+        },
+        "code_checked": true
+      }
     },
     {
       "id": "item_50fd2ac310b63481",
@@ -24122,7 +24138,23 @@
       ],
       "focus": true,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "9685ef969665820885d1",
+        "version": "v2",
+        "generated_at": "2026-12-09T04:29:06.262250+00:00",
+        "status": "ready",
+        "verdict": "补充阅读：早期内部方向能延续到后训练，但“找到方向”与“有效防御”之间仍有实验距离。",
+        "overview": "沿模型检查点追踪四类行为倾向，分清表示、生成引导、继续训练和真正安全收益。",
+        "path": "data/analyses/item_624bc42785e721bd-9685ef969665820885d1.json",
+        "recommendation": {
+          "headline": "有害表达方向何时形成？从预训练追踪到安全过滤实验",
+          "why_read": "理解AI安全机制层面的证据，也看清它与Agent执行权限的区别。",
+          "read_next": "§2、图1–3、表7、附录F–G。",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_63162b4966ba8c9b",
@@ -25372,7 +25404,23 @@
       ],
       "focus": true,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "c9c0e489c3ee09f9990e",
+        "version": "v1",
+        "generated_at": "2026-12-09T04:29:06.222360+00:00",
+        "status": "ready",
+        "verdict": "优先读：执行前查权限有效，但只管角色允许的动作，管不了所有任务错误。",
+        "overview": "用访客调温与开门的例子，分清身份提示、强制授权、用户意图和正常任务效用。",
+        "path": "data/analyses/item_69ca76a4e08a1a7d-c9c0e489c3ee09f9990e.json",
+        "recommendation": {
+          "headline": "角色权限要在执行前查：模型答应了也不等于设备已执行",
+          "why_read": "直接对应行动权限，实验小而边界清楚。",
+          "read_next": "先图1与表I，再表II、IV–VI。",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_6a0abed19b60ffe0",
@@ -45549,7 +45597,23 @@
       ],
       "focus": true,
       "project_role": "",
-      "analysis": null
+      "analysis": {
+        "fingerprint": "b65dbd5d2fb3df14c8e9",
+        "version": "v3",
+        "generated_at": "2026-12-09T04:29:06.241951+00:00",
+        "status": "ready",
+        "verdict": "重点读：解决防泄露后的任务卡死，但零攻击结果包含零次持久记忆写入。",
+        "overview": "从私密工单到公开issue的流程，理解受控分支、调用授权、恢复效用及其真实边界。",
+        "path": "data/analyses/item_dde0e67ff7a6222b-b65dbd5d2fb3df14c8e9.json",
+        "recommendation": {
+          "headline": "APPA：拦住泄露后怎样继续工作？先看分支能做什么、不能做什么",
+          "why_read": "与记忆、来源和权限直接相关，零写入这一限制值得优先核对。",
+          "read_next": "§2–4、表1、表3、§6记忆段及§8。",
+          "update_summary": "",
+          "substantive_update": false
+        },
+        "code_checked": false
+      }
     },
     {
       "id": "item_de3dd5c98e932ae6",
@@ -50848,7 +50912,11 @@
     },
     "2026-12-09": {
       "items": {
-        "paper": [],
+        "paper": [
+          "item_69ca76a4e08a1a7d:v1",
+          "item_624bc42785e721bd:v2",
+          "item_dde0e67ff7a6222b:v3"
+        ],
         "repo": [],
         "news": []
       },
