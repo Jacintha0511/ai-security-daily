@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T06:48:56.651204+00:00",
+  "generated_at": "2026-12-10T07:06:47.388414+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
@@ -91,8 +91,8 @@
         "updated_at": "2026-12-09T11:58:43Z",
         "version": "v1",
         "first_seen": "2026-12-10T06:48:56.651204+00:00",
-        "last_seen": "2026-12-10T06:48:56.651204+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-10T07:06:47.388414+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：ai safety",
         "priority": "快速浏览",
@@ -109,8 +109,8 @@
         "updated_at": "2026-12-08T22:18:10Z",
         "version": "v2",
         "first_seen": "2026-12-10T06:48:56.651204+00:00",
-        "last_seen": "2026-12-10T06:48:56.651204+00:00",
-        "change": "newly_discovered",
+        "last_seen": "2026-12-10T07:06:47.388414+00:00",
+        "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：ai safety",
         "priority": "快速浏览",
@@ -127,7 +127,7 @@
         "updated_at": "2026-12-07T16:07:52Z",
         "version": "v1",
         "first_seen": "2026-12-08T10:51:48.497769+00:00",
-        "last_seen": "2026-12-10T06:48:56.651204+00:00",
+        "last_seen": "2026-12-10T07:06:47.388414+00:00",
         "change": "observed_again",
         "score": 6,
         "reason": "研究主题匹配：prompt injection、jailbreak",
@@ -169,7 +169,7 @@
           "security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-12-10T06:48:56.651204+00:00",
+        "last_seen": "2026-12-10T07:06:47.388414+00:00",
         "change": "observed_again",
         "score": 16,
         "reason": "研究主题匹配：prompt injection、memory poisoning、llm security、ai safety；216 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
@@ -177,12 +177,12 @@
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
           "delta": 0,
-          "days": 1.16,
+          "days": 1.18,
           "status": "irregular_window"
         },
         "week_growth": {
           "delta": 2,
-          "days": 7.27,
+          "days": 7.28,
           "status": "irregular_window"
         }
       }
@@ -199,7 +199,7 @@
       "summary": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）",
       "published_at": "2026-11-18T01:44:21Z",
       "updated_at": "2026-12-09T03:15:41Z",
-      "stars": 1117,
+      "stars": 1120,
       "topics": [
         "ai-jailbreak",
         "ai-security",
@@ -223,16 +223,16 @@
         "webshell"
       ],
       "first_seen": "2026-11-19T07:16:38.919086+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 110,
-        "days": 1.16,
+        "delta": 113,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 1052,
-        "days": 16.84,
+        "delta": 1055,
+        "days": 16.85,
         "status": "irregular_window"
       }
     },
@@ -245,7 +245,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-12-10T04:42:10Z",
-      "stars": 29325,
+      "stars": 29328,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -260,16 +260,16 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 101,
-        "days": 1.16,
+        "delta": 104,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 732,
-        "days": 7.27,
+        "delta": 735,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -306,16 +306,16 @@
         "tool-calls"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 48,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 321,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -331,16 +331,16 @@
       "stars": 1271,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 11,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 42,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -364,16 +364,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 7,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 48,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -394,16 +394,16 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 6,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 27,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -427,16 +427,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 14,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -467,16 +467,16 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 5,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -492,16 +492,16 @@
       "stars": 445,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 13,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -521,16 +521,16 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 4,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -567,16 +567,16 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 13,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -609,16 +609,16 @@
         "security-tools"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 0,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -634,16 +634,16 @@
       "stars": 197,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 4,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -784,16 +784,16 @@
         "sandbox"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 4.97,
+        "days": 4.98,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 1,
-        "days": 16.84,
+        "days": 16.85,
         "status": "irregular_window"
       }
     },
@@ -851,16 +851,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 8,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     },
@@ -889,28 +889,28 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-10T06:48:56.651204+00:00",
+      "last_seen": "2026-12-10T07:06:47.388414+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.16,
+        "days": 1.18,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 10,
-        "days": 7.27,
+        "days": 7.28,
         "status": "irregular_window"
       }
     }
   ],
   "candidate_count": 109,
   "published_count": 4,
-  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/48490389415",
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/48492847497",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-12-09T04:20:15.505681+00:00",
-  "updated_at": "2026-12-10T06:49:08.346309+00:00"
+  "updated_at": "2026-12-10T07:06:58.142036+00:00"
 }
