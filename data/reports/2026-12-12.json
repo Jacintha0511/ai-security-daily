@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T08:43:29.816068+00:00",
+  "generated_at": "2026-12-12T08:57:25.887699+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
@@ -50,8 +50,8 @@
     {
       "name": "GitHub 快照",
       "status": "partial",
-      "count": 59,
-      "detail": "本轮记录 59 个项目；跟踪池有限，失败或限流=6"
+      "count": 60,
+      "detail": "本轮记录 60 个项目；跟踪池有限，失败或限流=5"
     },
     {
       "name": "量子位",
@@ -91,7 +91,7 @@
         "updated_at": "2026-12-09T19:24:36Z",
         "version": "v1",
         "first_seen": "2026-12-11T08:31:39.268647+00:00",
-        "last_seen": "2026-12-12T08:43:29.816068+00:00",
+        "last_seen": "2026-12-12T08:57:25.887699+00:00",
         "change": "observed_again",
         "score": 7,
         "reason": "研究主题匹配：agent security、provenance",
@@ -109,7 +109,7 @@
         "updated_at": "2026-12-07T05:32:02Z",
         "version": "v1",
         "first_seen": "2026-12-11T08:31:39.268647+00:00",
-        "last_seen": "2026-12-12T08:43:29.816068+00:00",
+        "last_seen": "2026-12-12T08:57:25.887699+00:00",
         "change": "observed_again",
         "score": 7,
         "reason": "研究主题匹配：prompt injection、provenance",
@@ -127,7 +127,7 @@
         "updated_at": "2026-12-10T05:06:47Z",
         "version": "v1",
         "first_seen": "2026-12-11T08:31:39.268647+00:00",
-        "last_seen": "2026-12-12T08:43:29.816068+00:00",
+        "last_seen": "2026-12-12T08:57:25.887699+00:00",
         "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
@@ -169,7 +169,7 @@
           "security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-12-12T08:43:29.816068+00:00",
+        "last_seen": "2026-12-12T08:57:25.887699+00:00",
         "change": "observed_again",
         "score": 16,
         "reason": "研究主题匹配：prompt injection、memory poisoning、llm security、ai safety；219 star；达到 100 star 粗筛门槛；已观测约 24h 净增 +0",
@@ -177,12 +177,12 @@
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
           "delta": 0,
-          "days": 1.0,
+          "days": 1.01,
           "status": "complete"
         },
         "week_growth": {
           "delta": 5,
-          "days": 7.05,
+          "days": 7.06,
           "status": "complete"
         }
       }
@@ -214,16 +214,16 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 74,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 705,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -236,7 +236,7 @@
       "summary": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）",
       "published_at": "2026-11-18T01:44:21Z",
       "updated_at": "2026-12-09T03:15:41Z",
-      "stars": 1216,
+      "stars": 1217,
       "topics": [
         "ai-jailbreak",
         "ai-security",
@@ -260,16 +260,16 @@
         "webshell"
       ],
       "first_seen": "2026-11-19T07:16:38.919086+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 43,
-        "days": 1.0,
+        "delta": 44,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
-        "delta": 1151,
-        "days": 18.92,
+        "delta": 1152,
+        "days": 18.93,
         "status": "irregular_window"
       }
     },
@@ -289,16 +289,16 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 10,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -329,16 +329,16 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 8,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -362,16 +362,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 16,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -387,16 +387,16 @@
       "stars": 1279,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 43,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -417,16 +417,16 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 3,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 34,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -450,16 +450,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 36,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -496,16 +496,16 @@
         "tool-calls"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 328,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -517,7 +517,7 @@
       "source": "GitHub",
       "summary": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2026-12-12T08:42:54Z",
+      "updated_at": "2026-12-12T08:56:18Z",
       "stars": 1144,
       "topics": [
         "agent-security",
@@ -542,16 +542,16 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 6,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -588,16 +588,16 @@
         "web3-wallet"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 3,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -613,16 +613,16 @@
       "stars": 86,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 3,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -654,11 +654,11 @@
         "security"
       ],
       "first_seen": "2026-12-11T08:31:39.268647+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
@@ -686,16 +686,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 11,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -724,16 +724,16 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 6,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -770,16 +770,16 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 12,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -802,16 +802,16 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 0,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -844,16 +844,16 @@
         "security-tools"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 2,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -890,16 +890,16 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 2,
-        "days": 7.05,
+        "days": 7.06,
         "status": "complete"
       }
     },
@@ -927,28 +927,28 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-20T23:03:54.584308+00:00",
-      "last_seen": "2026-12-12T08:43:29.816068+00:00",
+      "last_seen": "2026-12-12T08:57:25.887699+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.0,
+        "days": 1.01,
         "status": "complete"
       },
       "week_growth": {
         "delta": 2,
-        "days": 8.23,
+        "days": 8.24,
         "status": "irregular_window"
       }
     }
   ],
-  "candidate_count": 98,
+  "candidate_count": 99,
   "published_count": 4,
-  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/48953763846",
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/48954990838",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-12-09T04:20:15.505681+00:00",
-  "updated_at": "2026-12-12T08:43:38.091632+00:00"
+  "updated_at": "2026-12-12T08:57:33.433488+00:00"
 }
