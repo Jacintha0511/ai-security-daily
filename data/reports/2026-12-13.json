@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T06:51:18.604341+00:00",
+  "generated_at": "2026-12-13T07:04:14.966248+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
@@ -91,7 +91,7 @@
         "updated_at": "2026-12-09T19:24:36Z",
         "version": "v1",
         "first_seen": "2026-12-11T08:31:39.268647+00:00",
-        "last_seen": "2026-12-13T06:51:18.604341+00:00",
+        "last_seen": "2026-12-13T07:04:14.966248+00:00",
         "change": "observed_again",
         "score": 7,
         "reason": "研究主题匹配：agent security、provenance",
@@ -109,7 +109,7 @@
         "updated_at": "2026-12-07T05:32:02Z",
         "version": "v1",
         "first_seen": "2026-12-11T08:31:39.268647+00:00",
-        "last_seen": "2026-12-13T06:51:18.604341+00:00",
+        "last_seen": "2026-12-13T07:04:14.966248+00:00",
         "change": "observed_again",
         "score": 7,
         "reason": "研究主题匹配：prompt injection、provenance",
@@ -127,7 +127,7 @@
         "updated_at": "2026-12-10T05:06:47Z",
         "version": "v1",
         "first_seen": "2026-12-11T08:31:39.268647+00:00",
-        "last_seen": "2026-12-13T06:51:18.604341+00:00",
+        "last_seen": "2026-12-13T07:04:14.966248+00:00",
         "change": "observed_again",
         "score": 3,
         "reason": "研究主题匹配：prompt injection",
@@ -169,7 +169,7 @@
           "security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-12-13T06:51:18.604341+00:00",
+        "last_seen": "2026-12-13T07:04:14.966248+00:00",
         "change": "observed_again",
         "score": 16,
         "reason": "研究主题匹配：prompt injection、memory poisoning、llm security、ai safety；220 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
@@ -177,12 +177,12 @@
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
           "delta": 1,
-          "days": 1.53,
+          "days": 1.54,
           "status": "irregular_window"
         },
         "week_growth": {
           "delta": 6,
-          "days": 7.31,
+          "days": 7.32,
           "status": "irregular_window"
         }
       }
@@ -199,7 +199,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-12-11T17:47:16Z",
-      "stars": 29589,
+      "stars": 29588,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -214,16 +214,16 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 117,
-        "days": 1.53,
+        "delta": 116,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
-        "delta": 712,
-        "days": 7.31,
+        "delta": 711,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -260,16 +260,16 @@
         "webshell"
       ],
       "first_seen": "2026-11-19T07:16:38.919086+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 58,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 1185,
-        "days": 19.84,
+        "days": 19.85,
         "status": "irregular_window"
       }
     },
@@ -290,16 +290,16 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 6,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 35,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -319,16 +319,16 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 5,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 11,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -352,16 +352,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 38,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -377,16 +377,16 @@
       "stars": 1281,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 40,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -423,16 +423,16 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 4,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 6,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -463,16 +463,16 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 7,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -496,16 +496,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 16,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -542,16 +542,16 @@
         "tool-calls"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 331,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -588,16 +588,16 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 14,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -609,7 +609,7 @@
       "source": "GitHub",
       "summary": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2026-12-13T06:49:43Z",
+      "updated_at": "2026-12-13T07:03:34Z",
       "stars": 1143,
       "topics": [
         "agent-security",
@@ -634,16 +634,16 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 3,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -666,16 +666,16 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 1,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -703,11 +703,11 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-20T23:03:54.584308+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
@@ -735,16 +735,16 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 1,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -781,16 +781,16 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 6,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -892,16 +892,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 11,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     },
@@ -930,28 +930,28 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-13T06:51:18.604341+00:00",
+      "last_seen": "2026-12-13T07:04:14.966248+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 1.53,
+        "days": 1.54,
         "status": "irregular_window"
       },
       "week_growth": {
         "delta": 3,
-        "days": 7.31,
+        "days": 7.32,
         "status": "irregular_window"
       }
     }
   ],
   "candidate_count": 91,
   "published_count": 4,
-  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/49078738070",
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/49079845864",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-12-09T04:20:15.505681+00:00",
-  "updated_at": "2026-12-13T06:51:25.725893+00:00"
+  "updated_at": "2026-12-13T07:04:22.445686+00:00"
 }
