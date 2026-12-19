@@ -1,15 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T07:49:55.946995+00:00",
+  "updated_at": "2026-12-19T20:14:41.214661+00:00",
   "timezone": "Asia/Shanghai",
   "latest": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "status": "partial",
-    "generated_at": "2026-12-19T07:49:47.128824+00:00",
+    "generated_at": "2026-12-19T20:14:32.320085+00:00",
     "count": 4,
-    "path": "data/reports/2026-12-19.json"
+    "path": "data/reports/2026-12-20.json"
   },
   "archive": [
+    {
+      "date": "2026-12-20",
+      "status": "partial",
+      "generated_at": "2026-12-19T20:14:32.320085+00:00",
+      "count": 4,
+      "path": "data/reports/2026-12-20.json"
+    },
     {
       "date": "2026-12-19",
       "status": "partial",
@@ -263,14 +270,14 @@
     }
   ],
   "latest_attempt": {
-    "date": "2026-12-19",
-    "generated_at": "2026-12-19T07:49:47.128824+00:00",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-19T20:14:32.320085+00:00",
     "status": "partial",
     "sources": [
       {
         "name": "arXiv",
         "status": "ok",
-        "count": 31,
+        "count": 29,
         "detail": "包含新论文与版本更新；预印本不等于正式发表"
       },
       {
@@ -312,8 +319,8 @@
       {
         "name": "GitHub 快照",
         "status": "partial",
-        "count": 59,
-        "detail": "本轮记录 59 个项目；跟踪池有限，失败或限流=6"
+        "count": 58,
+        "detail": "本轮记录 58 个项目；跟踪池有限，失败或限流=7"
       },
       {
         "name": "量子位",
@@ -340,8 +347,8 @@
         "detail": "待接入可用 RSS，不代表今天没有报道"
       }
     ],
-    "candidate_count": 89,
-    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/50461808509"
+    "candidate_count": 86,
+    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/50534470046"
   },
   "schedule": "云端 01:15 采集、01:45/08:15/10:15 检查；本机 Codex 02:00 解析、03:45 补跑；周日 09:15 周报（北京时间）",
   "privacy": "公开动态站；私人 idea、阅读笔记和实验数据仅保留本地",
