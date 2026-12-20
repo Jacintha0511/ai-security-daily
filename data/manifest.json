@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:52:18.579669+00:00",
+  "updated_at": "2026-12-20T06:22:24.921670+00:00",
   "timezone": "Asia/Shanghai",
   "latest": {
     "date": "2026-12-20",
@@ -236,6 +236,10 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-20",
+      "path": "data/weekly/2026-12-20.json"
+    },
     {
       "date": "2026-12-13",
       "path": "data/weekly/2026-12-13.json"
