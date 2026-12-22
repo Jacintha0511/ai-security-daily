@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "date": "2026-12-22",
-  "generated_at": "2026-12-21T23:48:27.837843+00:00",
+  "generated_at": "2026-12-22T06:37:41.390450+00:00",
   "status": "partial",
   "selection_basis": "规则预筛",
   "sources": [
     {
       "name": "arXiv",
       "status": "ok",
-      "count": 26,
+      "count": 36,
       "detail": "包含新论文与版本更新；预印本不等于正式发表"
     },
     {
@@ -91,7 +91,7 @@
         "updated_at": "2026-12-18T13:01:24Z",
         "version": "v1",
         "first_seen": "2026-12-21T05:26:22.418590+00:00",
-        "last_seen": "2026-12-21T23:48:27.837843+00:00",
+        "last_seen": "2026-12-22T06:37:41.390450+00:00",
         "change": "observed_again",
         "score": 7,
         "reason": "研究主题匹配：memory poisoning",
@@ -109,7 +109,7 @@
         "updated_at": "2026-12-18T02:30:45Z",
         "version": "v1",
         "first_seen": "2026-12-21T05:26:22.418590+00:00",
-        "last_seen": "2026-12-21T23:48:27.837843+00:00",
+        "last_seen": "2026-12-22T06:37:41.390450+00:00",
         "change": "observed_again",
         "score": 7,
         "reason": "研究主题匹配：agent security、authorization",
@@ -127,7 +127,7 @@
         "updated_at": "2026-12-17T06:38:12Z",
         "version": "v1",
         "first_seen": "2026-12-18T05:10:38.016234+00:00",
-        "last_seen": "2026-12-21T23:48:27.837843+00:00",
+        "last_seen": "2026-12-22T06:37:41.390450+00:00",
         "change": "observed_again",
         "score": 7,
         "reason": "研究主题匹配：prompt injection、authorization",
@@ -144,7 +144,7 @@
         "source": "GitHub",
         "summary": "Runtime defense against memory poisoning in AI agents (OWASP ASI06). Drop-in for LangChain, OpenAI Agents, AutoGen, CrewAI and mem0.",
         "published_at": "2026-02-16T21:59:18Z",
-        "updated_at": "2026-12-21T12:34:11Z",
+        "updated_at": "2026-12-22T01:05:46Z",
         "stars": 222,
         "topics": [
           "agent-memory",
@@ -169,20 +169,20 @@
           "security"
         ],
         "first_seen": "2026-11-18T07:09:14.936020+00:00",
-        "last_seen": "2026-12-21T23:48:27.837843+00:00",
+        "last_seen": "2026-12-22T06:37:41.390450+00:00",
         "change": "observed_again",
         "score": 16,
-        "reason": "研究主题匹配：prompt injection、memory poisoning、llm security、ai safety；222 star；达到 100 star 粗筛门槛；约 24h 增长历史不足",
+        "reason": "研究主题匹配：prompt injection、memory poisoning、llm security、ai safety；222 star；达到 100 star 粗筛门槛；已观测约 24h 净增 +0",
         "priority": "快速浏览",
         "selection_basis": "先过 star／登记基准门槛；优先主线相关、近期提交或有效增长，再比较登记基准和 star。仅元数据筛选，代码与实验效果待核实",
         "day_growth": {
           "delta": 0,
-          "days": 1.13,
-          "status": "irregular_window"
+          "days": 1.05,
+          "status": "complete"
         },
         "week_growth": {
           "delta": 1,
-          "days": 7.27,
+          "days": 7.55,
           "status": "irregular_window"
         }
       }
@@ -190,31 +190,6 @@
     "news": []
   },
   "repo_growth": [
-    {
-      "id": "item_244483c4ace758f6",
-      "kind": "repo",
-      "url": "https://github.com/khoazocute/land-law-rag",
-      "title": "khoazocute/land-law-rag",
-      "source": "GitHub",
-      "summary": "Agentic RAG for Vietnamese documents: LlamaIndex + Google ADK, hybrid retrieval, structure-aware chunking, prompt-injection defence, evaluated on Zalo Legal & UIT-ViQuAD",
-      "published_at": "2026-11-23T07:24:02Z",
-      "updated_at": "2026-12-08T07:55:53Z",
-      "stars": 0,
-      "topics": [],
-      "first_seen": "2026-12-08T05:39:55.272806+00:00",
-      "last_seen": "2026-12-21T23:32:36.463963+00:00",
-      "change": "observed_again",
-      "day_growth": {
-        "delta": 0,
-        "days": 1.12,
-        "status": "complete"
-      },
-      "week_growth": {
-        "delta": 0,
-        "days": 13.74,
-        "status": "irregular_window"
-      }
-    },
     {
       "id": "item_3c5a84c629b82348",
       "kind": "repo",
@@ -224,7 +199,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-12-18T19:04:22Z",
-      "stars": 30259,
+      "stars": 30289,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -239,16 +214,16 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 136,
-        "days": 1.13,
-        "status": "irregular_window"
+        "delta": 125,
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
-        "delta": 567,
-        "days": 7.27,
+        "delta": 597,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -260,8 +235,8 @@
       "source": "GitHub",
       "summary": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555",
       "published_at": "2026-11-18T01:44:21Z",
-      "updated_at": "2026-12-21T02:00:55Z",
-      "stars": 1524,
+      "updated_at": "2026-12-22T02:00:56Z",
+      "stars": 1532,
       "topics": [
         "ai-jailbreak",
         "ai-security",
@@ -285,16 +260,16 @@
         "webshell"
       ],
       "first_seen": "2026-11-19T07:16:38.919086+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 28,
-        "days": 1.13,
-        "status": "irregular_window"
+        "delta": 33,
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
-        "delta": 207,
-        "days": 7.27,
+        "delta": 215,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -306,8 +281,8 @@
       "source": "GitHub",
       "summary": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2026-12-21T23:44:31Z",
-      "stars": 1167,
+      "updated_at": "2026-12-22T06:35:58Z",
+      "stars": 1168,
       "topics": [
         "agent-security",
         "ai-agent-security",
@@ -331,16 +306,89 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 6,
-        "days": 1.13,
-        "status": "irregular_window"
+        "delta": 7,
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
-        "delta": 22,
-        "days": 7.27,
+        "delta": 23,
+        "days": 7.55,
+        "status": "irregular_window"
+      }
+    },
+    {
+      "id": "item_a3f15e27990d2ea7",
+      "kind": "repo",
+      "url": "https://github.com/msoedov/agentic_security",
+      "title": "msoedov/agentic_security",
+      "source": "GitHub",
+      "summary": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
+      "published_at": "2024-04-11T17:18:54Z",
+      "updated_at": "2026-12-21T22:40:58Z",
+      "stars": 2090,
+      "topics": [
+        "agent-framework",
+        "agent-security",
+        "ai-red-team",
+        "llm-evaluation",
+        "llm-evaluation-framework",
+        "llm-fuzzer",
+        "llm-fuzzer-aggregator",
+        "llm-fuzzing",
+        "llm-guardrails",
+        "llm-jailbreaks",
+        "llm-scanner",
+        "llm-security",
+        "llm-vulnerabilities",
+        "prompt-testing"
+      ],
+      "first_seen": "2026-11-23T10:41:51.964489+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
+      "change": "observed_again",
+      "day_growth": {
+        "delta": 4,
+        "days": 1.05,
+        "status": "complete"
+      },
+      "week_growth": {
+        "delta": 19,
+        "days": 7.55,
+        "status": "irregular_window"
+      }
+    },
+    {
+      "id": "item_8e4835affc4ebaae",
+      "kind": "repo",
+      "url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
+      "title": "scadastrangelove/awesome-ai-security-tools",
+      "source": "GitHub",
+      "summary": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
+      "published_at": "2026-05-27T12:52:20Z",
+      "updated_at": "2026-12-22T05:32:35Z",
+      "stars": 1835,
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "llm",
+        "security"
+      ],
+      "first_seen": "2026-11-23T10:41:51.964489+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
+      "change": "observed_again",
+      "day_growth": {
+        "delta": 4,
+        "days": 1.05,
+        "status": "complete"
+      },
+      "week_growth": {
+        "delta": 18,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -353,7 +401,7 @@
       "summary": "A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents.",
       "published_at": "2024-02-29T10:47:28Z",
       "updated_at": "2026-06-02T10:01:31Z",
-      "stars": 1161,
+      "stars": 1162,
       "topics": [
         "benchmark",
         "large-language-models",
@@ -361,49 +409,16 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
-        "delta": 5,
-        "days": 1.13,
-        "status": "irregular_window"
+        "delta": 3,
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
-        "delta": 23,
-        "days": 7.27,
-        "status": "irregular_window"
-      }
-    },
-    {
-      "id": "item_8e4835affc4ebaae",
-      "kind": "repo",
-      "url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
-      "title": "scadastrangelove/awesome-ai-security-tools",
-      "source": "GitHub",
-      "summary": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
-      "published_at": "2026-05-27T12:52:20Z",
-      "updated_at": "2026-12-20T16:45:51Z",
-      "stars": 1833,
-      "topics": [
-        "agentic-ai",
-        "agents",
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "llm",
-        "security"
-      ],
-      "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
-      "change": "observed_again",
-      "day_growth": {
-        "delta": 4,
-        "days": 1.13,
-        "status": "irregular_window"
-      },
-      "week_growth": {
-        "delta": 16,
-        "days": 7.27,
+        "delta": 24,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -427,56 +442,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
-      "change": "observed_again",
-      "day_growth": {
-        "delta": 3,
-        "days": 1.13,
-        "status": "irregular_window"
-      },
-      "week_growth": {
-        "delta": 9,
-        "days": 7.27,
-        "status": "irregular_window"
-      }
-    },
-    {
-      "id": "item_a3f15e27990d2ea7",
-      "kind": "repo",
-      "url": "https://github.com/msoedov/agentic_security",
-      "title": "msoedov/agentic_security",
-      "source": "GitHub",
-      "summary": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
-      "published_at": "2024-04-11T17:18:54Z",
-      "updated_at": "2026-12-21T22:40:58Z",
-      "stars": 2089,
-      "topics": [
-        "agent-framework",
-        "agent-security",
-        "ai-red-team",
-        "llm-evaluation",
-        "llm-evaluation-framework",
-        "llm-fuzzer",
-        "llm-fuzzer-aggregator",
-        "llm-fuzzing",
-        "llm-guardrails",
-        "llm-jailbreaks",
-        "llm-scanner",
-        "llm-security",
-        "llm-vulnerabilities",
-        "prompt-testing"
-      ],
-      "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
-        "delta": 18,
-        "days": 7.27,
+        "delta": 9,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -488,7 +463,7 @@
       "source": "GitHub",
       "summary": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
       "published_at": "2026-10-01T11:33:59Z",
-      "updated_at": "2026-12-21T23:37:14Z",
+      "updated_at": "2026-12-22T06:37:09Z",
       "stars": 2037,
       "topics": [
         "ai-alignment",
@@ -505,16 +480,16 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
         "delta": -7,
-        "days": 7.27,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -538,16 +513,16 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
         "delta": 17,
-        "days": 7.27,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -559,7 +534,7 @@
       "source": "GitHub",
       "summary": "Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action receipts: verifiable audit evidence from outside the agent.",
       "published_at": "2026-02-08T00:40:18Z",
-      "updated_at": "2026-12-21T19:47:39Z",
+      "updated_at": "2026-12-22T06:19:55Z",
       "stars": 1067,
       "topics": [
         "agent-security",
@@ -584,16 +559,16 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
         "delta": 14,
-        "days": 7.27,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -609,16 +584,16 @@
       "stars": 5,
       "topics": [],
       "first_seen": "2026-12-06T23:18:13.467734+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 2,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
         "delta": 5,
-        "days": 7.27,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -638,16 +613,62 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
         "delta": 12,
-        "days": 7.27,
+        "days": 7.55,
+        "status": "irregular_window"
+      }
+    },
+    {
+      "id": "item_073df79fa057ac55",
+      "kind": "repo",
+      "url": "https://github.com/prismorsec/prismor",
+      "title": "PrismorSec/prismor",
+      "source": "GitHub",
+      "summary": "Control plane for AI agents. Make agents take secure decisions. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
+      "published_at": "2026-02-20T16:43:19Z",
+      "updated_at": "2026-12-22T06:02:57Z",
+      "stars": 1226,
+      "topics": [
+        "agent-control-plane",
+        "agent-security",
+        "agents",
+        "ai-agents",
+        "ai-governance",
+        "ai-safety",
+        "ai-security",
+        "claude-code",
+        "control-plane",
+        "cybersecurity",
+        "devsecops",
+        "llm-proxy",
+        "mcp",
+        "owasp",
+        "prompt-injection",
+        "sandbox",
+        "secrets-management",
+        "security",
+        "skill-scanner",
+        "supply-chain-security"
+      ],
+      "first_seen": "2026-11-18T07:25:50.528448+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
+      "change": "observed_again",
+      "day_growth": {
+        "delta": 1,
+        "days": 1.05,
+        "status": "complete"
+      },
+      "week_growth": {
+        "delta": 7,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -684,16 +705,16 @@
         "web3-wallet"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
         "delta": 2,
-        "days": 7.27,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -716,16 +737,16 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
         "delta": 2,
-        "days": 7.27,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
@@ -762,164 +783,157 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 1,
-        "days": 1.13,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
         "delta": 7,
-        "days": 7.27,
+        "days": 7.55,
         "status": "irregular_window"
       }
     },
     {
-      "id": "item_3a0454fe40c909ab",
+      "id": "item_841b6dc64fec41d8",
       "kind": "repo",
-      "url": "https://github.com/therandomsecurityguy/aperture",
-      "title": "therandomsecurityguy/aperture",
+      "url": "https://github.com/agent-threat-rule/agent-threat-rules",
+      "title": "Agent-Threat-Rule/agent-threat-rules",
       "source": "GitHub",
-      "summary": "See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
-      "published_at": "2026-12-03T18:40:17Z",
-      "updated_at": "2026-12-21T22:56:42Z",
-      "stars": 190,
+      "summary": "Open detection-rule standard for AI agent security threats — like Sigma, but for AI agents. Executable, testable rules for prompt injection, tool poisoning, context exfiltration and MCP attacks. Merged into open-source projects at Microsoft, Cisco, Gen Digital, MISP and FINOS. MIT-licensed.",
+      "published_at": "2026-03-09T07:48:38Z",
+      "updated_at": "2026-12-21T15:00:02Z",
+      "stars": 457,
       "topics": [
         "agent-security",
-        "ai-agents",
-        "golang",
-        "llm-security",
-        "mcp",
-        "observability",
-        "post-quantum",
-        "pqc",
-        "security",
-        "typescript"
-      ],
-      "first_seen": "2026-12-05T23:11:38.637060+00:00",
-      "last_seen": "2026-12-21T23:48:27.837843+00:00",
-      "change": "observed_again",
-      "day_growth": {
-        "delta": 1,
-        "days": 1.13,
-        "status": "irregular_window"
-      },
-      "week_growth": {
-        "delta": 16,
-        "days": 7.27,
-        "status": "irregular_window"
-      }
-    },
-    {
-      "id": "item_6ef92a7909b602f7",
-      "kind": "repo",
-      "url": "https://github.com/thenoar1/ci-agent-guard",
-      "title": "TheNoar1/ci-agent-guard",
-      "source": "GitHub",
-      "summary": "An evaluation framework that measures how CI/CD defences reduce prompt-injection success against AI agents in GitHub Actions.",
-      "published_at": "2026-12-05T07:30:13Z",
-      "updated_at": "2026-12-21T08:13:22Z",
-      "stars": 1,
-      "topics": [],
-      "first_seen": "2026-12-08T05:39:55.272806+00:00",
-      "last_seen": "2026-12-21T08:48:19.767691+00:00",
-      "change": "observed_again",
-      "day_growth": {
-        "delta": 1,
-        "days": 13.13,
-        "status": "irregular_window"
-      },
-      "week_growth": {
-        "delta": 1,
-        "days": 13.13,
-        "status": "irregular_window"
-      }
-    },
-    {
-      "id": "item_7645a1cd4f2ff9d8",
-      "kind": "repo",
-      "url": "https://github.com/raghavkhandal72-coder/agent-security-suite",
-      "title": "raghavkhandal72-coder/agent-security-suite",
-      "source": "GitHub",
-      "summary": "mcp-lock, pii-shield, env-ghost, and slop-guard: local security tools for AI agents",
-      "published_at": "2026-12-19T16:04:11Z",
-      "updated_at": "2026-12-21T08:40:20Z",
-      "stars": 1,
-      "topics": [
-        "ai-agents",
-        "mcp",
-        "pii-redaction",
-        "rust",
-        "secrets-management",
-        "security-tools",
-        "supply-chain-security"
-      ],
-      "first_seen": "2026-12-20T04:51:20.470958+00:00",
-      "last_seen": "2026-12-21T08:48:19.767691+00:00",
-      "change": "observed_again",
-      "day_growth": {
-        "delta": 1,
-        "days": 1.03,
-        "status": "irregular_window"
-      },
-      "week_growth": {
-        "delta": null,
-        "status": "insufficient_history"
-      }
-    },
-    {
-      "id": "item_e6094da190ed93f8",
-      "kind": "repo",
-      "url": "https://github.com/0sec-labs/0security",
-      "title": "0sec-labs/0security",
-      "source": "GitHub",
-      "summary": "Open-source AI security agents for code review, LLM app and agent security, dependency audits, and vulnerability remediation. CLI, web console and CI integrations.",
-      "published_at": "2026-08-19T07:54:37Z",
-      "updated_at": "2026-12-06T23:19:42Z",
-      "stars": 1732,
-      "topics": [
-        "agent-security",
-        "ai-agents",
+        "agent-threat-rules",
         "ai-security",
-        "application-security",
-        "binary-analysis",
-        "code-review",
-        "cybersecurity",
-        "llm-agents",
+        "garak",
         "llm-security",
-        "mcp",
-        "penetration-testing",
+        "mcp-security",
+        "owasp",
+        "owasp-agentic",
         "prompt-injection",
-        "sbom",
-        "security-research",
-        "security-tools",
-        "vulnerability-detection",
-        "vulnerability-scanner"
+        "sigma-rules",
+        "threat-detection"
       ],
-      "first_seen": "2026-12-04T23:52:41.036751+00:00",
-      "last_seen": "2026-12-06T23:38:02.206440+00:00",
+      "first_seen": "2026-11-20T23:03:54.584308+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
+      "change": "observed_again",
+      "day_growth": {
+        "delta": 1,
+        "days": 1.05,
+        "status": "complete"
+      },
+      "week_growth": {
+        "delta": 6,
+        "days": 7.55,
+        "status": "irregular_window"
+      }
+    },
+    {
+      "id": "item_7a9bce0886175358",
+      "kind": "repo",
+      "url": "https://github.com/agiresearch/asb",
+      "title": "agiresearch/ASB",
+      "source": "GitHub",
+      "summary": "Agent Security Bench (ASB)",
+      "published_at": "2024-10-03T03:21:26Z",
+      "updated_at": "2026-09-30T06:52:20Z",
+      "stars": 337,
+      "topics": [],
+      "first_seen": "2026-11-18T07:09:14.936020+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
+      "change": "observed_again",
+      "day_growth": {
+        "delta": 1,
+        "days": 1.05,
+        "status": "complete"
+      },
+      "week_growth": {
+        "delta": 2,
+        "days": 7.55,
+        "status": "irregular_window"
+      }
+    },
+    {
+      "id": "item_bc3474896610e73e",
+      "kind": "repo",
+      "url": "https://github.com/solongate/agent-security",
+      "title": "solongate/agent-security",
+      "source": "GitHub",
+      "summary": "Local-first, open-source security gateway for AI coding agents. Enforce tool-call policies, detect secrets, and audit actions on-device.",
+      "published_at": "2026-09-27T10:48:40Z",
+      "updated_at": "2026-12-19T19:19:14Z",
+      "stars": 693,
+      "topics": [
+        "agent-runtime-security",
+        "agent-security",
+        "ai-agent-security",
+        "ai-agents",
+        "ai-security-tool",
+        "ai-security-tools",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "mcp",
+        "mcp-gateway",
+        "mcp-security",
+        "openclaw",
+        "opencode",
+        "security",
+        "security-tools"
+      ],
+      "first_seen": "2026-11-23T10:41:51.964489+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
       "change": "observed_again",
       "day_growth": {
         "delta": 0,
-        "days": 0.0,
-        "status": "irregular_window"
+        "days": 1.05,
+        "status": "complete"
       },
       "week_growth": {
+        "delta": 3,
+        "days": 7.55,
+        "status": "irregular_window"
+      }
+    },
+    {
+      "id": "item_e588b9bb1af43b91",
+      "kind": "repo",
+      "url": "https://github.com/google-research/camel-prompt-injection",
+      "title": "google-research/camel-prompt-injection",
+      "source": "GitHub",
+      "summary": "Code for the paper \"Defeating Prompt Injections by Design\"",
+      "published_at": "2025-05-13T13:29:24Z",
+      "updated_at": "2025-06-20T13:59:30Z",
+      "stars": 452,
+      "topics": [],
+      "first_seen": "2026-11-18T07:09:14.936020+00:00",
+      "last_seen": "2026-12-22T06:37:41.390450+00:00",
+      "change": "observed_again",
+      "day_growth": {
         "delta": 0,
-        "days": 0.0,
+        "days": 1.05,
+        "status": "complete"
+      },
+      "week_growth": {
+        "delta": 3,
+        "days": 7.55,
         "status": "irregular_window"
       }
     }
   ],
-  "candidate_count": 83,
+  "candidate_count": 93,
   "published_count": 4,
-  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/50928712539",
+  "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/50992005400",
   "notes": [
     "仅公开论文、项目、报道；不包含私人 idea 或实验。",
     "首次发现时间不等于发表时间；摘要与规则匹配不代表精读。",
     "star 为快照净变化，取消 star 可产生负值。"
   ],
   "news_updated_at": "2026-12-09T04:20:15.505681+00:00",
-  "updated_at": "2026-12-21T23:48:36.516632+00:00"
+  "updated_at": "2026-12-22T06:37:50.461170+00:00"
 }
