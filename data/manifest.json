@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T21:35:16.357651+00:00",
+  "updated_at": "2026-12-28T06:11:07.830170+00:00",
   "timezone": "Asia/Shanghai",
   "latest": {
     "date": "2026-12-28",
     "status": "partial",
-    "generated_at": "2026-12-27T21:35:08.685284+00:00",
+    "generated_at": "2026-12-28T06:10:58.373734+00:00",
     "count": 4,
     "path": "data/reports/2026-12-28.json"
   },
@@ -13,7 +13,7 @@
     {
       "date": "2026-12-28",
       "status": "partial",
-      "generated_at": "2026-12-27T21:35:08.685284+00:00",
+      "generated_at": "2026-12-28T06:10:58.373734+00:00",
       "count": 4,
       "path": "data/reports/2026-12-28.json"
     },
@@ -335,7 +335,7 @@
   ],
   "latest_attempt": {
     "date": "2026-12-28",
-    "generated_at": "2026-12-27T21:35:08.685284+00:00",
+    "generated_at": "2026-12-28T06:10:58.373734+00:00",
     "status": "partial",
     "sources": [
       {
@@ -412,7 +412,7 @@
       }
     ],
     "candidate_count": 86,
-    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/52174931798"
+    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/52237267419"
   },
   "schedule": "云端 01:15 采集、01:45/08:15/10:15 检查；本机 Codex 02:00 解析、03:45 补跑；周日 09:15 周报（北京时间）",
   "privacy": "公开动态站；私人 idea、阅读笔记和实验数据仅保留本地",
