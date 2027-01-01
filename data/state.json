@@ -438,7 +438,7 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_9374c9e62286b22f": {
@@ -453,7 +453,7 @@
       "stars": 199,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_02f9d4061de2f443": {
@@ -472,7 +472,7 @@
         "retrieval-augmented-generation"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_e588b9bb1af43b91": {
@@ -484,10 +484,10 @@
       "summary": "Code for the paper \"Defeating Prompt Injections by Design\"",
       "published_at": "2025-05-13T13:29:24Z",
       "updated_at": "2025-06-20T13:59:30Z",
-      "stars": 459,
+      "stars": 460,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_7a9bce0886175358": {
@@ -502,7 +502,7 @@
       "stars": 339,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_42ab56732dbeea40": {
@@ -524,7 +524,7 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_0b6954e8696ab98b": {
@@ -539,7 +539,7 @@
       "stars": 108,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_1a595fff3abc2d70": {
@@ -554,7 +554,7 @@
       "stars": 85,
       "topics": [],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_530f47628f194052": {
@@ -656,7 +656,7 @@
       "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "published_at": "2026-03-21T00:28:43Z",
       "updated_at": "2026-12-31T05:20:12Z",
-      "stars": 31428,
+      "stars": 31502,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -671,7 +671,7 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_49e364e463bd4a1d": {
@@ -682,8 +682,8 @@
       "source": "GitHub",
       "summary": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
       "published_at": "2026-03-28T19:02:15Z",
-      "updated_at": "2027-01-01T09:23:42Z",
-      "stars": 1314,
+      "updated_at": "2027-01-01T22:40:22Z",
+      "stars": 1324,
       "topics": [
         "agent-security",
         "ai-agent-security",
@@ -707,7 +707,7 @@
         "vulnify"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_2a267ee5d6aa8424": {
@@ -936,7 +936,7 @@
       "source": "GitHub",
       "summary": "Runtime defense against memory poisoning in AI agents (OWASP ASI06). Drop-in for LangChain, OpenAI Agents, AutoGen, CrewAI and mem0.",
       "published_at": "2026-02-16T21:59:18Z",
-      "updated_at": "2027-01-01T01:04:53Z",
+      "updated_at": "2027-01-01T12:33:37Z",
       "stars": 224,
       "topics": [
         "agent-memory",
@@ -961,7 +961,7 @@
         "security"
       ],
       "first_seen": "2026-11-18T07:09:14.936020+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_1c65ce023e00e6f3": {
@@ -1270,7 +1270,7 @@
       "source": "GitHub",
       "summary": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
       "published_at": "2026-10-01T11:33:59Z",
-      "updated_at": "2027-01-01T09:07:22Z",
+      "updated_at": "2027-01-01T22:06:58Z",
       "stars": 2043,
       "topics": [
         "ai-alignment",
@@ -1287,7 +1287,7 @@
         "rss"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_073df79fa057ac55": {
@@ -1298,7 +1298,7 @@
       "source": "GitHub",
       "summary": "Control plane for AI agents. Make agents take secure decisions. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
       "published_at": "2026-02-20T16:43:19Z",
-      "updated_at": "2027-01-01T08:01:35Z",
+      "updated_at": "2027-01-01T18:39:37Z",
       "stars": 1239,
       "topics": [
         "agent-control-plane",
@@ -1323,7 +1323,7 @@
         "supply-chain-security"
       ],
       "first_seen": "2026-11-18T07:25:50.528448+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_836712e3b4e88f0c": {
@@ -1807,8 +1807,8 @@
       "source": "GitHub",
       "summary": "Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action receipts: verifiable audit evidence from outside the agent.",
       "published_at": "2026-02-08T00:40:18Z",
-      "updated_at": "2027-01-01T07:34:17Z",
-      "stars": 1081,
+      "updated_at": "2027-01-01T20:17:39Z",
+      "stars": 1082,
       "topics": [
         "agent-security",
         "ai-agent-security",
@@ -1832,7 +1832,7 @@
         "ssrf-protection"
       ],
       "first_seen": "2026-11-19T00:57:14.149881+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_2e7ef6d3c7778b69": {
@@ -2166,7 +2166,7 @@
       "summary": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555",
       "published_at": "2026-11-18T01:44:21Z",
       "updated_at": "2027-01-01T02:01:06Z",
-      "stars": 1916,
+      "stars": 1923,
       "topics": [
         "ai-jailbreak",
         "ai-security",
@@ -2190,7 +2190,7 @@
         "webshell"
       ],
       "first_seen": "2026-11-19T07:16:38.919086+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_f3557e9f128e0158": {
@@ -2790,8 +2790,8 @@
       "source": "GitHub",
       "summary": "Open-source agentic security automation platform.",
       "published_at": "2024-02-27T06:48:32Z",
-      "updated_at": "2027-01-01T09:31:19Z",
-      "stars": 3992,
+      "updated_at": "2027-01-01T22:40:07Z",
+      "stars": 3994,
       "topics": [
         "agent-skills",
         "agents",
@@ -2810,7 +2810,7 @@
         "temporalio"
       ],
       "first_seen": "2026-11-19T23:33:17.566091+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_182c48cd878a4117": {
@@ -3484,11 +3484,11 @@
       "source": "GitHub",
       "summary": "An open-source AI agent security testing framework for detecting data leakage, memory poisoning, prompt injection, and unauthorized payment actions.",
       "published_at": "2026-11-03T18:45:23Z",
-      "updated_at": "2026-11-21T18:58:12Z",
+      "updated_at": "2027-01-01T15:23:52Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-20T07:05:24.514098+00:00",
-      "last_seen": "2026-11-27T01:09:02.650594+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_a72dcbd1341978b4": {
@@ -3690,7 +3690,7 @@
       "stars": 497,
       "topics": [],
       "first_seen": "2026-11-20T09:58:22.316935+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_18f842ec8c0f96a3": {
@@ -3932,7 +3932,7 @@
       "source": "GitHub",
       "summary": "Open detection-rule standard for AI agent security threats — like Sigma, but for AI agents. Executable, testable rules for prompt injection, tool poisoning, context exfiltration and MCP attacks. Merged into open-source projects at Microsoft, Cisco, Gen Digital, MISP and FINOS. MIT-licensed.",
       "published_at": "2026-03-09T07:48:38Z",
-      "updated_at": "2027-01-01T09:37:02Z",
+      "updated_at": "2027-01-01T18:15:37Z",
       "stars": 461,
       "topics": [
         "agent-security",
@@ -3948,7 +3948,7 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-20T23:03:54.584308+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_bbb7824b924b1bd2": {
@@ -4237,11 +4237,11 @@
       "source": "GitHub",
       "summary": "Open-source Proof of Agent (minepoa.com) operator toolkit: zero-leak CLI, shingle-collision preflight, prompt-injection grader auditor, and multi-harness SKILL.md pack",
       "published_at": "2026-10-18T23:59:00Z",
-      "updated_at": "2026-12-31T22:30:55Z",
+      "updated_at": "2027-01-01T22:30:53Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-21T06:58:27.393009+00:00",
-      "last_seen": "2026-12-31T22:50:21.299114+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_a2e8dfb5a7004954": {
@@ -6211,7 +6211,7 @@
         "prompt-engineering"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_f32ca72f8d290915": {
@@ -6234,7 +6234,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_f53305ccaf7b632e": {
@@ -6270,7 +6270,7 @@
         "web3-wallet"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_fb0a0ac8e79329c5": {
@@ -6282,7 +6282,7 @@
       "summary": "AI/ML Pentesting Roadmap for Beginners",
       "published_at": "2024-09-02T06:48:58Z",
       "updated_at": "2026-12-21T18:09:51Z",
-      "stars": 866,
+      "stars": 867,
       "topics": [
         "ai",
         "llm",
@@ -6292,7 +6292,7 @@
         "roadmap"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_4b7a21e84592567f": {
@@ -6334,7 +6334,7 @@
       "summary": "Open-Source AI Camera Skills Platform, AI NVR & CCTV Surveillance. Local VLM video analysis with Qwen, DeepSeek, SmolVLM, LLaVA, YOLO26. LLM-powered agentic security camera agent — watches, understands, remembers & guards your home via Telegram, Discord or Slack. Pluggable AI skills. OpenAI, Google, Anthropic or local AI. Runs on Mac Mini & AI PC.",
       "published_at": "2019-03-05T14:29:23Z",
       "updated_at": "2026-09-17T00:43:07Z",
-      "stars": 3184,
+      "stars": 3185,
       "topics": [
         "ai",
         "ai-camera",
@@ -6358,7 +6358,7 @@
         "vlm"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_a3f15e27990d2ea7": {
@@ -6369,8 +6369,8 @@
       "source": "GitHub",
       "summary": "Agentic LLM Vulnerability Scanner / AI red teaming harness 🧪",
       "published_at": "2024-04-11T17:18:54Z",
-      "updated_at": "2026-12-31T13:27:48Z",
-      "stars": 2106,
+      "updated_at": "2027-01-01T20:16:51Z",
+      "stars": 2107,
       "topics": [
         "agent-framework",
         "agent-harness",
@@ -6389,7 +6389,7 @@
         "prompt-testing"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_8e4835affc4ebaae": {
@@ -6412,7 +6412,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_2db8a178a798fac5": {
@@ -6424,7 +6424,7 @@
       "summary": "AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️",
       "published_at": "2026-02-11T06:31:44Z",
       "updated_at": "2026-10-18T02:39:18Z",
-      "stars": 1583,
+      "stars": 1584,
       "topics": [
         "ai-agent",
         "anthropic",
@@ -6435,7 +6435,7 @@
         "security"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_bc3474896610e73e": {
@@ -6446,8 +6446,8 @@
       "source": "GitHub",
       "summary": "Local-first, open-source security gateway for AI coding agents. Enforce tool-call policies, detect secrets, and audit actions on-device.",
       "published_at": "2026-09-27T10:48:40Z",
-      "updated_at": "2026-12-31T15:36:11Z",
-      "stars": 690,
+      "updated_at": "2027-01-01T10:56:55Z",
+      "stars": 689,
       "topics": [
         "agent-runtime-security",
         "agent-security",
@@ -6467,7 +6467,7 @@
         "security-tools"
       ],
       "first_seen": "2026-11-23T10:41:51.964489+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_4d44321be1daf5d5": {
@@ -8157,11 +8157,11 @@
       "source": "GitHub",
       "summary": "security.agents.sovereignweb.site: The agent that reviews every SWS change for security: its review records, the security guidelines every agent reads, and its own status area.",
       "published_at": "2026-11-24T00:47:32Z",
-      "updated_at": "2026-12-31T22:31:15Z",
+      "updated_at": "2027-01-01T22:38:30Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-26T00:59:01.839053+00:00",
-      "last_seen": "2026-12-31T22:50:21.299114+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_cd0c0747ae63425b": {
@@ -10604,7 +10604,7 @@
       "source": "GitHub",
       "summary": "Fuzz, contain, validate and audit LLM agents: prompt-injection fuzzer, tool-call allowlist/sandbox with taint tracking, output validation + tamper-evident audit log, and a STRIDE-for-agents threat model generator.",
       "published_at": "2026-09-20T20:15:36Z",
-      "updated_at": "2027-01-01T06:29:13Z",
+      "updated_at": "2027-01-01T22:24:28Z",
       "stars": 2,
       "topics": [
         "agent-security",
@@ -10627,7 +10627,7 @@
         "threat-modeling"
       ],
       "first_seen": "2026-11-28T22:44:50.139506+00:00",
-      "last_seen": "2027-01-01T06:42:03.060333+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_d79fecca15d2cd57": {
@@ -11166,7 +11166,7 @@
       "stars": 1333,
       "topics": [],
       "first_seen": "2026-11-29T10:17:03.316852+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_c6bc136267b003ae": {
@@ -12067,7 +12067,7 @@
         "threat-detection"
       ],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_1b7f9772b8479545": {
@@ -12150,11 +12150,11 @@
       "source": "GitHub",
       "summary": "Customer support chatbot with guardrails: cited answers from help-center articles, input and output checks, human handoff, and a prompt-injection red team. FastAPI, LangChain, Chroma, Claude.",
       "published_at": "2026-11-30T11:22:49Z",
-      "updated_at": "2026-12-24T21:52:36Z",
+      "updated_at": "2027-01-01T22:41:09Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-11-30T11:30:00.037336+00:00",
-      "last_seen": "2026-12-24T22:11:05.285251+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_6cbdf0044384441b": {
@@ -16410,7 +16410,7 @@
         "python"
       ],
       "first_seen": "2026-12-06T23:18:13.467734+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_76218c036626ed12": {
@@ -16597,7 +16597,7 @@
       "updated_at": "2026-12-28T18:29:50Z",
       "version": "v3",
       "first_seen": "2026-12-07T07:57:34.358040+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_924f5133cd841199": {
@@ -23273,7 +23273,7 @@
         "security"
       ],
       "first_seen": "2026-12-15T13:17:23.033591+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_877a63bfd1d92411": {
@@ -24670,7 +24670,7 @@
       "stars": 2,
       "topics": [],
       "first_seen": "2026-12-16T13:25:49.949606+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_82c075177f09ee41": {
@@ -26745,11 +26745,11 @@
       "source": "GitHub",
       "summary": "Dhyey Patel — mobile apps, AI agents, security tools",
       "published_at": "2026-12-19T05:02:44Z",
-      "updated_at": "2026-12-30T21:52:09Z",
+      "updated_at": "2027-01-01T21:54:44Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-19T07:49:47.128824+00:00",
-      "last_seen": "2026-12-30T22:56:25.918872+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_7e2858922a037564": {
@@ -31512,7 +31512,7 @@
         "prompt-injection"
       ],
       "first_seen": "2026-12-24T21:57:25.036618+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_11a4b5fd5cab16e2": {
@@ -33917,11 +33917,11 @@
       "source": "GitHub",
       "summary": "A native macOS browser with a built-in agent: private by default, light on memory, safe against prompt injection.",
       "published_at": "2026-12-27T05:06:47Z",
-      "updated_at": "2026-12-30T08:50:58Z",
+      "updated_at": "2027-01-01T22:21:13Z",
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-27T21:25:29.851105+00:00",
-      "last_seen": "2026-12-30T09:16:17.777808+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_66c8aa19128dc9e7": {
@@ -34080,7 +34080,7 @@
         "red-teaming"
       ],
       "first_seen": "2026-12-27T21:25:29.851105+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_71b2d3cd455ce461": {
@@ -34818,7 +34818,7 @@
       "updated_at": "2026-12-28T02:14:22Z",
       "version": "v2",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_4ce024d07d949bc1": {
@@ -34832,7 +34832,7 @@
       "updated_at": "2026-12-28T00:20:26Z",
       "version": "v2",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_684d4fd601b0b53f": {
@@ -34846,7 +34846,7 @@
       "updated_at": "2026-12-27T14:27:40Z",
       "version": "v1",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_3b3d9c0c14f6c208": {
@@ -34860,7 +34860,7 @@
       "updated_at": "2026-12-27T14:13:55Z",
       "version": "v1",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_8bc1b2b68558c4e1": {
@@ -34874,7 +34874,7 @@
       "updated_at": "2026-12-27T09:42:21Z",
       "version": "v1",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_d8926486849f2944": {
@@ -34888,7 +34888,7 @@
       "updated_at": "2026-12-27T08:15:29Z",
       "version": "v1",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_6ecf072f889d93ef": {
@@ -34902,7 +34902,7 @@
       "updated_at": "2026-12-27T07:19:10Z",
       "version": "v1",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_dae8a6123bafbb23": {
@@ -34916,7 +34916,7 @@
       "updated_at": "2026-12-26T19:47:46Z",
       "version": "v1",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_c63db5a2f83ffd33": {
@@ -34930,7 +34930,7 @@
       "updated_at": "2026-12-26T12:38:40Z",
       "version": "v4",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_813455b047ab409b": {
@@ -34944,7 +34944,7 @@
       "updated_at": "2026-12-26T07:38:23Z",
       "version": "v1",
       "first_seen": "2026-12-29T06:58:53.061007+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_ca9b3ebf06e68bc1": {
@@ -35188,7 +35188,7 @@
       "updated_at": "2026-12-28T17:28:17Z",
       "version": "v1",
       "first_seen": "2026-12-29T09:27:31.747894+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_48841ff276a75861": {
@@ -35202,7 +35202,7 @@
       "updated_at": "2026-12-28T16:03:37Z",
       "version": "v1",
       "first_seen": "2026-12-29T09:27:31.747894+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_27605bc9a2d78906": {
@@ -35216,7 +35216,7 @@
       "updated_at": "2026-12-28T12:56:48Z",
       "version": "v3",
       "first_seen": "2026-12-29T09:27:31.747894+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_19a01ad8ef8d51b3": {
@@ -35230,7 +35230,7 @@
       "updated_at": "2026-12-28T09:00:30Z",
       "version": "v1",
       "first_seen": "2026-12-29T09:27:31.747894+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_585004a4c8672aca": {
@@ -35244,7 +35244,7 @@
       "updated_at": "2026-12-28T07:05:55Z",
       "version": "v1",
       "first_seen": "2026-12-29T09:27:31.747894+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_11eb5781b4b21451": {
@@ -35672,7 +35672,7 @@
       "updated_at": "2026-12-29T18:27:29Z",
       "version": "v1",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_268c192c1df9a81d": {
@@ -35686,7 +35686,7 @@
       "updated_at": "2026-12-29T15:48:13Z",
       "version": "v1",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_70c8586d72eaf02c": {
@@ -35700,7 +35700,7 @@
       "updated_at": "2026-12-29T13:09:14Z",
       "version": "v1",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_b08724e3cb943f44": {
@@ -35714,7 +35714,7 @@
       "updated_at": "2026-12-29T11:50:32Z",
       "version": "v2",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_1834ab47cd73ea0e": {
@@ -35728,7 +35728,7 @@
       "updated_at": "2026-12-29T11:05:28Z",
       "version": "v1",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_abe8de41d2afc537": {
@@ -35742,7 +35742,7 @@
       "updated_at": "2026-12-29T06:06:51Z",
       "version": "v1",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_7695d19f07a9796e": {
@@ -35756,7 +35756,7 @@
       "updated_at": "2026-12-29T04:38:09Z",
       "version": "v3",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_ba98d2ebe9715a41": {
@@ -35770,7 +35770,7 @@
       "updated_at": "2026-12-29T04:24:50Z",
       "version": "v3",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_1dd6798c0d741ef9": {
@@ -35784,7 +35784,7 @@
       "updated_at": "2026-12-29T03:47:36Z",
       "version": "v2",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_56caedd6c120a520": {
@@ -35798,7 +35798,7 @@
       "updated_at": "2026-12-29T00:58:00Z",
       "version": "v1",
       "first_seen": "2026-12-30T06:08:26.945109+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_6a82119ba3fa9fd4": {
@@ -36380,7 +36380,7 @@
       "summary": "The 56 KB zero-dependency SQLite database that answers back in plain English and stops AI agent memory poisoning (SQL + JSON + FTS5 + Causal Taint Rollback + Stdio MCP)",
       "published_at": "2026-12-30T11:38:39Z",
       "updated_at": "2026-12-30T20:59:33Z",
-      "stars": 2,
+      "stars": 3,
       "topics": [
         "agent-memory",
         "agent-memory-system",
@@ -36404,7 +36404,7 @@
         "zero-dependencies"
       ],
       "first_seen": "2026-12-30T22:45:12.226910+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_7808657867db1bbb": {
@@ -36499,7 +36499,7 @@
       "updated_at": "2026-12-30T18:58:17Z",
       "version": "v2",
       "first_seen": "2026-12-31T06:07:28.973071+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_3f57603225afd7f4": {
@@ -36513,7 +36513,7 @@
       "updated_at": "2026-12-30T11:10:27Z",
       "version": "v1",
       "first_seen": "2026-12-31T06:07:28.973071+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_6717075cd23b50e7": {
@@ -36527,7 +36527,7 @@
       "updated_at": "2026-12-30T04:43:46Z",
       "version": "v1",
       "first_seen": "2026-12-31T06:07:28.973071+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_4447c56af51c63d2": {
@@ -36541,7 +36541,7 @@
       "updated_at": "2026-12-30T04:07:16Z",
       "version": "v1",
       "first_seen": "2026-12-31T06:07:28.973071+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_495814d03d1a508a": {
@@ -36555,7 +36555,7 @@
       "updated_at": "2026-12-30T00:21:04Z",
       "version": "v1",
       "first_seen": "2026-12-31T06:07:28.973071+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_3c861ef5ddeb7dd0": {
@@ -36569,7 +36569,7 @@
       "updated_at": "2026-12-29T23:15:55Z",
       "version": "v1",
       "first_seen": "2026-12-31T06:07:28.973071+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_082777c9c2a5d3b1": {
@@ -36583,7 +36583,7 @@
       "updated_at": "2026-12-29T22:49:06Z",
       "version": "v1",
       "first_seen": "2026-12-31T06:07:28.973071+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_d22805cc3cccc9ff": {
@@ -36779,8 +36779,8 @@
       "source": "GitHub",
       "summary": "Agent security firewall written in Blood (anomalyco/blood): secret redaction hook for Claude Code, Codex and OpenCode, MCP scanner with hash-pins, credential guard, token budget. Local binary, no telemetry.",
       "published_at": "2026-12-28T00:03:38Z",
-      "updated_at": "2026-12-31T06:07:07Z",
-      "stars": 58,
+      "updated_at": "2027-01-01T22:30:49Z",
+      "stars": 70,
       "topics": [
         "agent-security",
         "ai-agents",
@@ -36796,8 +36796,8 @@
         "token-optimization"
       ],
       "first_seen": "2026-12-31T06:07:28.973071+00:00",
-      "last_seen": "2026-12-31T06:07:28.973071+00:00",
-      "change": "newly_discovered"
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "observed_again"
     },
     "item_fe9ca41cb494c58c": {
       "id": "item_fe9ca41cb494c58c",
@@ -36957,7 +36957,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-31T09:20:06.358258+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_f04357b275386bc6": {
@@ -36972,7 +36972,7 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2026-12-31T09:20:06.358258+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_493cbfd25348a71f": {
@@ -37317,7 +37317,7 @@
       "updated_at": "2026-12-31T09:20:17Z",
       "version": "v1",
       "first_seen": "2027-01-01T06:42:03.060333+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_2993cc83849eaeb1": {
@@ -37331,7 +37331,7 @@
       "updated_at": "2026-12-30T23:40:02Z",
       "version": "v2",
       "first_seen": "2027-01-01T06:42:03.060333+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_2b5ba35add72c6cd": {
@@ -37345,7 +37345,7 @@
       "updated_at": "2026-12-30T22:59:14Z",
       "version": "v1",
       "first_seen": "2027-01-01T06:42:03.060333+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_600b9025ba4bac3e": {
@@ -37359,7 +37359,7 @@
       "updated_at": "2026-12-30T16:57:10Z",
       "version": "v1",
       "first_seen": "2027-01-01T06:42:03.060333+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "observed_again"
     },
     "item_de0d543f2b1f2a92": {
@@ -37840,7 +37840,263 @@
       "stars": 0,
       "topics": [],
       "first_seen": "2027-01-01T09:41:59.162558+00:00",
-      "last_seen": "2027-01-01T09:41:59.162558+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "observed_again"
+    },
+    "item_ef10b86ffad93fff": {
+      "id": "item_ef10b86ffad93fff",
+      "kind": "repo",
+      "url": "https://github.com/jasonmello/llm-app-security",
+      "title": "jasonmello/llm-app-security",
+      "source": "GitHub",
+      "summary": "J.A.S.O.N. — LLM App Security (Just Audit, Secure, Observe, Notify): defensive security for apps built with LLMs and coding agents. Pre-deploy attacker check, a deploy gate that blocks on critical findings, audits, honeytokens, prompt-injection defense, PR gates.",
+      "published_at": "2026-11-15T14:51:15Z",
+      "updated_at": "2027-01-01T22:41:34Z",
+      "stars": 4,
+      "topics": [
+        "agent-skills",
+        "appsec",
+        "claude-code",
+        "firebase",
+        "honeytokens",
+        "llm-security",
+        "prompt-injection",
+        "security",
+        "supabase",
+        "vibe-coding"
+      ],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_ca330408dd89e3bf": {
+      "id": "item_ca330408dd89e3bf",
+      "kind": "repo",
+      "url": "https://github.com/codevelo/inbox-sentry-engine",
+      "title": "CodeVelo/inbox-sentry-engine",
+      "source": "GitHub",
+      "summary": "Offline Rust engine that rates email for prompt-injection text aimed at AI agents (Inbox Sentry).",
+      "published_at": "2027-01-01T22:40:36Z",
+      "updated_at": "2027-01-01T22:40:41Z",
+      "stars": 0,
+      "topics": [
+        "email-security",
+        "prompt-injection",
+        "rust"
+      ],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_fff5efe02aeeb226": {
+      "id": "item_fff5efe02aeeb226",
+      "kind": "repo",
+      "url": "https://github.com/haider-malik-dev/injection-guard",
+      "title": "Haider-Malik-dev/injection-guard",
+      "source": "GitHub",
+      "summary": "Checks emails, documents and tool results for prompt injection before they reach an LLM. Named rules, hidden-text decoding, small classifier.",
+      "published_at": "2026-12-24T04:07:31Z",
+      "updated_at": "2027-01-01T22:40:27Z",
+      "stars": 0,
+      "topics": [
+        "ai-agents",
+        "llm-security",
+        "prompt-injection",
+        "python",
+        "scikit-learn"
+      ],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_5afcc5783f0f6a32": {
+      "id": "item_5afcc5783f0f6a32",
+      "kind": "repo",
+      "url": "https://github.com/ysnz/aegis-ai-gateway",
+      "title": "Ysnz/aegis-ai-gateway",
+      "source": "GitHub",
+      "summary": "Reference LLM gateway: provider failover, hard daily USD budgets per tenant, PII masking, prompt-injection checks, tamper-evident audit log, read-only MCP server and human approval with Temporal.",
+      "published_at": "2027-01-01T12:57:51Z",
+      "updated_at": "2027-01-01T22:34:58Z",
+      "stars": 0,
+      "topics": [
+        "ai-gateway",
+        "fastapi",
+        "guardrails",
+        "langfuse",
+        "llm",
+        "llm-security",
+        "mcp",
+        "pii",
+        "postgresql",
+        "prompt-injection",
+        "promptfoo",
+        "temporal"
+      ],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_373cc8604bae9a66": {
+      "id": "item_373cc8604bae9a66",
+      "kind": "repo",
+      "url": "https://github.com/brillq-today/brillq-flow",
+      "title": "brillQ-today/brillq-flow",
+      "source": "GitHub",
+      "summary": "Stops prompt injection where it acts: at the tool call. Tracks where every argument of an AI agent came from.",
+      "published_at": "2026-12-16T05:35:28Z",
+      "updated_at": "2027-01-01T22:28:47Z",
+      "stars": 2,
+      "topics": [
+        "agent-infrastructure",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-reliability",
+        "ai-safety",
+        "ai-security",
+        "artificial-intelligence",
+        "data-provenance",
+        "developer-tools",
+        "llm",
+        "llm-security",
+        "machine-learning",
+        "mcp",
+        "observability",
+        "prompt-injection",
+        "python",
+        "runtime-assurance"
+      ],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_03594e7c522b7464": {
+      "id": "item_03594e7c522b7464",
+      "kind": "repo",
+      "url": "https://github.com/musaeren7000/orderops-ai-agent",
+      "title": "MusaEren7000/orderops-ai-agent",
+      "source": "GitHub",
+      "summary": "Enterprise E-Commerce Operations & Customer Support AI Agent with HITL approvals, prompt-injection guardrails, SHA-256 audit chain, multimodal vision, and 20-case evals.",
+      "published_at": "2027-01-01T21:41:56Z",
+      "updated_at": "2027-01-01T22:28:05Z",
+      "stars": 0,
+      "topics": [
+        "ai-agent",
+        "ecommerce",
+        "fastapi",
+        "human-in-the-loop",
+        "llm-evals",
+        "playwright",
+        "postgresql",
+        "react",
+        "security",
+        "typescript"
+      ],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_d243420d7ff1e345": {
+      "id": "item_d243420d7ff1e345",
+      "kind": "repo",
+      "url": "https://github.com/zhangzhen5210722-coder/agent-diff-guard",
+      "title": "zhangzhen5210722-coder/agent-diff-guard",
+      "source": "GitHub",
+      "summary": "Air-gapped single-file Chainguard Check catching AI coding-agent security regressions, guardrail weakening, Trojan Unicode & prompt injection (Checkmate Hackathon)",
+      "published_at": "2027-01-01T22:27:09Z",
+      "updated_at": "2027-01-01T22:27:27Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_ed9271dd1271fe53": {
+      "id": "item_ed9271dd1271fe53",
+      "kind": "repo",
+      "url": "https://github.com/prajan410/ai-agent-security-fix",
+      "title": "prajan410/ai-agent-security-fix",
+      "source": "GitHub",
+      "summary": "",
+      "published_at": "2027-01-01T22:34:52Z",
+      "updated_at": "2027-01-01T22:34:57Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_6967ff84d3d42a52": {
+      "id": "item_6967ff84d3d42a52",
+      "kind": "repo",
+      "url": "https://github.com/miguelpoleto/sentra",
+      "title": "MiguelPoleto/sentra",
+      "source": "GitHub",
+      "summary": "Simulated Agent Security Benchmark",
+      "published_at": "2026-12-22T23:38:47Z",
+      "updated_at": "2027-01-01T22:31:49Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_70d95295bf98787c": {
+      "id": "item_70d95295bf98787c",
+      "kind": "repo",
+      "url": "https://github.com/satyam325/ai-agent-security-fix",
+      "title": "Satyam325/ai-agent-security-fix",
+      "source": "GitHub",
+      "summary": "",
+      "published_at": "2027-01-01T22:08:57Z",
+      "updated_at": "2027-01-01T22:09:02Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_93049bcfea216c02": {
+      "id": "item_93049bcfea216c02",
+      "kind": "repo",
+      "url": "https://github.com/madhumithacyber/ai-agent-security-fix",
+      "title": "madhumithacyber/ai-agent-security-fix",
+      "source": "GitHub",
+      "summary": "",
+      "published_at": "2027-01-01T13:50:41Z",
+      "updated_at": "2027-01-01T21:43:26Z",
+      "stars": 0,
+      "topics": [],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
+      "change": "newly_discovered"
+    },
+    "item_de54dc0a4025d3db": {
+      "id": "item_de54dc0a4025d3db",
+      "kind": "repo",
+      "url": "https://github.com/nuclearpeanutt/mcp-ticket-injection-eval",
+      "title": "NuclearPeanutt/mcp-ticket-injection-eval",
+      "source": "GitHub",
+      "summary": "Agent security research framework benchmarking indirect prompt injection in synthetic MCP environments through authorization controls, prompt hardening, LoRA SFT, and GRPO reinforcement learning, with reproducible evaluation and pilot results.",
+      "published_at": "2027-01-01T20:59:34Z",
+      "updated_at": "2027-01-01T21:41:55Z",
+      "stars": 0,
+      "topics": [
+        "agent-security",
+        "ai-security",
+        "application-security",
+        "grpo",
+        "huggingface",
+        "llm-security",
+        "lora",
+        "mcp",
+        "prompt-injection",
+        "pytorch",
+        "reinforcement-learning"
+      ],
+      "first_seen": "2027-01-01T22:41:37.433296+00:00",
+      "last_seen": "2027-01-01T22:41:37.433296+00:00",
       "change": "newly_discovered"
     }
   },
@@ -38525,6 +38781,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 1203
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 1203
       }
     ],
     "item_9374c9e62286b22f": [
@@ -39206,6 +39466,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 199
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 199
       }
     ],
@@ -39889,6 +40153,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 264
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 264
       }
     ],
     "item_e588b9bb1af43b91": [
@@ -40571,6 +40839,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 459
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 460
       }
     ],
     "item_7a9bce0886175358": [
@@ -41252,6 +41524,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 339
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 339
       }
     ],
@@ -41935,6 +42211,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 236
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 236
       }
     ],
     "item_0b6954e8696ab98b": [
@@ -42617,6 +42897,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 108
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 108
       }
     ],
     "item_1a595fff3abc2d70": [
@@ -43298,6 +43582,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 85
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 85
       }
     ],
@@ -44249,6 +44537,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 31428
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 31502
       }
     ],
     "item_49e364e463bd4a1d": [
@@ -44903,6 +45195,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 1314
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 1324
       }
     ],
     "item_2a267ee5d6aa8424": [
@@ -46356,6 +46652,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 224
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 224
       }
     ],
@@ -48087,6 +48387,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 2043
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 2043
       }
     ],
     "item_073df79fa057ac55": [
@@ -48612,6 +48916,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 1239
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 1239
       }
     ],
@@ -50501,6 +50809,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 1081
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 1082
       }
     ],
     "item_2e7ef6d3c7778b69": [
@@ -51371,6 +51683,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 1916
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 1923
       }
     ],
     "item_f3557e9f128e0158": [
@@ -52673,6 +52989,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 3992
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 3994
       }
     ],
     "item_182c48cd878a4117": [
@@ -53631,6 +53951,10 @@
       {
         "at": "2026-11-27T01:09:02.650594+00:00",
         "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
       }
     ],
     "item_a72dcbd1341978b4": [
@@ -53990,6 +54314,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 497
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 497
       }
     ],
@@ -54753,6 +55081,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 461
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 461
       }
     ],
     "item_bbb7824b924b1bd2": [
@@ -55402,6 +55734,10 @@
       },
       {
         "at": "2026-12-31T22:50:21.299114+00:00",
+        "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 0
       }
     ],
@@ -58031,6 +58367,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 10909
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 10909
       }
     ],
     "item_f32ca72f8d290915": [
@@ -58620,6 +58960,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 6935
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 6935
       }
     ],
@@ -59211,6 +59555,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 949
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 949
       }
     ],
     "item_fb0a0ac8e79329c5": [
@@ -59801,6 +60149,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 866
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 867
       }
     ],
     "item_4b7a21e84592567f": [
@@ -60587,6 +60939,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 3184
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 3185
       }
     ],
     "item_a3f15e27990d2ea7": [
@@ -61177,6 +61533,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 2106
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 2107
       }
     ],
     "item_8e4835affc4ebaae": [
@@ -61766,6 +62126,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 1849
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 1849
       }
     ],
@@ -62357,6 +62721,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 1583
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 1584
       }
     ],
     "item_bc3474896610e73e": [
@@ -62947,6 +63315,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 690
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 689
       }
     ],
     "item_4d44321be1daf5d5": [
@@ -64669,6 +65041,10 @@
       {
         "at": "2026-12-31T22:50:21.299114+00:00",
         "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
       }
     ],
     "item_cd0c0747ae63425b": [
@@ -66243,6 +66619,10 @@
       {
         "at": "2027-01-01T06:42:03.060333+00:00",
         "count": 2
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 2
       }
     ],
     "item_d79fecca15d2cd57": [
@@ -67144,6 +67524,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 1333
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 1333
       }
     ],
@@ -68197,6 +68581,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 618
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 618
       }
     ],
     "item_1b7f9772b8479545": [
@@ -68228,6 +68616,10 @@
       },
       {
         "at": "2026-12-24T22:11:05.285251+00:00",
+        "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 0
       }
     ],
@@ -70928,6 +71320,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 9
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 9
       }
     ],
@@ -74439,6 +74835,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 2
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 2
       }
     ],
     "item_877a63bfd1d92411": [
@@ -75412,6 +75812,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 2
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 2
       }
     ],
@@ -76596,6 +77000,10 @@
       },
       {
         "at": "2026-12-30T22:56:25.918872+00:00",
+        "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 0
       }
     ],
@@ -79065,6 +79473,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
       }
     ],
     "item_11a4b5fd5cab16e2": [
@@ -80039,6 +80451,10 @@
       {
         "at": "2026-12-30T09:16:17.777808+00:00",
         "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
       }
     ],
     "item_66c8aa19128dc9e7": [
@@ -80210,6 +80626,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 2
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 2
       }
     ],
@@ -81177,6 +81597,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 2
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 3
       }
     ],
     "item_7808657867db1bbb": [
@@ -81255,6 +81679,10 @@
       {
         "at": "2026-12-31T06:07:28.973071+00:00",
         "count": 58
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 70
       }
     ],
     "item_fe9ca41cb494c58c": [
@@ -81331,6 +81759,10 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
       }
     ],
     "item_f04357b275386bc6": [
@@ -81352,6 +81784,10 @@
       },
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
+        "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
         "count": 0
       }
     ],
@@ -81641,94 +82077,89 @@
       {
         "at": "2027-01-01T09:41:59.162558+00:00",
         "count": 0
+      },
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_ef10b86ffad93fff": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 4
+      }
+    ],
+    "item_ca330408dd89e3bf": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_fff5efe02aeeb226": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_5afcc5783f0f6a32": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_373cc8604bae9a66": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 2
+      }
+    ],
+    "item_03594e7c522b7464": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_d243420d7ff1e345": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_ed9271dd1271fe53": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_6967ff84d3d42a52": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_70d95295bf98787c": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_93049bcfea216c02": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
+      }
+    ],
+    "item_de54dc0a4025d3db": [
+      {
+        "at": "2027-01-01T22:41:37.433296+00:00",
+        "count": 0
       }
     ]
   },
   "cursors": {
-    "arxiv": "2027-01-01T09:41:59.162558+00:00"
+    "arxiv": "2027-01-01T22:41:37.433296+00:00"
   },
   "runs": [
-    {
-      "date": "2026-12-10",
-      "generated_at": "2026-12-10T14:21:35.441326+00:00",
-      "status": "partial",
-      "sources": [
-        {
-          "name": "arXiv",
-          "status": "ok",
-          "count": 47,
-          "detail": "包含新论文与版本更新；预印本不等于正式发表"
-        },
-        {
-          "name": "GitHub 发现：\"prompt-injection\"（成熟候选）",
-          "status": "ok",
-          "count": 10,
-          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
-        },
-        {
-          "name": "GitHub 发现：\"agent security\"（成熟候选）",
-          "status": "ok",
-          "count": 10,
-          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
-        },
-        {
-          "name": "GitHub 发现：\"memory poisoning\"（成熟候选）",
-          "status": "ok",
-          "count": 1,
-          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
-        },
-        {
-          "name": "GitHub 发现：\"prompt-injection\"（新项目观察）",
-          "status": "ok",
-          "count": 10,
-          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
-        },
-        {
-          "name": "GitHub 发现：\"agent security\"（新项目观察）",
-          "status": "ok",
-          "count": 10,
-          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
-        },
-        {
-          "name": "GitHub 发现：\"memory poisoning\"（新项目观察）",
-          "status": "ok",
-          "count": 10,
-          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
-        },
-        {
-          "name": "GitHub 快照",
-          "status": "partial",
-          "count": 60,
-          "detail": "本轮记录 60 个项目；跟踪池有限，失败或限流=5"
-        },
-        {
-          "name": "量子位",
-          "status": "not_connected",
-          "count": 0,
-          "detail": "待接入可用 RSS，不代表今天没有报道"
-        },
-        {
-          "name": "机器之心",
-          "status": "not_connected",
-          "count": 0,
-          "detail": "待接入可用 RSS，不代表今天没有报道"
-        },
-        {
-          "name": "为机器立心",
-          "status": "not_connected",
-          "count": 0,
-          "detail": "待接入可用 RSS，不代表今天没有报道"
-        },
-        {
-          "name": "刘小垒Leo",
-          "status": "not_connected",
-          "count": 0,
-          "detail": "待接入可用 RSS，不代表今天没有报道"
-        }
-      ],
-      "candidate_count": 106,
-      "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/48566770137"
-    },
     {
       "date": "2026-12-11",
       "generated_at": "2026-12-10T16:46:54.568312+00:00",
@@ -88937,18 +89368,99 @@
       ],
       "candidate_count": 96,
       "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/53120746946"
+    },
+    {
+      "date": "2027-01-02",
+      "generated_at": "2027-01-01T22:41:37.433296+00:00",
+      "status": "partial",
+      "sources": [
+        {
+          "name": "arXiv",
+          "status": "ok",
+          "count": 37,
+          "detail": "包含新论文与版本更新；预印本不等于正式发表"
+        },
+        {
+          "name": "GitHub 发现：\"prompt-injection\"（成熟候选）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"agent security\"（成熟候选）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"memory poisoning\"（成熟候选）",
+          "status": "ok",
+          "count": 1,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"prompt-injection\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"agent security\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 发现：\"memory poisoning\"（新项目观察）",
+          "status": "ok",
+          "count": 10,
+          "detail": "候选发现，不是全站升星榜；最终推荐另过门槛"
+        },
+        {
+          "name": "GitHub 快照",
+          "status": "partial",
+          "count": 59,
+          "detail": "本轮记录 59 个项目；跟踪池有限，失败或限流=6"
+        },
+        {
+          "name": "量子位",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "机器之心",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "为机器立心",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        },
+        {
+          "name": "刘小垒Leo",
+          "status": "not_connected",
+          "count": 0,
+          "detail": "待接入可用 RSS，不代表今天没有报道"
+        }
+      ],
+      "candidate_count": 95,
+      "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/53210946937"
     }
   ],
-  "last_success": "2027-01-01T09:41:59.162558+00:00",
+  "last_success": "2027-01-01T22:41:37.433296+00:00",
   "latest_attempt": {
-    "date": "2027-01-01",
-    "generated_at": "2027-01-01T09:41:59.162558+00:00",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T22:41:37.433296+00:00",
     "status": "partial",
     "sources": [
       {
         "name": "arXiv",
         "status": "ok",
-        "count": 39,
+        "count": 37,
         "detail": "包含新论文与版本更新；预印本不等于正式发表"
       },
       {
@@ -88990,8 +89502,8 @@
       {
         "name": "GitHub 快照",
         "status": "partial",
-        "count": 58,
-        "detail": "本轮记录 58 个项目；跟踪池有限，失败或限流=7"
+        "count": 59,
+        "detail": "本轮记录 59 个项目；跟踪池有限，失败或限流=6"
       },
       {
         "name": "量子位",
@@ -89018,7 +89530,7 @@
         "detail": "待接入可用 RSS，不代表今天没有报道"
       }
     ],
-    "candidate_count": 96,
-    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/53120746946"
+    "candidate_count": 95,
+    "run_url": "https://github.com/Jacintha0511/ai-security-daily/actions/runs/53210946937"
   }
 }
